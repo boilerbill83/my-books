@@ -582232,5 +582232,3351 @@
   "year": 2020,
   "type": "show",
   "fetchedAt": "2026-11-22"
+ },
+ "movie:654": {
+  "genres": [
+   "Crime",
+   "Drama",
+   "Romance"
+  ],
+  "overview": "A prizefighter-turned-longshoreman with a conscience goes up against labor leaders to expose corruption, extortion, and murder among the union ranks.",
+  "keywords": [
+   "corruption",
+   "new jersey",
+   "murder",
+   "mafia",
+   "black and white",
+   "union",
+   "dock",
+   "longshoreman",
+   "pigeon",
+   "ex-boxer",
+   "sentimental",
+   "excited"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0047296",
+  "voteAverage": 7.849,
+  "voteCount": 1894,
+  "popularity": 6.4302,
+  "posterPath": "/d4S8LpbCyFJsh1tGgwGQSJdGzKm.jpg",
+  "similarToIds": [
+   38407,
+   38417,
+   38346,
+   38360,
+   1678695,
+   302149,
+   38695,
+   38763,
+   38748,
+   38560,
+   302388,
+   38186,
+   301592,
+   38138,
+   38144,
+   38093,
+   492408,
+   38916,
+   38950,
+   38842
+  ],
+  "recommendedIds": [
+   18644,
+   32047,
+   35006,
+   4999,
+   27035,
+   22527,
+   640,
+   16958,
+   16056,
+   3112,
+   28023,
+   20362,
+   1846,
+   21052,
+   25736,
+   4787,
+   4281,
+   31656,
+   73208,
+   17687
+  ],
+  "productionCompanies": [
+   "Columbia Pictures",
+   "Horizon Pictures"
+  ],
+  "topCast": [
+   "Marlon Brando",
+   "Eva Marie Saint",
+   "Karl Malden",
+   "Lee J. Cobb",
+   "Rod Steiger"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3084,
+    "name": "Marlon Brando",
+    "gender": 2
+   },
+   {
+    "id": 2639,
+    "name": "Eva Marie Saint",
+    "gender": 1
+   },
+   {
+    "id": 9857,
+    "name": "Karl Malden",
+    "gender": 2
+   },
+   {
+    "id": 5248,
+    "name": "Lee J. Cobb",
+    "gender": 2
+   },
+   {
+    "id": 522,
+    "name": "Rod Steiger",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1954-06-22",
+  "runtime": 108,
+  "director": "Elia Kazan",
+  "directors": [
+   "Elia Kazan"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Elia Kazan",
+   "Sam Spiegel"
+  ],
+  "title": "On the Waterfront",
+  "year": 1954,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:607": {
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy",
+   "Science Fiction"
+  ],
+  "overview": "After a police chase with an otherworldly being, a New York City cop is recruited as an agent in a top-secret organization established to monitor and police alien activity on Earth: the Men in Black. Agent K and new recruit Agent J find themselves in the middle of a deadly plot by an intergalactic terrorist who has arrived on Earth to assassinate two ambassadors from opposing galaxies.",
+  "keywords": [
+   "new york city",
+   "cannon",
+   "space marine",
+   "flying saucer",
+   "undercover",
+   "secret identity",
+   "superhero",
+   "deportation",
+   "illegal immigration",
+   "new identity",
+   "stay permit",
+   "giant cockroach",
+   "based on comic",
+   "alien",
+   "buddy cop"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0119654",
+  "voteAverage": 7.235,
+  "voteCount": 15495,
+  "popularity": 14.0432,
+  "posterPath": "/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",
+  "similarToIds": [
+   459075,
+   2280,
+   2300,
+   270893,
+   4523,
+   1439666,
+   4722,
+   5174,
+   1440050,
+   5550,
+   1239749,
+   5126,
+   5143,
+   461297,
+   1239655,
+   846422,
+   5734,
+   846720,
+   460790,
+   4564
+  ],
+  "recommendedIds": [
+   608,
+   618354,
+   479455,
+   102382,
+   46529,
+   531306,
+   886396,
+   44801,
+   14609,
+   791155,
+   1518204,
+   887357,
+   17445,
+   1724,
+   11244,
+   75612,
+   323027,
+   339964,
+   24428,
+   1771
+  ],
+  "productionCompanies": [
+   "Columbia Pictures",
+   "Amblin Entertainment",
+   "Parkes+MacDonald Production"
+  ],
+  "topCast": [
+   "Tommy Lee Jones",
+   "Will Smith",
+   "Linda Fiorentino",
+   "Vincent D'Onofrio",
+   "Rip Torn"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2176,
+    "name": "Tommy Lee Jones",
+    "gender": 2
+   },
+   {
+    "id": 2888,
+    "name": "Will Smith",
+    "gender": 2
+   },
+   {
+    "id": 9625,
+    "name": "Linda Fiorentino",
+    "gender": 1
+   },
+   {
+    "id": 7132,
+    "name": "Vincent D'Onofrio",
+    "gender": 2
+   },
+   {
+    "id": 9626,
+    "name": "Rip Torn",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1997-07-02",
+  "runtime": 98,
+  "director": "Barry Sonnenfeld",
+  "directors": [
+   "Barry Sonnenfeld"
+  ],
+  "belongsToCollection": {
+   "id": 86055,
+   "name": "Men in Black Collection"
+  },
+  "creatorCredits": [
+   "Barry Sonnenfeld",
+   "Steven Spielberg",
+   "Walter F. Parkes"
+  ],
+  "title": "Men in Black",
+  "year": 1997,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:629": {
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "overview": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all.",
+  "keywords": [
+   "new york city",
+   "robbery",
+   "relatives",
+   "heist",
+   "flashback",
+   "police corruption",
+   "whodunit",
+   "los angeles, california",
+   "theft",
+   "criminal",
+   "criminal mastermind",
+   "cargo ship",
+   "mind game",
+   "neo-noir",
+   "mystery villain"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0114814",
+  "voteAverage": 8.162,
+  "voteCount": 12005,
+  "popularity": 21.1493,
+  "posterPath": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+  "similarToIds": [
+   2431,
+   2453,
+   2348,
+   4771,
+   4557,
+   4569,
+   4572,
+   4574,
+   4565,
+   4535,
+   1439666,
+   4683,
+   272418,
+   1439883,
+   4911,
+   4912,
+   4922,
+   4995,
+   4997,
+   5001
+  ],
+  "recommendedIds": [
+   949,
+   941109,
+   30941,
+   1369679,
+   9846,
+   20055,
+   68727,
+   324542,
+   97367,
+   11826,
+   31692,
+   44027,
+   1047020,
+   23168,
+   4771,
+   4911,
+   82682,
+   604685,
+   7972,
+   11524
+  ],
+  "productionCompanies": [
+   "Bad Hat Harry Productions",
+   "Blue Parrot Productions"
+  ],
+  "topCast": [
+   "Stephen Baldwin",
+   "Gabriel Byrne",
+   "Benicio del Toro",
+   "Kevin Pollak",
+   "Kevin Spacey"
+  ],
+  "topCastDetail": [
+   {
+    "id": 9045,
+    "name": "Stephen Baldwin",
+    "gender": 2
+   },
+   {
+    "id": 5168,
+    "name": "Gabriel Byrne",
+    "gender": 2
+   },
+   {
+    "id": 1121,
+    "name": "Benicio del Toro",
+    "gender": 2
+   },
+   {
+    "id": 7166,
+    "name": "Kevin Pollak",
+    "gender": 2
+   },
+   {
+    "id": 1979,
+    "name": "Kevin Spacey",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1995-07-19",
+  "runtime": 106,
+  "director": "Bryan Singer",
+  "directors": [
+   "Bryan Singer"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Bryan Singer",
+   "Michael McDonnell",
+   "Robert Jones"
+  ],
+  "title": "The Usual Suspects",
+  "year": 1995,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:11237": {
+  "genres": [
+   "Adventure",
+   "Horror",
+   "Thriller"
+  ],
+  "overview": "A scientific expedition sets out for Borneo to seek a flower called the Blood Orchid, which could grant extended life. Meanwhile, they run afoul of snakes and each other.",
+  "keywords": [
+   "research",
+   "snake",
+   "predator",
+   "traitor",
+   "expedition",
+   "orchid",
+   "borneo",
+   "sequel",
+   "survival",
+   "jungle",
+   "anaconda",
+   "stormy night",
+   "kalimantan",
+   "animal horror"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0366174",
+  "voteAverage": 5.5,
+  "voteCount": 1162,
+  "popularity": 6.1196,
+  "posterPath": "/apAZ6o1SyYgcC8R2LqTCYnBe1lK.jpg",
+  "similarToIds": [
+   214,
+   215,
+   217,
+   229,
+   840464,
+   189,
+   154,
+   157,
+   165,
+   168,
+   169,
+   174,
+   584,
+   772,
+   675,
+   679,
+   268721,
+   269749,
+   1685,
+   1691
+  ],
+  "recommendedIds": [
+   1244523,
+   4283,
+   13022,
+   34480,
+   1222064,
+   1280450,
+   1167271,
+   1481343,
+   399361,
+   1141182,
+   572751,
+   522016,
+   30694,
+   760926,
+   285923,
+   660335,
+   297608,
+   390062,
+   876969,
+   18513
+  ],
+  "productionCompanies": [
+   "Middle Fork Productions",
+   "Screen Gems",
+   "Columbia Pictures"
+  ],
+  "topCast": [
+   "Johnny Messner",
+   "KaDee Strickland",
+   "Matthew Marsden",
+   "Eugene Byrd",
+   "Salli Richardson-Whitfield"
+  ],
+  "topCastDetail": [
+   {
+    "id": 21798,
+    "name": "Johnny Messner",
+    "gender": 2
+   },
+   {
+    "id": 20388,
+    "name": "KaDee Strickland",
+    "gender": 1
+   },
+   {
+    "id": 12793,
+    "name": "Matthew Marsden",
+    "gender": 2
+   },
+   {
+    "id": 342,
+    "name": "Eugene Byrd",
+    "gender": 2
+   },
+   {
+    "id": 53918,
+    "name": "Salli Richardson-Whitfield",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2004-08-25",
+  "runtime": 96,
+  "director": "Dwight H. Little",
+  "directors": [
+   "Dwight H. Little"
+  ],
+  "belongsToCollection": {
+   "id": 105995,
+   "name": "Anaconda Collection"
+  },
+  "creatorCredits": [
+   "Dwight H. Little",
+   "Verna Harrah",
+   "Jacobus Rose"
+  ],
+  "title": "Anacondas: The Hunt for the Blood Orchid",
+  "year": 2004,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:11649": {
+  "genres": [
+   "Action",
+   "Family",
+   "Fantasy",
+   "Adventure"
+  ],
+  "overview": "When He-Man is driven from Eternia after Skeletor seizes Castle Grayskull, a stolen portal device strands the fight on Earth, where a pair of teenagers become entangled in a war that spans worlds.",
+  "keywords": [
+   "skeleton",
+   "saving the world",
+   "key",
+   "superhero",
+   "wretch",
+   "time travel",
+   "based on toy",
+   "super power",
+   "aftercreditsstinger",
+   "sword and planet",
+   "sword and sorcery"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0093507",
+  "voteAverage": 5.91,
+  "voteCount": 1205,
+  "popularity": 5.0463,
+  "posterPath": "/gaUecXFd31V68yOTJPJYaB9YhAf.jpg",
+  "similarToIds": [
+   38319,
+   38356,
+   38575,
+   492966,
+   38180,
+   38055,
+   492531,
+   886396,
+   493282,
+   38956,
+   38969,
+   38973,
+   302429,
+   39100,
+   39103,
+   39104,
+   39105,
+   39118,
+   39057,
+   267046
+  ],
+  "recommendedIds": [
+   454639,
+   13253,
+   592689,
+   141052,
+   617126,
+   277834,
+   1924,
+   118340,
+   38055,
+   49521,
+   99861,
+   718789,
+   524434,
+   453395,
+   127585,
+   58,
+   8698,
+   1858,
+   1452,
+   594767
+  ],
+  "productionCompanies": [
+   "Pressman Film",
+   "The Cannon Group",
+   "Golan-Globus Productions"
+  ],
+  "topCast": [
+   "Dolph Lundgren",
+   "Frank Langella",
+   "Billy Barty",
+   "Jon Cypher",
+   "Courteney Cox"
+  ],
+  "topCastDetail": [
+   {
+    "id": 16644,
+    "name": "Dolph Lundgren",
+    "gender": 2
+   },
+   {
+    "id": 8924,
+    "name": "Frank Langella",
+    "gender": 2
+   },
+   {
+    "id": 12659,
+    "name": "Billy Barty",
+    "gender": 2
+   },
+   {
+    "id": 44188,
+    "name": "Jon Cypher",
+    "gender": 2
+   },
+   {
+    "id": 14405,
+    "name": "Courteney Cox",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1987-08-07",
+  "runtime": 106,
+  "director": "Gary Goddard",
+  "directors": [
+   "Gary Goddard"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Gary Goddard",
+   "Menahem Golan",
+   "Yoram Globus"
+  ],
+  "title": "Masters of the Universe",
+  "year": 1987,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:21948": {
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Action",
+   "Crime"
+  ],
+  "overview": "A recently-returned Vietnam POW loses his family and his right hand during a violent home invasion, and seeks retribution against those responsible.",
+  "keywords": [
+   "vietnam veteran",
+   "post-traumatic stress disorder (ptsd)",
+   "repayment",
+   "prisoner of war",
+   "motel",
+   "flashback",
+   "revenge",
+   "shootout",
+   "home invasion",
+   "hook for a hand"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0076637",
+  "voteAverage": 6.755,
+  "voteCount": 282,
+  "popularity": 2.1306,
+  "posterPath": "/9iZjVn6Q5FJa92SQLcFMrskpES9.jpg",
+  "similarToIds": [
+   59,
+   63,
+   214,
+   179,
+   185,
+   154,
+   162,
+   170,
+   176,
+   178,
+   680,
+   681,
+   1535,
+   1537,
+   269651,
+   1586,
+   1696,
+   1701,
+   645935,
+   1567
+  ],
+  "recommendedIds": [
+   9967,
+   12764,
+   500922,
+   9349,
+   31593,
+   11443,
+   442065,
+   11358,
+   446021,
+   27271,
+   12877,
+   544401,
+   85126,
+   522938,
+   1659087,
+   1439930,
+   14911,
+   615115,
+   1211776,
+   25266
+  ],
+  "productionCompanies": [
+   "American International Pictures",
+   "Lawrence Gordon Productions"
+  ],
+  "topCast": [
+   "William Devane",
+   "Tommy Lee Jones",
+   "Linda Haynes",
+   "James Best",
+   "Dabney Coleman"
+  ],
+  "topCastDetail": [
+   {
+    "id": 21416,
+    "name": "William Devane",
+    "gender": 2
+   },
+   {
+    "id": 2176,
+    "name": "Tommy Lee Jones",
+    "gender": 2
+   },
+   {
+    "id": 88093,
+    "name": "Linda Haynes",
+    "gender": 1
+   },
+   {
+    "id": 40185,
+    "name": "James Best",
+    "gender": 2
+   },
+   {
+    "id": 12850,
+    "name": "Dabney Coleman",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1977-11-02",
+  "runtime": 100,
+  "director": "John Flynn",
+  "directors": [
+   "John Flynn"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "John Flynn",
+   "Samuel Z. Arkoff",
+   "Norman T. Herman"
+  ],
+  "title": "Rolling Thunder",
+  "year": 1977,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:613": {
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "overview": "In April of 1945, Germany stands at the brink of defeat with the Russian Army closing in from the east and the Allied Expeditionary Force attacking from the west. In Berlin, capital of the Third Reich, Adolf Hitler proclaims that Germany will still achieve victory and orders his generals and advisers to fight to the last man. When the end finally does come, and Hitler lies dead by his own hand, what is left of his military must find a way to end the killing that is the Battle of Berlin, and lay down their arms in surrender.",
+  "keywords": [
+   "dying and death",
+   "based on novel or book",
+   "nazi",
+   "clerk",
+   "dictator",
+   "poison",
+   "despair",
+   "traitor",
+   "world war ii",
+   "bunker",
+   "destroy",
+   "testament",
+   "capitulation",
+   "soviet military",
+   "race politics"
+  ],
+  "originalLanguage": "de",
+  "imdbId": "tt0363163",
+  "voteAverage": 7.87,
+  "voteCount": 4564,
+  "popularity": 6.1802,
+  "posterPath": "/cP1ElGjBhbZAAqmueXjHDKlSwiP.jpg",
+  "similarToIds": [
+   455760,
+   455780,
+   64,
+   66,
+   69,
+   70,
+   73,
+   455806,
+   211,
+   226,
+   227,
+   228,
+   235,
+   182,
+   192,
+   156,
+   158,
+   175,
+   456772,
+   597
+  ],
+  "recommendedIds": [
+   12900,
+   355065,
+   424,
+   319337,
+   8996,
+   982202,
+   1214931,
+   37305,
+   475094,
+   333696,
+   256476,
+   339259,
+   11372,
+   289222,
+   18516,
+   840283,
+   581577,
+   11248,
+   748787,
+   1026880
+  ],
+  "productionCompanies": [
+   "NDR",
+   "ORF",
+   "ARD Degeto"
+  ],
+  "topCast": [
+   "Bruno Ganz",
+   "Alexandra Maria Lara",
+   "Corinna Harfouch",
+   "Ulrich Matthes",
+   "Juliane K\u00f6hler"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2310,
+    "name": "Bruno Ganz",
+    "gender": 2
+   },
+   {
+    "id": 5644,
+    "name": "Alexandra Maria Lara",
+    "gender": 1
+   },
+   {
+    "id": 680,
+    "name": "Corinna Harfouch",
+    "gender": 1
+   },
+   {
+    "id": 8796,
+    "name": "Ulrich Matthes",
+    "gender": 2
+   },
+   {
+    "id": 8797,
+    "name": "Juliane K\u00f6hler",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2004-09-16",
+  "runtime": 155,
+  "director": "Oliver Hirschbiegel",
+  "directors": [
+   "Oliver Hirschbiegel"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Oliver Hirschbiegel",
+   "Bernd Eichinger",
+   "Christine Rothe"
+  ],
+  "title": "Downfall",
+  "year": 2004,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:1738": {
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "overview": "Las Vegas showroom magician Cris Johnson has a secret which torments him: he can see a few minutes into the future. Sick of the examinations he underwent as a child and the interest of the government and medical establishment in his power, he lies low under an assumed name in Vegas, performing cheap tricks and living off small-time gambling \"winnings.\" But when a terrorist group threatens to detonate a nuclear device in Los Angeles, government agent Callie Ferris must use all her wiles to capture Cris and convince him to help her stop the cataclysm.",
+  "keywords": [
+   "fortune teller",
+   "religion and supernatural",
+   "paranormal phenomena",
+   "time travel",
+   "time loop",
+   "terrorism",
+   "based on short story",
+   "duringcreditsstinger",
+   "vision of the future"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0435705",
+  "voteAverage": 6.155,
+  "voteCount": 3467,
+  "popularity": 5.7189,
+  "posterPath": "/wtBOCJBCP0MWNjmBwjMAzbwgtTK.jpg",
+  "similarToIds": [
+   4657,
+   4614,
+   4814,
+   4824,
+   5125,
+   5493,
+   5677,
+   4477,
+   4515,
+   4723,
+   4965,
+   5516,
+   9799,
+   9802,
+   9805,
+   9829,
+   9869,
+   9882,
+   9884,
+   9886
+  ],
+  "recommendedIds": [
+   1323244,
+   410199,
+   937249,
+   8836,
+   534,
+   624860,
+   206487,
+   603,
+   507244,
+   13059,
+   1119449,
+   218,
+   20504,
+   588228,
+   4965,
+   605,
+   242095,
+   9739,
+   324670,
+   932420
+  ],
+  "productionCompanies": [
+   "Virtual Studios",
+   "Revolution Studios",
+   "Saturn Films"
+  ],
+  "topCast": [
+   "Nicolas Cage",
+   "Julianne Moore",
+   "Jessica Biel",
+   "Thomas Kretschmann",
+   "Jim Beaver"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2963,
+    "name": "Nicolas Cage",
+    "gender": 2
+   },
+   {
+    "id": 1231,
+    "name": "Julianne Moore",
+    "gender": 1
+   },
+   {
+    "id": 10860,
+    "name": "Jessica Biel",
+    "gender": 1
+   },
+   {
+    "id": 3491,
+    "name": "Thomas Kretschmann",
+    "gender": 2
+   },
+   {
+    "id": 29862,
+    "name": "Jim Beaver",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2007-04-25",
+  "runtime": 96,
+  "director": "Lee Tamahori",
+  "directors": [
+   "Lee Tamahori"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Lee Tamahori",
+   "Graham King",
+   "Arne Schmidt"
+  ],
+  "title": "Next",
+  "year": 2007,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:11309": {
+  "genres": [
+   "Horror",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "overview": "Mark 13 is a government-built killing machine programmed with artificial intelligence, able to repair and recharge itself from any energy source. Through a series of coincidences, the cyborg's head ends up in the home of a sculptress as a bizarre Christmas present from her boyfriend. Once inside its new home, the cyborg promptly reconstructs the rest of its body using a variety of household utensils and proceeds to go on a murderous rampage.",
+  "keywords": [
+   "cyborg",
+   "killer robot",
+   "disc jockey",
+   "dystopia",
+   "artist",
+   "post-apocalyptic future",
+   "nuclear radiation",
+   "sculpture",
+   "based on comic",
+   "murder",
+   "robot as menace",
+   "cyberpunk",
+   "desert",
+   "surveillance",
+   "security system"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0099740",
+  "voteAverage": 6.0,
+  "voteCount": 373,
+  "popularity": 2.2663,
+  "posterPath": "/ybauOsdo6ColZ1WsALqIYjpUg4X.jpg",
+  "similarToIds": [
+   8069,
+   8072,
+   8077,
+   8078,
+   8285,
+   1637971,
+   8224,
+   274146,
+   8415,
+   8452,
+   8441,
+   8461,
+   8471,
+   8398,
+   8410,
+   1242296,
+   651782,
+   8689,
+   8691,
+   8692
+  ],
+  "recommendedIds": [
+   1702,
+   218,
+   1307118,
+   9383,
+   31867,
+   5549,
+   8810,
+   399894,
+   30694,
+   106,
+   435615,
+   837,
+   7737,
+   614205,
+   38541,
+   667216,
+   13460,
+   3574,
+   13186,
+   715123
+  ],
+  "productionCompanies": [
+   "Palace Pictures",
+   "British Screen Productions",
+   "Wicked Films"
+  ],
+  "topCast": [
+   "Dylan McDermott",
+   "Stacey Travis",
+   "John Lynch",
+   "William Hootkins",
+   "Carl McCoy"
+  ],
+  "topCastDetail": [
+   {
+    "id": 32597,
+    "name": "Dylan McDermott",
+    "gender": 2
+   },
+   {
+    "id": 31714,
+    "name": "Stacey Travis",
+    "gender": 1
+   },
+   {
+    "id": 28743,
+    "name": "John Lynch",
+    "gender": 2
+   },
+   {
+    "id": 663,
+    "name": "William Hootkins",
+    "gender": 2
+   },
+   {
+    "id": 590080,
+    "name": "Carl McCoy",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1990-09-14",
+  "runtime": 94,
+  "director": "Richard Stanley",
+  "directors": [
+   "Richard Stanley"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Richard Stanley",
+   "Stephen Woolley",
+   "Ray Corbett"
+  ],
+  "title": "Hardware",
+  "year": 1990,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:11326": {
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "overview": "After a series of traumatic childhood events, a psychosomatically deaf, dumb and blind boy becomes a master pinball player and the object of a religious cult.",
+  "keywords": [
+   "adultery",
+   "child abuse",
+   "rock 'n' roll",
+   "1970s",
+   "christmas party",
+   "deaf-mute",
+   "world war ii",
+   "musical",
+   "satire",
+   "christmas tree",
+   "death of father",
+   "mute",
+   "pinball",
+   "rock opera",
+   "rock musical"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0073812",
+  "voteAverage": 6.451,
+  "voteCount": 399,
+  "popularity": 2.6572,
+  "posterPath": "/pAImVnqBJwoFAKrcpAe17JjLGUs.jpg",
+  "similarToIds": [
+   455760,
+   455780,
+   69,
+   207,
+   219,
+   233,
+   234,
+   235,
+   182,
+   166,
+   456772,
+   1235637,
+   1042893,
+   841575,
+   644842,
+   644862,
+   676,
+   1550,
+   269712,
+   269739
+  ],
+  "recommendedIds": [
+   799766,
+   12104,
+   819,
+   28769,
+   27586,
+   53151,
+   28054,
+   14112,
+   109417,
+   2652,
+   14748,
+   241,
+   451751,
+   32119,
+   1592,
+   63287,
+   1677,
+   528761,
+   11761,
+   14299
+  ],
+  "productionCompanies": [
+   "Robert Stigwood Organization",
+   "Hemdale"
+  ],
+  "topCast": [
+   "Oliver Reed",
+   "Ann-Margret",
+   "Roger Daltrey",
+   "Elton John",
+   "Eric Clapton"
+  ],
+  "topCastDetail": [
+   {
+    "id": 936,
+    "name": "Oliver Reed",
+    "gender": 2
+   },
+   {
+    "id": 13567,
+    "name": "Ann-Margret",
+    "gender": 1
+   },
+   {
+    "id": 47096,
+    "name": "Roger Daltrey",
+    "gender": 2
+   },
+   {
+    "id": 11370,
+    "name": "Elton John",
+    "gender": 2
+   },
+   {
+    "id": 2585,
+    "name": "Eric Clapton",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1975-03-19",
+  "runtime": 111,
+  "director": "Ken Russell",
+  "directors": [
+   "Ken Russell"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Ken Russell",
+   "Robert Stigwood",
+   "Beryl Vertue"
+  ],
+  "title": "Tommy",
+  "year": 1975,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:218347": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+  "keywords": [
+   "based on novel or book",
+   "murder",
+   "dark comedy",
+   "pocket knife",
+   "misfortune",
+   "provocative",
+   "intense",
+   "bold",
+   "ominous"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt11218290",
+  "voteAverage": 7.5,
+  "voteCount": 325,
+  "popularity": 29.8756,
+  "posterPath": "/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+  "similarToIds": [
+   244447,
+   281519,
+   128331,
+   29549,
+   407,
+   430,
+   29501,
+   211698,
+   60715,
+   60741,
+   346,
+   313100,
+   313101,
+   29452,
+   211855,
+   281555,
+   287,
+   289,
+   292,
+   356
+  ],
+  "recommendedIds": [
+   73552,
+   71199,
+   67697,
+   106454,
+   249565,
+   241372,
+   81358,
+   92621,
+   80213,
+   284558,
+   220801,
+   292741,
+   236235,
+   39852,
+   61746,
+   291084,
+   156946,
+   197373,
+   119845,
+   67280
+  ],
+  "productionCompanies": [
+   "See-Saw Films",
+   "Sky Studios",
+   "fanboy"
+  ],
+  "topCast": [
+   "Ella Purnell",
+   "Jon Pointing",
+   "Calam Lynch",
+   "Jeremy Swift",
+   "Leah Harvey"
+  ],
+  "topCastDetail": [
+   {
+    "id": 989325,
+    "name": "Ella Purnell",
+    "gender": 1
+   },
+   {
+    "id": 2021396,
+    "name": "Jon Pointing",
+    "gender": 2
+   },
+   {
+    "id": 1826549,
+    "name": "Calam Lynch",
+    "gender": 2
+   },
+   {
+    "id": 3555,
+    "name": "Jeremy Swift",
+    "gender": 2
+   },
+   {
+    "id": 1765346,
+    "name": "Leah Harvey",
+    "gender": 3
+   }
+  ],
+  "firstAirDate": "2024-10-10",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Kirstie Swain"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 6,
+   "2": 6
+  },
+  "nextEpisodeToAir": {
+   "airDate": "2026-12-03",
+   "seasonNumber": 2,
+   "episodeNumber": 2
+  },
+  "lastEpisodeToAir": {
+   "airDate": "2026-11-26",
+   "seasonNumber": 2,
+   "episodeNumber": 1,
+   "name": "Why Did You Have to Ruin Everything?"
+  },
+  "currentSeasonFinale": {
+   "seasonNumber": 2,
+   "episodeCount": 6,
+   "finaleEpisodeNumber": 6,
+   "finaleDate": "2026-12-31"
+  },
+  "networks": [
+   "Sky Atlantic",
+   "Sky Showcase"
+  ],
+  "creatorCredits": [
+   "Kirstie Swain",
+   "Ella Jones",
+   "Emile Sherman"
+  ],
+  "title": "Sweetpea",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:243447": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "An under-skilled actress is sent away to a rural town to learn about love \u2013 will she find what she seeks in the village chief's son?",
+  "keywords": [
+   "countryside",
+   "based on novel or book",
+   "1970s",
+   "romcom",
+   "romance",
+   "lakorn",
+   "1980s"
+  ],
+  "originalLanguage": "th",
+  "imdbId": "tt21949130",
+  "voteAverage": 10.0,
+  "voteCount": 1,
+  "popularity": 2.3912,
+  "posterPath": "/eMbdQ1MrNsxRsqAl4yw1jCjn9Es.jpg",
+  "similarToIds": [
+   67073,
+   67084,
+   288480,
+   288481,
+   67135,
+   67136,
+   67143,
+   6100,
+   6108,
+   6127,
+   6008,
+   101988,
+   288659,
+   218493,
+   218559,
+   218563,
+   288590,
+   288596,
+   288599,
+   288602
+  ],
+  "recommendedIds": [
+   7406,
+   108255,
+   2062,
+   67265,
+   4586,
+   609,
+   70596,
+   18156,
+   1457,
+   6998,
+   114703,
+   39279,
+   29,
+   52,
+   494,
+   86129,
+   61865,
+   10180,
+   2455,
+   3845
+  ],
+  "productionCompanies": [
+   "Channel 3"
+  ],
+  "topCast": [
+   "Vachiravit Paisarnkulwong",
+   "Thunyaphat Phatrathinchaicherin",
+   "Nichaphat Chatchaipholrat",
+   "Nichakoon Khajornborirak",
+   "Passaranan Ussadamongkol"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1834147,
+    "name": "Vachiravit Paisarnkulwong",
+    "gender": 2
+   },
+   {
+    "id": 3777119,
+    "name": "Thunyaphat Phatrathinchaicherin",
+    "gender": 1
+   },
+   {
+    "id": 2177805,
+    "name": "Nichaphat Chatchaipholrat",
+    "gender": 1
+   },
+   {
+    "id": 2758427,
+    "name": "Nichakoon Khajornborirak",
+    "gender": 2
+   },
+   {
+    "id": 2230932,
+    "name": "Passaranan Ussadamongkol",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2024-01-22",
+  "episodeRunTime": 47,
+  "createdBy": [
+   "Palapon Pongpat"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 24,
+  "seasonEpisodeCounts": {
+   "1": 24
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2024-02-22",
+   "seasonNumber": 1,
+   "episodeNumber": 24,
+   "name": "Episode 24"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Channel 3"
+  ],
+  "creatorCredits": [
+   "Palapon Pongpat"
+  ],
+  "title": "My Love in the Countryside",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:310930": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Adapted from Novel by Jessica Hall. After a pack that never wanted her took her in, Ivy expected death. But on her 18th birthday, King Kyson, the last Royal, came not to save her, but to claim her. Now, his obsession awakens a dangerous bond, threatened by secrets that could tear them apart",
+  "keywords": [
+   "based on novel or book",
+   "romance",
+   "werewolf",
+   "vertical drama",
+   "lycan"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt38734771",
+  "voteAverage": 6.0,
+  "voteCount": 1,
+  "popularity": 0.1888,
+  "posterPath": "/ueL2iLxwK7HAQpe6s2t82SF6406.jpg",
+  "similarToIds": [
+   67084,
+   288476,
+   288480,
+   288481,
+   67135,
+   67136,
+   67143,
+   6100,
+   6108,
+   6127,
+   6008,
+   288659,
+   218493,
+   218559,
+   319871,
+   319874,
+   288584,
+   288596,
+   288599,
+   288602
+  ],
+  "recommendedIds": [
+   82104,
+   18165,
+   60556,
+   10424,
+   107365,
+   134865,
+   211288,
+   21762,
+   199001,
+   10545,
+   130464,
+   33907,
+   2883,
+   95004,
+   269,
+   81747,
+   89572,
+   102904,
+   2081,
+   67861
+  ],
+  "productionCompanies": [],
+  "topCast": [],
+  "topCastDetail": [],
+  "firstAirDate": "2025-12-13",
+  "episodeRunTime": 2,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 73,
+  "seasonEpisodeCounts": {
+   "1": 73
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2025-12-13",
+   "seasonNumber": 1,
+   "episodeNumber": 73,
+   "name": "Episode 73"
+  },
+  "currentSeasonFinale": null,
+  "networks": [],
+  "creatorCredits": [],
+  "title": "His Lost Lycan Luna",
+  "year": 2025,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:210944": {
+  "genres": [
+   "Mystery",
+   "Drama"
+  ],
+  "overview": "Weiha, Tawan and Nithan are best friends. While the three of them spent some fun times together; Weiha and Tawan both have more feelings for Nithan than just friends. But one day, suddenly, both Weiha's and Tawan's mothers die. Due to their simultaneous and mysterious deaths, Weiha and Tawan were separated from each other. How will the bond between the three friends change amid difficult life challenges? Will the friendship between Weiha and Tawan, who are in love with Nithan, turn into a three-way love triangle?",
+  "keywords": [
+   "love triangle",
+   "corruption",
+   "arranged marriage",
+   "investigation",
+   "friendship",
+   "love-hate relationship",
+   "revenge",
+   "romance",
+   "unrequited love",
+   "death",
+   "death of mother",
+   "vengeful",
+   "abuse of power",
+   "friends to enemies",
+   "best friends"
+  ],
+  "originalLanguage": "th",
+  "imdbId": "tt19632086",
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 2.5866,
+  "posterPath": "/r2rT7CaYfDc3tJhyemnKqPb0QuJ.jpg",
+  "similarToIds": [
+   6411,
+   250900,
+   6450,
+   250951,
+   250957,
+   6484,
+   6348,
+   68094,
+   135757,
+   135786,
+   68005,
+   68057,
+   68083,
+   68085,
+   36157,
+   36024,
+   36165,
+   36041,
+   320007,
+   320023
+  ],
+  "recommendedIds": [
+   259731,
+   227975,
+   69050,
+   83851,
+   71715,
+   39358,
+   250504,
+   61463,
+   237411,
+   61555,
+   4920,
+   279345,
+   156933,
+   2822,
+   61367,
+   2081,
+   230915,
+   272711,
+   93975,
+   157061
+  ],
+  "productionCompanies": [
+   "Change 2561",
+   "Viu",
+   "Amarin TV"
+  ],
+  "topCast": [
+   "Saran Sirilak",
+   "Iang Sittha Sapanuchart",
+   "Maprang Alrisa Kunkwaeng",
+   "Yuranunt Pamornmontri",
+   "Willie McIntosh"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2640334,
+    "name": "Saran Sirilak",
+    "gender": 2
+   },
+   {
+    "id": 2853075,
+    "name": "Iang Sittha Sapanuchart",
+    "gender": 2
+   },
+   {
+    "id": 3771377,
+    "name": "Maprang Alrisa Kunkwaeng",
+    "gender": 1
+   },
+   {
+    "id": 2373088,
+    "name": "Yuranunt Pamornmontri",
+    "gender": 2
+   },
+   {
+    "id": 1353576,
+    "name": "Willie McIntosh",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2022-09-24",
+  "episodeRunTime": 50,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 24,
+  "seasonEpisodeCounts": {
+   "1": 24
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2023-03-04",
+   "seasonNumber": 1,
+   "episodeNumber": 24,
+   "name": "Episode 24"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Amarin TV"
+  ],
+  "creatorCredits": [],
+  "title": "Fractured Friendship",
+  "year": 2022,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:35091": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Poldark is a television drama based on Winston Graham's novels of the same title. It was first transmitted on BBC Two across two seasons between 1975 and 1977. The adaptation covered all seven novels (of the eventual twelve) published up to the time.\n\nIn late 18th-century Cornwall, Ross Poldark loses his fianc\u00e9e, well-bred beauty Elizabeth, to his cousin Francis. He ends up marrying his servant, Demelza Carne, but his passion for Elizabeth simmers on for years. Meanwhile, he strives to make his derelict copper mines a success. Life is hard, smuggling is rife, and Ross finds himself taking the side of the underclass against the ruthless behaviour of his enemies, the greedy Warleggan clan.",
+  "keywords": [
+   "england",
+   "period drama",
+   "costume drama"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0075560",
+  "voteAverage": 6.9,
+  "voteCount": 19,
+  "popularity": 10.858,
+  "posterPath": "/cVmuMJfGftgeVk2mmhF7LnetbkC.jpg",
+  "similarToIds": [
+   288599,
+   288605,
+   250900,
+   60602,
+   60574,
+   94857,
+   185,
+   245518,
+   245524,
+   30829,
+   1401,
+   61697,
+   245549,
+   1370,
+   282856,
+   1457,
+   283013,
+   283014,
+   283087,
+   282909
+  ],
+  "recommendedIds": [
+   13561,
+   92875,
+   62084,
+   63033,
+   59674,
+   14264,
+   1457,
+   65805,
+   6998,
+   33155,
+   8042,
+   61697,
+   133908,
+   85862,
+   13892,
+   56484,
+   74447,
+   34539,
+   1021,
+   2489
+  ],
+  "productionCompanies": [
+   "BBC",
+   "London Films Productions",
+   "BBC Lionheart Television"
+  ],
+  "topCast": [
+   "Robin Ellis",
+   "Angharad Rees",
+   "Jill Townsend",
+   "Ralph Bates",
+   "Kevin McNally"
+  ],
+  "topCastDetail": [
+   {
+    "id": 140913,
+    "name": "Robin Ellis",
+    "gender": 2
+   },
+   {
+    "id": 199748,
+    "name": "Angharad Rees",
+    "gender": 1
+   },
+   {
+    "id": 103727,
+    "name": "Jill Townsend",
+    "gender": 1
+   },
+   {
+    "id": 101533,
+    "name": "Ralph Bates",
+    "gender": 2
+   },
+   {
+    "id": 2449,
+    "name": "Kevin McNally",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1975-10-05",
+  "episodeRunTime": 50,
+  "createdBy": [
+   "Winston Graham"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 29,
+  "seasonEpisodeCounts": {
+   "1": 16,
+   "2": 13
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1977-12-04",
+   "seasonNumber": 2,
+   "episodeNumber": 13,
+   "name": "Episode 29"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC One"
+  ],
+  "creatorCredits": [
+   "Winston Graham"
+  ],
+  "title": "Poldark",
+  "year": 1975,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:35115": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "1950s period drama based on the true story of a housewife and mother whose life is turned upside down by a handsome Polish man at her local dance hall.",
+  "keywords": [
+   "period drama",
+   "1950s"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt1584150",
+  "voteAverage": 5.9,
+  "voteCount": 11,
+  "popularity": 2.2798,
+  "posterPath": "/2R9hvtCrmw00VT9EkAZmR9VtP53.jpg",
+  "similarToIds": [
+   244432,
+   313161,
+   94857,
+   29398,
+   60602,
+   60574,
+   94617,
+   185,
+   29650,
+   620,
+   61184,
+   61260,
+   313702,
+   61498,
+   61567,
+   95729,
+   61444,
+   61457,
+   128849,
+   29853
+  ],
+  "recommendedIds": [
+   105883,
+   59134,
+   33155,
+   61933,
+   211180,
+   116761,
+   133908,
+   3828,
+   81747,
+   117303,
+   130464,
+   94617,
+   139064,
+   67265,
+   6127,
+   256711,
+   2199,
+   63033,
+   250988,
+   80335
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Sue Johnston",
+   "Billie Piper",
+   "Joe Armstrong",
+   "Alun Armstrong",
+   "Theo James"
+  ],
+  "topCastDetail": [
+   {
+    "id": 21553,
+    "name": "Sue Johnston",
+    "gender": 1
+   },
+   {
+    "id": 26076,
+    "name": "Billie Piper",
+    "gender": 1
+   },
+   {
+    "id": 202047,
+    "name": "Joe Armstrong",
+    "gender": 2
+   },
+   {
+    "id": 2629,
+    "name": "Alun Armstrong",
+    "gender": 2
+   },
+   {
+    "id": 587020,
+    "name": "Theo James",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2010-04-11",
+  "episodeRunTime": 90,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 2,
+  "seasonEpisodeCounts": {
+   "1": 2
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2010-04-18",
+   "seasonNumber": 1,
+   "episodeNumber": 2,
+   "name": "Part 2"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC One"
+  ],
+  "creatorCredits": [
+   "Nicola Shindler",
+   "Polly Hill",
+   "Hugo Heppell"
+  ],
+  "title": "A Passionate Woman",
+  "year": 2010,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:66498": {
+  "genres": [
+   "Drama",
+   "War & Politics"
+  ],
+  "overview": "Towards the Republic, also known as For the Sake of the Republic and Zou Xiang Gong He, is a Chinese historical television series first broadcast on CCTV in China from April to May 2003. The series is based on events that occurred in China between the late 19th century and early 20th century that led to the collapse of the Qing Dynasty and the founding of the Republic of China. Owing to its portrayal of historical issues deemed politically sensitive by the Chinese government, the series has been subject to censorship in mainland China.",
+  "keywords": [
+   "assassination",
+   "revolution",
+   "monarchy",
+   "martial law",
+   "royal family",
+   "politics",
+   "republicanism",
+   "empire",
+   "rebellion",
+   "historical",
+   "power struggle",
+   "1910s",
+   "democratization",
+   "1900s",
+   "qing dynasty"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": "tt1841462",
+  "voteAverage": 9.3,
+  "voteCount": 20,
+  "popularity": 14.581,
+  "posterPath": "/17F2KalYshlDoAp7pK5Pr6nJ7SP.jpg",
+  "similarToIds": [
+   5973,
+   67155,
+   6015,
+   218446,
+   6081,
+   288608,
+   102229,
+   29310,
+   60619,
+   60574,
+   94742,
+   1401,
+   213086,
+   213103,
+   96115,
+   61729,
+   1375,
+   1425,
+   1435,
+   61971
+  ],
+  "recommendedIds": [
+   32231,
+   7191,
+   72311,
+   92648,
+   396,
+   6015,
+   4194,
+   72645,
+   43121,
+   243224,
+   50878,
+   230835,
+   3824,
+   43020,
+   252414,
+   107371,
+   79611,
+   57276,
+   223911,
+   238680
+  ],
+  "productionCompanies": [
+   "China International Television Corporation \u4e2d\u56fd\u56fd\u9645\u7535\u89c6\u603b\u516c\u53f8 (CITVC)"
+  ],
+  "topCast": [
+   "L\u00fc Zhong",
+   "Wang Bing",
+   "Sun Chun",
+   "Ma Shaohua",
+   "Li Guangjie"
+  ],
+  "topCastDetail": [
+   {
+    "id": 555366,
+    "name": "L\u00fc Zhong",
+    "gender": 1
+   },
+   {
+    "id": 1624095,
+    "name": "Wang Bing",
+    "gender": 2
+   },
+   {
+    "id": 150152,
+    "name": "Sun Chun",
+    "gender": 2
+   },
+   {
+    "id": 134793,
+    "name": "Ma Shaohua",
+    "gender": 2
+   },
+   {
+    "id": 565344,
+    "name": "Li Guangjie",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2003-04-12",
+  "episodeRunTime": 45,
+  "createdBy": [
+   "Zhang Li"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 68,
+  "seasonEpisodeCounts": {
+   "1": 68
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2003-04-12",
+   "seasonNumber": 1,
+   "episodeNumber": 68,
+   "name": "Episode 68"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "CCTV",
+   "CCTV-1"
+  ],
+  "creatorCredits": [
+   "Zhang Li",
+   "\u80e1\u6069"
+  ],
+  "title": "For the Sake of the Republic",
+  "year": 2003,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:60605": {
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "overview": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
+  "keywords": [
+   "wales",
+   "homicide",
+   "village",
+   "investigation",
+   "man woman relationship",
+   "police",
+   "murder",
+   "tragedy",
+   "murderer",
+   "police detective",
+   "policeman",
+   "death",
+   "policewoman",
+   "family tragedy",
+   "trace"
+  ],
+  "originalLanguage": "cy",
+  "imdbId": "tt2575968",
+  "voteAverage": 7.219,
+  "voteCount": 114,
+  "popularity": 6.3209,
+  "posterPath": "/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
+  "similarToIds": [
+   787,
+   790,
+   764,
+   282153,
+   61178,
+   212412,
+   61335,
+   61352,
+   95485,
+   30083,
+   281555,
+   281565,
+   474,
+   485,
+   128712,
+   128720,
+   95326,
+   61219,
+   61223,
+   61244
+  ],
+  "recommendedIds": [
+   764,
+   39185,
+   3216,
+   262262,
+   2343,
+   2468,
+   44264,
+   587,
+   45194,
+   1167,
+   93168,
+   790,
+   6554,
+   97085,
+   61565,
+   3876,
+   46923,
+   39276,
+   4582,
+   33091
+  ],
+  "productionCompanies": [
+   "Fiction FACTory Filmproduktion",
+   "All3Media International",
+   "S4C"
+  ],
+  "topCast": [
+   "Richard Harrington",
+   "Mali Harries",
+   "Alex Harries",
+   "Hannah Daniel",
+   "Aneirin Hughes"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1231651,
+    "name": "Richard Harrington",
+    "gender": 2
+   },
+   {
+    "id": 192868,
+    "name": "Mali Harries",
+    "gender": 1
+   },
+   {
+    "id": 225462,
+    "name": "Alex Harries",
+    "gender": 0
+   },
+   {
+    "id": 1297933,
+    "name": "Hannah Daniel",
+    "gender": 1
+   },
+   {
+    "id": 1241459,
+    "name": "Aneirin Hughes",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2013-10-29",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Ed Talfan",
+   "Ed Thomas"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 3,
+  "numberOfEpisodes": 24,
+  "seasonEpisodeCounts": {
+   "1": 8,
+   "2": 8,
+   "3": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2016-12-18",
+   "seasonNumber": 3,
+   "episodeNumber": 8,
+   "name": "Episode 4: Part 2"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "S4C"
+  ],
+  "creatorCredits": [
+   "Ed Talfan",
+   "Ed Thomas"
+  ],
+  "title": "Hinterland",
+  "year": 2013,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:248757": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "The events of the series revolve around (Umm Mubarak) who suffers from the injustice and injustice of her husband (Abu Mubarak) and his constant insult to her, and the son (Mubarak) who suffers from the influence of bad friends, through his friend (Nasser), who swept him into the world of gambling and drugs, what will be the fate of that family?",
+  "keywords": [
+   "drugs",
+   "gambling addiction"
+  ],
+  "originalLanguage": "ar",
+  "imdbId": null,
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 0.843,
+  "posterPath": "/31iTpmmGgs5wIhYmnywDy6xVOtx.jpg",
+  "similarToIds": [
+   67586,
+   62687,
+   1906,
+   2204,
+   246717,
+   63351,
+   32398,
+   60574,
+   186,
+   61014,
+   61068,
+   95467,
+   900,
+   1414,
+   1396,
+   130330,
+   130209,
+   61985,
+   3322,
+   285234
+  ],
+  "recommendedIds": [
+   66676,
+   66830,
+   95004,
+   21762,
+   881,
+   33155,
+   10370,
+   90399,
+   638,
+   241372,
+   130464,
+   68780,
+   255570,
+   6127,
+   155278,
+   84007,
+   122194,
+   133908,
+   1054,
+   90870
+  ],
+  "productionCompanies": [
+   "Kuwait TV"
+  ],
+  "topCast": [
+   "Souad Abdullah",
+   "Sulaiman Al-Yaseen",
+   "Ahmad Al-Saleh",
+   "Hasan Ibrahim",
+   "Tariq Al-Ali"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1260609,
+    "name": "Souad Abdullah",
+    "gender": 1
+   },
+   {
+    "id": 2650856,
+    "name": "Sulaiman Al-Yaseen",
+    "gender": 2
+   },
+   {
+    "id": 2646906,
+    "name": "Ahmad Al-Saleh",
+    "gender": 2
+   },
+   {
+    "id": 3609028,
+    "name": "Hasan Ibrahim",
+    "gender": 2
+   },
+   {
+    "id": 1164288,
+    "name": "Tariq Al-Ali",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1992-03-05",
+  "episodeRunTime": 45,
+  "createdBy": [
+   "Zuhair Al Dujaili"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 1,
+  "seasonEpisodeCounts": {
+   "1": 1
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1992-03-05",
+   "seasonNumber": 1,
+   "episodeNumber": 1,
+   "name": "Pilot"
+  },
+  "currentSeasonFinale": null,
+  "networks": [],
+  "creatorCredits": [
+   "Zuhair Al Dujaili"
+  ],
+  "title": "Exiting  the abyss",
+  "year": 1992,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:248776": {
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "overview": "During an investigation into the murder of a high-ranking official at the Swedish Migration Agency, the main suspect is also found dead, and Jana immediately recognizes something on his scarred body.",
+  "keywords": [
+   "prosecutor",
+   "murder investigation",
+   "thriller",
+   "immigration officer"
+  ],
+  "originalLanguage": "sv",
+  "imdbId": "tt23781186",
+  "voteAverage": 6.1,
+  "voteCount": 7,
+  "popularity": 3.3218,
+  "posterPath": "/oKFxpw0NDPjbQpBuj44s22Xrifo.jpg",
+  "similarToIds": [
+   67152,
+   101984,
+   218342,
+   218348,
+   218353,
+   218363,
+   218364,
+   218538,
+   319860,
+   60622,
+   94821,
+   60585,
+   136,
+   30704,
+   1391,
+   1396,
+   1405,
+   96129,
+   61676,
+   282696
+  ],
+  "recommendedIds": [
+   86588,
+   119845,
+   4170,
+   138108,
+   87773,
+   2850,
+   31766,
+   10370,
+   85385,
+   126167,
+   292742,
+   75456,
+   157064,
+   226174,
+   130578,
+   76582,
+   135868,
+   61741,
+   158083,
+   95442
+  ],
+  "productionCompanies": [
+   "FLX",
+   "Viaplay Studios"
+  ],
+  "topCast": [
+   "Madeleine Martin",
+   "Pernilla August",
+   "Johan Ulveson",
+   "August Wittgenstein",
+   "Suzanne Reuter"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1107976,
+    "name": "Madeleine Martin",
+    "gender": 1
+   },
+   {
+    "id": 33190,
+    "name": "Pernilla August",
+    "gender": 1
+   },
+   {
+    "id": 88911,
+    "name": "Johan Ulveson",
+    "gender": 2
+   },
+   {
+    "id": 1247537,
+    "name": "August Wittgenstein",
+    "gender": 2
+   },
+   {
+    "id": 76331,
+    "name": "Suzanne Reuter",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2024-04-19",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Felix Herngren",
+   "Henrik Bj\u00f6rn"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6,
+  "seasonEpisodeCounts": {
+   "1": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2024-05-10",
+   "seasonNumber": 1,
+   "episodeNumber": 6,
+   "name": "Episode 6"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video"
+  ],
+  "creatorCredits": [
+   "Felix Herngren",
+   "Henrik Bj\u00f6rn",
+   "Sara Askel\u00f6f"
+  ],
+  "title": "Jana - Marked For Life",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:76360": {
+  "genres": [
+   "Documentary",
+   "TV Movie",
+   "Comedy"
+  ],
+  "overview": "Viewers will get a look at Parker and Stone's thought process as they approach a new episode and the 24/7 grind they subject themselves to each time the show is in production. The documentary also includes in-depth interviews with Parker and Stone about their working partnership and reflections on highlights from their careers.",
+  "keywords": [],
+  "originalLanguage": "en",
+  "imdbId": "tt2076781",
+  "voteAverage": 7.547,
+  "voteCount": 150,
+  "popularity": 1.305,
+  "posterPath": "/itnA0QZio9kzgI3jy1dTwQfutCg.jpg",
+  "similarToIds": [
+   38749,
+   492644,
+   4516,
+   5465,
+   12626,
+   12658,
+   8872,
+   8873,
+   2976,
+   2657,
+   11871,
+   491404,
+   262,
+   508,
+   9576,
+   9414,
+   9310,
+   9275,
+   9722,
+   482681
+  ],
+  "recommendedIds": [
+   63404,
+   592136,
+   259910,
+   72694,
+   42189,
+   896633,
+   17244,
+   482004,
+   473812,
+   14348,
+   801609,
+   36131,
+   58494,
+   36676,
+   40819,
+   539199,
+   489493,
+   25117,
+   455963,
+   253639
+  ],
+  "productionCompanies": [
+   "Comedy Central"
+  ],
+  "topCast": [
+   "Trey Parker",
+   "Matt Stone",
+   "Bill Hader",
+   "Anne Garefino",
+   "Frank C. Agnone II"
+  ],
+  "topCastDetail": [
+   {
+    "id": 34517,
+    "name": "Trey Parker",
+    "gender": 2
+   },
+   {
+    "id": 34518,
+    "name": "Matt Stone",
+    "gender": 2
+   },
+   {
+    "id": 19278,
+    "name": "Bill Hader",
+    "gender": 2
+   },
+   {
+    "id": 34523,
+    "name": "Anne Garefino",
+    "gender": 1
+   },
+   {
+    "id": 34524,
+    "name": "Frank C. Agnone II",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2011-10-09",
+  "runtime": 42,
+  "director": "Arthur Bradford",
+  "directors": [
+   "Arthur Bradford"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Arthur Bradford"
+  ],
+  "title": "6 Days to Air: The Making of South Park",
+  "year": 2011,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:291507": {
+  "genres": [
+   "Mystery",
+   "Drama"
+  ],
+  "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+  "keywords": [
+   "small town",
+   "cheerleader",
+   "ritual",
+   "female friendship",
+   "high school",
+   "lesbian relationship",
+   "coming of age",
+   "in the closet",
+   "guilt",
+   "catholic school",
+   "mass hysteria",
+   "lgbt teen",
+   "friends in love",
+   "dance team",
+   "teen drama"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt8014982",
+  "voteAverage": 8.0,
+  "voteCount": 165,
+  "popularity": 108.5867,
+  "posterPath": "/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+  "similarToIds": [
+   789,
+   668,
+   750,
+   764,
+   244813,
+   95612,
+   95620,
+   61178,
+   61135,
+   129140,
+   129141,
+   313727,
+   313730,
+   29749,
+   281666,
+   128703,
+   128715,
+   128567,
+   128570,
+   128586
+  ],
+  "recommendedIds": [
+   31917,
+   95259,
+   3475,
+   118958,
+   208397,
+   269,
+   89630,
+   110531,
+   103411,
+   125940,
+   79242,
+   255859,
+   76819,
+   69050,
+   113246,
+   46958,
+   253376,
+   126254,
+   82104,
+   117488
+  ],
+  "productionCompanies": [
+   "Felix Culpa",
+   "Ing\u00e9nue",
+   "North Road Television Studios"
+  ],
+  "topCast": [
+   "Kristina Bogic",
+   "Geena Meszaros",
+   "Sara Boustany",
+   "Nnamdi Asomugha",
+   "Louisa Krause"
+  ],
+  "topCastDetail": [
+   {
+    "id": 5183527,
+    "name": "Kristina Bogic",
+    "gender": 1
+   },
+   {
+    "id": 2850588,
+    "name": "Geena Meszaros",
+    "gender": 1
+   },
+   {
+    "id": 4705772,
+    "name": "Sara Boustany",
+    "gender": 1
+   },
+   {
+    "id": 213058,
+    "name": "Nnamdi Asomugha",
+    "gender": 2
+   },
+   {
+    "id": 131871,
+    "name": "Louisa Krause",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2026-11-11",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Quinn Shephard"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2026-11-11",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "Coming Out"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Netflix"
+  ],
+  "creatorCredits": [
+   "Quinn Shephard",
+   "Amy Israel",
+   "Sacha Ben Harroche"
+  ],
+  "title": "The Body",
+  "year": 2026,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:242845": {
+  "genres": [
+   "Crime",
+   "Documentary"
+  ],
+  "overview": "After a harrowing home invasion and kidnapping in 2015, a couple is accused of staging the ordeal when the woman reappears, haunting the couple with a new series of tortures.",
+  "keywords": [
+   "california",
+   "kidnapping",
+   "interview",
+   "true crime",
+   "boyfriend girlfriend relationship",
+   "ransom demand",
+   "strange",
+   "ex fianc\u00e9e",
+   "abduction",
+   "new relationship",
+   "unbelievable"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt22797582",
+  "voteAverage": 7.523,
+  "voteCount": 150,
+  "popularity": 2.1698,
+  "posterPath": "/y7dQEXvqzNxm3sFY3VV7PqKeHzB.jpg",
+  "similarToIds": [
+   313228,
+   60929,
+   95326,
+   282107,
+   281984,
+   95302,
+   244596,
+   281825,
+   212186,
+   212203,
+   313523,
+   60956,
+   128326,
+   278,
+   211909,
+   94902,
+   60750,
+   244510,
+   29393,
+   211942
+  ],
+  "recommendedIds": [
+   70249,
+   259259,
+   65824,
+   78,
+   255251,
+   58818,
+   90686,
+   61929,
+   66006,
+   248126,
+   62168,
+   72541,
+   212870,
+   85833,
+   21421,
+   222314,
+   277831,
+   209167,
+   103023,
+   196122
+  ],
+  "productionCompanies": [
+   "Ladywell Films",
+   "RAW"
+  ],
+  "topCast": [
+   "Aaron Quinn",
+   "Denise Huskins"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4515757,
+    "name": "Aaron Quinn",
+    "gender": 0
+   },
+   {
+    "id": 4515756,
+    "name": "Denise Huskins",
+    "gender": 0
+   }
+  ],
+  "firstAirDate": "2024-01-17",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 3,
+  "seasonEpisodeCounts": {
+   "1": 3
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2024-01-17",
+   "seasonNumber": 1,
+   "episodeNumber": 3,
+   "name": "Part Three: The Others"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Netflix"
+  ],
+  "creatorCredits": [
+   "Fiona Stourton",
+   "Rebecca North"
+  ],
+  "title": "American Nightmare",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "show:213134": {
+  "genres": [
+   "Documentary"
+  ],
+  "overview": "When a 20-year-old attempts to win a fighter jet in a Pepsi sweepstakes, he sets the stage for a David versus Goliath court battle for the history books.",
+  "keywords": [
+   "lawsuit",
+   "fighter jet",
+   "miniseries",
+   "sweepstakes",
+   "1990s"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt23022276",
+  "voteAverage": 6.803,
+  "voteCount": 150,
+  "popularity": 4.2496,
+  "posterPath": "/uRdZwrdUisIVux3qmW53P4EDynC.jpg",
+  "similarToIds": [
+   61132,
+   61362,
+   29692,
+   313228,
+   95568,
+   61314,
+   61255,
+   95637,
+   281982,
+   281999,
+   852,
+   855,
+   857,
+   128762,
+   95387,
+   61015,
+   313436,
+   313406,
+   95239,
+   212186
+  ],
+  "recommendedIds": [
+   4498,
+   1181,
+   229516,
+   92371,
+   15069,
+   223249,
+   42154,
+   3956,
+   105288,
+   86951,
+   3739,
+   262594,
+   32236,
+   38122,
+   43221,
+   4199,
+   204554,
+   65339,
+   31750,
+   113085
+  ],
+  "productionCompanies": [
+   "Boardwalk Pictures"
+  ],
+  "topCast": [
+   "John Leonard",
+   "Michael Patti",
+   "Todd Hoffman",
+   "Brian Swette",
+   "Linda Leonard"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3791550,
+    "name": "John Leonard",
+    "gender": 0
+   },
+   {
+    "id": 3819965,
+    "name": "Michael Patti",
+    "gender": 0
+   },
+   {
+    "id": 3833573,
+    "name": "Todd Hoffman",
+    "gender": 0
+   },
+   {
+    "id": 3833577,
+    "name": "Brian Swette",
+    "gender": 0
+   },
+   {
+    "id": 3833584,
+    "name": "Linda Leonard",
+    "gender": 0
+   }
+  ],
+  "firstAirDate": "2022-11-17",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 4,
+  "seasonEpisodeCounts": {
+   "1": 4
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2022-11-17",
+   "seasonNumber": 1,
+   "episodeNumber": 4,
+   "name": "Landing the Plane"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Netflix"
+  ],
+  "creatorCredits": [
+   "Theo James",
+   "Nick Boak",
+   "Andrew Fried"
+  ],
+  "title": "Pepsi, Where's My Jet?",
+  "year": 2022,
+  "type": "show",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:857497": {
+  "genres": [
+   "Documentary",
+   "Crime"
+  ],
+  "overview": "Key figures from an infamous 2004 incident between players and fans at an NBA game in Michigan discuss the fight, its fallout, and its lasting legacy.",
+  "keywords": [
+   "sports",
+   "fight",
+   "basketball",
+   "national basketball association (nba)",
+   "brawl",
+   "indiana pacers",
+   "detroit pistons"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt15085802",
+  "voteAverage": 7.291,
+  "voteCount": 151,
+  "popularity": 1.5961,
+  "posterPath": "/bjvxSGfghSNTgfVDf3nQ4sJCVJX.jpg",
+  "similarToIds": [
+   8421,
+   8940,
+   8908,
+   8923,
+   849058,
+   8592,
+   8382,
+   463088,
+   463104,
+   10793,
+   466661,
+   277733,
+   853844,
+   11350,
+   1246675,
+   656557,
+   854435,
+   1448303,
+   656692,
+   855041
+  ],
+  "recommendedIds": [
+   473415,
+   857732,
+   1662317,
+   455479,
+   1699155,
+   1360610,
+   1723460,
+   1141228,
+   477331,
+   810731,
+   782973,
+   797309,
+   1151353,
+   881198,
+   95006,
+   624372,
+   1400780,
+   1442440,
+   695476,
+   38868
+  ],
+  "productionCompanies": [
+   "Propagate Content",
+   "Stardust Frames",
+   "The Players' Tribune"
+  ],
+  "topCast": [
+   "Jermaine O'Neal",
+   "Stephen Jackson",
+   "Metta Sandiford-Artest",
+   "Reggie Miller",
+   "Donnie Walsh"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1231260,
+    "name": "Jermaine O'Neal",
+    "gender": 2
+   },
+   {
+    "id": 2669954,
+    "name": "Stephen Jackson",
+    "gender": 2
+   },
+   {
+    "id": 1514162,
+    "name": "Metta Sandiford-Artest",
+    "gender": 2
+   },
+   {
+    "id": 122447,
+    "name": "Reggie Miller",
+    "gender": 2
+   },
+   {
+    "id": 1315460,
+    "name": "Donnie Walsh",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2021-08-10",
+  "runtime": 69,
+  "director": "Floyd Russ",
+  "directors": [
+   "Floyd Russ"
+  ],
+  "belongsToCollection": {
+   "id": 1745820,
+   "name": "Untold Collection"
+  },
+  "creatorCredits": [
+   "Floyd Russ",
+   "Talin P. Middleton",
+   "Ryan Duffy"
+  ],
+  "title": "Untold: Malice at the Palace",
+  "year": 2021,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
+ },
+ "movie:1765072": {
+  "genres": [
+   "Documentary"
+  ],
+  "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+  "keywords": [
+   "california",
+   "husband wife relationship",
+   "texas",
+   "silicon valley",
+   "business woman",
+   "reenactment",
+   "voyeurism",
+   "disgraced",
+   "meta",
+   "independent film",
+   "crime documentary",
+   "suspenseful",
+   "fraudster",
+   "intense",
+   "biographical documentary"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt45368240",
+  "voteAverage": 8.5,
+  "voteCount": 284,
+  "popularity": 124.4499,
+  "posterPath": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+  "similarToIds": [
+   665907,
+   1653552,
+   863129,
+   18603,
+   1465927,
+   875952,
+   1465772,
+   686852,
+   1680596,
+   1273847,
+   1679751,
+   303342,
+   1476546,
+   1681417,
+   687883,
+   887910,
+   888917,
+   1274970,
+   915939,
+   1495044
+  ],
+  "recommendedIds": [
+   34015,
+   1591516,
+   1723460,
+   1061671,
+   653729,
+   42296,
+   1114590,
+   1214523,
+   1461714,
+   1141228,
+   1400780,
+   430830,
+   1472668,
+   852851,
+   1040603,
+   473415,
+   130612,
+   538002,
+   1550569,
+   565276
+  ],
+  "productionCompanies": [
+   "Blow Out Productions",
+   "To Be Formed",
+   "A24"
+  ],
+  "topCast": [
+   "Elizabeth Holmes",
+   "Nathan Fielder",
+   "Billy Evans",
+   "Amanda Seyfried",
+   "Christopher Abbott"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2269143,
+    "name": "Elizabeth Holmes",
+    "gender": 1
+   },
+   {
+    "id": 1212667,
+    "name": "Nathan Fielder",
+    "gender": 2
+   },
+   {
+    "id": 6462200,
+    "name": "Billy Evans",
+    "gender": 2
+   },
+   {
+    "id": 71070,
+    "name": "Amanda Seyfried",
+    "gender": 1
+   },
+   {
+    "id": 984629,
+    "name": "Christopher Abbott",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2026-10-16",
+  "runtime": 175,
+  "director": "Nathan Fielder",
+  "directors": [
+   "Nathan Fielder",
+   "Lance Oppenheim"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Nathan Fielder",
+   "Lance Oppenheim",
+   "Tatiana Bears"
+  ],
+  "title": "You Can See Everything",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-11-29"
  }
 }
