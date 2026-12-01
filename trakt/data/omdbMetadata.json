@@ -41272,5 +41272,77 @@
   "director": null,
   "rated": "TV-14",
   "fetchedAt": "2026-11-23"
+ },
+ "show:218347": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 5,
+   "raw": "Won 1 BAFTA Award. 2 wins & 5 nominations total"
+  },
+  "imdbRating": 7.2,
+  "imdbVotes": 23169,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-30"
+ },
+ "show:291507": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-30"
+ },
+ "show:242845": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 4,
+   "raw": "Nominated for 2 BAFTA Awards. 1 win & 4 nominations total"
+  },
+  "imdbRating": 7.5,
+  "imdbVotes": 24999,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-30"
+ },
+ "movie:1765072": {
+  "rottenTomatoes": null,
+  "metacritic": 98,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 7.9,
+  "imdbVotes": 165,
+  "director": "Nathan Fielder, Lance Oppenheim",
+  "rated": "R",
+  "fetchedAt": "2026-11-30"
  }
 }

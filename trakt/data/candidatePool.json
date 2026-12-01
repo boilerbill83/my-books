@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T12:19:53.246Z",
+    "generatedAt": "2026-11-29T18:23:50.513Z",
     "count": 494,
     "capPerType": 200
   },
@@ -4248,17 +4248,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:135250",
-      "ids": {
-        "tmdb": 135250
-      },
-      "title": "Mike",
-      "year": 2022,
-      "source": "book-theme-explore",
-      "discoveredVia": "book-theme:biography"
-    },
-    {
-      "type": "show",
       "titleKey": "show:80054",
       "ids": {
         "tmdb": 80054
@@ -4849,17 +4838,6 @@
       "discoveredVia": "Comedy"
     },
     {
-      "type": "show",
-      "titleKey": "show:94813",
-      "ids": {
-        "tmdb": 94813
-      },
-      "title": "The Devil Next Door",
-      "year": 2019,
-      "source": "genre-explore",
-      "discoveredVia": "Documentary"
-    },
-    {
       "type": "movie",
       "titleKey": "movie:823452",
       "ids": {
@@ -5111,16 +5089,6 @@
       "discoveredVia": "Thriller"
     },
     {
-      "type": "show",
-      "titleKey": "show:211288",
-      "ids": {
-        "tmdb": 211288
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 5
-    },
-    {
       "type": "movie",
       "titleKey": "movie:1307373",
       "ids": {
@@ -5130,17 +5098,6 @@
       "year": 2026,
       "source": "genre-explore",
       "discoveredVia": "Thriller"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:1300968",
-      "ids": {
-        "tmdb": 1300968
-      },
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Action"
     },
     {
       "type": "movie",
@@ -5163,6 +5120,49 @@
       "year": 2021,
       "source": "genre-explore",
       "discoveredVia": "War & Politics"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:218347",
+      "ids": {
+        "tmdb": 218347
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 6
+    },
+    {
+      "type": "show",
+      "titleKey": "show:291507",
+      "ids": {
+        "tmdb": 291507
+      },
+      "title": "The Body",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Mystery"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:242845",
+      "ids": {
+        "tmdb": 242845
+      },
+      "title": "American Nightmare",
+      "year": 2024,
+      "source": "genre-explore",
+      "discoveredVia": "Documentary"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1765072",
+      "ids": {
+        "tmdb": 1765072
+      },
+      "title": "You Can See Everything",
+      "year": 2026,
+      "source": "book-theme-explore",
+      "discoveredVia": "book-theme:tech history"
     }
   ]
 }
