@@ -36,23 +36,43 @@ console.log(`Loaded: ${watchedMovies.length} watched movies, ${watchedShows.leng
 
 // ── Summary stats (trust Trakt's own precomputed totals, don't re-derive) ──
 
+// Trakt's own user-stats.json is trusted when it has real numbers, but the
+// 2026-11-15 export onward shipped it with every total at 0 (rating
+// distribution all zeros too) while the real lists were full — the dashboard
+// then showed "0 movies watched". `??` only falls back on null/undefined, not
+// 0, so a zero-filled stats file slipped straight through. Anything the
+// stats file reports as 0/missing is now derived from the real lists instead.
+const pos = v => (typeof v === 'number' && v > 0 ? v : null);
+const epEvents = history.filter(e => e.type === 'episode').length;
+const movieEvents = history.filter(e => e.type === 'movie').length;
+
+// Minutes: stats value if real, else estimated from TMDB runtimes already cached
+// in enrichedMetadata.json (movie runtime; show episode length, default 45 min).
+let meta = {};
+try { meta = JSON.parse(fs.readFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'trakt', 'data', 'enrichedMetadata.json'), 'utf8')); } catch {}
+const estMovieMinutes = watchedMovies.reduce((a, m) => a + (m.plays || 1) * (meta[`movie:${m.movie?.ids?.tmdb}`]?.runtime || 110), 0);
+const estEpisodeMinutes = watchedShows.reduce((a, s) => a + (s.plays || 0) * (meta[`show:${s.show?.ids?.tmdb}`]?.episodeRunTime || 45), 0);
+
 const summary = {
-  moviesWatched: stats.movies?.watched ?? watchedMovies.length,
-  moviesPlays: stats.movies?.plays ?? null,
-  moviesRatings: stats.movies?.ratings ?? ratingsMovies.length,
-  moviesMinutes: stats.movies?.minutes ?? null,
-  showsWatched: stats.shows?.watched ?? watchedShows.length,
-  showsRatings: stats.shows?.ratings ?? ratingsShows.length,
-  episodesWatched: stats.episodes?.watched ?? null,
-  episodesPlays: stats.episodes?.plays ?? null,
-  episodesMinutes: stats.episodes?.minutes ?? null,
-  totalRatings: stats.ratings?.total ?? (ratingsMovies.length + ratingsShows.length),
+  moviesWatched: pos(stats.movies?.watched) ?? watchedMovies.length,
+  moviesPlays: pos(stats.movies?.plays) ?? (movieEvents || watchedMovies.reduce((a, m) => a + (m.plays || 1), 0)),
+  moviesRatings: pos(stats.movies?.ratings) ?? ratingsMovies.length,
+  moviesMinutes: pos(stats.movies?.minutes) ?? Math.round(estMovieMinutes),
+  showsWatched: pos(stats.shows?.watched) ?? watchedShows.length,
+  showsRatings: pos(stats.shows?.ratings) ?? ratingsShows.length,
+  episodesWatched: pos(stats.episodes?.watched) ?? (epEvents || watchedShows.reduce((a, s) => a + (s.plays || 0), 0)),
+  episodesPlays: pos(stats.episodes?.plays) ?? (epEvents || watchedShows.reduce((a, s) => a + (s.plays || 0), 0)),
+  episodesMinutes: pos(stats.episodes?.minutes) ?? Math.round(estEpisodeMinutes),
+  totalRatings: pos(stats.ratings?.total) ?? (ratingsMovies.length + ratingsShows.length),
 };
 summary.totalMinutes = (summary.moviesMinutes || 0) + (summary.episodesMinutes || 0);
 summary.totalHours = Math.round(summary.totalMinutes / 60);
 
-const ratingDistribution = stats.ratings?.distribution ||
-  Object.fromEntries([1,2,3,4,5,6,7,8,9,10].map(n => [n, 0]));
+let ratingDistribution = stats.ratings?.distribution;
+if (!ratingDistribution || Object.values(ratingDistribution).reduce((a, b) => a + b, 0) === 0) {
+  ratingDistribution = Object.fromEntries([1,2,3,4,5,6,7,8,9,10].map(n => [n, 0]));
+  for (const r of [...ratingsMovies, ...ratingsShows]) if (r.rating >= 1 && r.rating <= 10) ratingDistribution[r.rating]++;
+}
 {
   const total = Object.values(ratingDistribution).reduce((a, b) => a + b, 0);
   const weighted = Object.entries(ratingDistribution).reduce((a, [k, v]) => a + Number(k) * v, 0);
