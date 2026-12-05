@@ -187,18 +187,28 @@ function makePlaceholder(title, author, color) {
 function coverHtml(book) {
   const color = hashColor(book.bookKey || book.title);
   const isbn  = book.isbn13 || book.isbn;
+  const olUrl = isbn ? `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg` : null;
   // If coverUrl is an OL URL but we also have isbn13, prefer isbn13 (more reliable edition match).
   // Otherwise use coverUrl as-is, then fall back to isbn-based OL, then async Google Books.
   const isOLCoverUrl = (book.coverUrl || '').includes('covers.openlibrary.org');
   const staticUrl = (isOLCoverUrl && book.isbn13)
     ? `https://covers.openlibrary.org/b/isbn/${book.isbn13}-M.jpg`
-    : book.coverUrl || (isbn ? `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg` : null);
+    : book.coverUrl || olUrl;
 
   if (staticUrl) {
+    // Offer a same-page OL-by-ISBN retry as a *second* static fallback,
+    // tried before the async Google Books search -- it needs no API key
+    // and sits on a different host, so a book whose stored coverUrl has
+    // simply gone dead (common for Google Books-hosted images) isn't
+    // funneled straight into Google's shared, keyless, easily-rate-limited
+    // volumes-search endpoint on every single cache miss. Skipped when the
+    // static URL we're about to try already IS that same OL URL, so a
+    // dead OL cover doesn't retry itself before reaching Google.
+    const olRetry = (isbn && staticUrl !== olUrl) ? olUrl : '';
     return `<div class="book-cover" style="background:${color}">
       <img src="${esc(staticUrl)}" alt="${esc(book.title)} cover"
            data-title="${esc(book.title)}" data-author="${esc(book.author)}"
-           data-color="${color}" class="cover-img" loading="lazy" />
+           data-color="${color}" data-ol-retry="${esc(olRetry)}" class="cover-img" loading="lazy" />
     </div>`;
   }
   // No static cover — render placeholder and tag for async lookup
@@ -236,10 +246,34 @@ function attachCoverFallbacks() {
       }
     };
 
+    // Preloads the OL-by-ISBN retry off-DOM so a dead/blank response never
+    // flashes into view -- swaps it in on a real load, otherwise moves on
+    // to the Google Books search exactly as if OL had never been tried.
+    const tryOlRetry = () => {
+      const { title, author, color, olRetry } = img.dataset;
+      const wrap = img.parentElement;
+      if (!wrap?.isConnected) return;
+      const probe = new Image();
+      probe.addEventListener('load', () => {
+        if (!wrap.isConnected) return;
+        if (probe.naturalWidth <= 1 || probe.naturalHeight <= 1) { tryGoogleFallback(); return; }
+        wrap.innerHTML = `<img src="${esc(olRetry)}" alt="${esc(title)} cover"
+          data-title="${esc(title)}" data-author="${esc(author)}"
+          data-color="${esc(color)}" class="cover-img" loading="lazy" />`;
+      });
+      probe.addEventListener('error', () => { if (wrap.isConnected) tryGoogleFallback(); });
+      probe.src = olRetry;
+    };
+
+    const handleFailure = () => {
+      if (img.dataset.olRetry) tryOlRetry();
+      else tryGoogleFallback();
+    };
+
     img.addEventListener('load', () => {
-      if (img.naturalWidth <= 1 || img.naturalHeight <= 1) tryGoogleFallback();
+      if (img.naturalWidth <= 1 || img.naturalHeight <= 1) handleFailure();
     });
-    img.addEventListener('error', tryGoogleFallback);
+    img.addEventListener('error', handleFailure);
   });
 }
 
