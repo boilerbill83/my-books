@@ -20,6 +20,7 @@ const state = {
 // DOM refs
 const statusDot           = document.getElementById('statusDot');
 const statusText          = document.getElementById('statusText');
+const dataFreshnessNote   = document.getElementById('dataFreshnessNote');
 const analyticsTiles      = document.getElementById('analyticsTiles');
 const ratingDonut         = document.getElementById('ratingDonut');
 const insightsList        = document.getElementById('insightsList');
@@ -1161,10 +1162,39 @@ dismissForm.addEventListener('submit', e => {
   dismiss(new FormData(dismissForm).get('dismissReason'));
 });
 
+// ── Data freshness note ─────────────────────────────────────────────────
+// How many days since anything under data/ was last committed -- a real,
+// live signal (the most recent commit GitHub actually has), not a
+// timestamp a workflow has to remember to write. Public-repo commit
+// history is reachable unauthenticated with CORS enabled, so this is a
+// single plain fetch with no token. Fails silently (note stays hidden)
+// on a rate limit or network hiccup -- this is a nice-to-have, never
+// something that should block or break the rest of the page.
+async function renderDataFreshness() {
+  try {
+    const res = await fetch(
+      'https://api.github.com/repos/boilerbill83/my-books/commits?path=data&per_page=1'
+    );
+    if (!res.ok) return;
+    const commits = await res.json();
+    const dateStr = commits?.[0]?.commit?.committer?.date || commits?.[0]?.commit?.author?.date;
+    if (!dateStr) return;
+    const committed = new Date(dateStr);
+    const days = Math.floor((Date.now() - committed.getTime()) / 86_400_000);
+    const when = days <= 0 ? 'today' : days === 1 ? 'yesterday' : `${days} days ago`;
+    const dateLabel = committed.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    dataFreshnessNote.innerHTML = `📅 Data last refreshed <strong>${when}</strong> (${dateLabel})`;
+    dataFreshnessNote.hidden = false;
+  } catch {
+    // leave hidden -- same graceful-degrade as every other optional fetch here
+  }
+}
+
 // ── Bootstrap ──────────────────────────────────────────────────────────────
 
 async function initialize() {
   setStatus('Loading…', 'loading');
+  renderDataFreshness(); // fire-and-forget, never blocks the real page load
   await load();
   // currentlyReading.json is kept fresh by the GitHub Action (every 6 hours).
   // Fall back to goodreadsData.json if the file is empty.

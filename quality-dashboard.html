@@ -663,7 +663,20 @@
           wrap.innerHTML = '<div class="qd-empty">None currently identified.</div>';
           return;
         }
-        findings.forEach(f => {
+        // Resolved findings always sink to the bottom regardless of impact
+        // (they're a record, not something to act on); within each status
+        // tier, rank by impact high to low. A finding with no numeric
+        // impact sorts after every finding that has one, rather than
+        // defaulting to 0 and outranking a real low-impact finding.
+        const sorted = [...findings].sort((a, b) => {
+          if ((a.status === 'resolved') !== (b.status === 'resolved')) {
+            return a.status === 'resolved' ? 1 : -1;
+          }
+          const ai = typeof a.impact === 'number' ? a.impact : -1;
+          const bi = typeof b.impact === 'number' ? b.impact : -1;
+          return bi - ai;
+        });
+        sorted.forEach(f => {
           const card = document.createElement('div'); card.className = 'qd-opp';
           const head = document.createElement('div'); head.className = 'qd-opp-head';
           const title = document.createElement('div'); title.className = 'qd-opp-title'; title.textContent = f.title;
