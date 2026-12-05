@@ -141,7 +141,16 @@ def enrich_file(path, books_key):
     added   = 0
 
     for book in books:
-        if books_key == 'books' and book.get('shelf') != 'to-read':
+        # Originally to-read-only; extended to cover read-shelf books too
+        # (Dec 2026) -- a read book missing a reliable coverUrl has no
+        # source of a cover at all besides the live site's own client-side
+        # fallback, which depends on an unauthenticated Google Books API
+        # call that now hard-fails (confirmed: 0-queries/day quota on an
+        # unauthenticated request, not a transient rate limit). Same
+        # reasoning Session 15 already used to drop enrich_isbn.py's
+        # identical to-read-only restriction: not scoring-critical, but
+        # real incompleteness regardless of shelf.
+        if books_key == 'books' and book.get('shelf') not in ('to-read', 'read'):
             continue
 
         # Skip if already has a reliable (non-OL) coverUrl
@@ -163,6 +172,18 @@ def enrich_file(path, books_key):
             print(f'    → {url[:70]}')
             changed = True
             added  += 1
+            # Save after every real find rather than once at the end of the
+            # whole file's loop. The newly-expanded read-shelf scope makes a
+            # single goodreadsData.json pass hundreds of books long (up to
+            # 3 real network calls each); a run that hits the workflow's
+            # 45-minute timeout partway through used to lose every book
+            # found so far, not just the one in flight. json.dump(indent=2)
+            # confirmed round-trips byte-identical against this file's real
+            # on-disk format (checked before this change), so writing it
+            # repeatedly is safe, not just a one-off convenience.
+            with open(path, 'w') as f:
+                json.dump(data, f, indent=2)
+                f.write('\n')
         else:
             print(f'    → not found')
 
