@@ -1154,7 +1154,7 @@ function renderTasteLine(genreStats, crowdCompare, castStats, tenRatedCount) {
 async function load() {
   const { dashboard: d, library, watchlist, candidatePool, enrichedMeta, omdbMeta, feedback,
           llmTags, reviewedTags, currentlyWatching, coWatchTags, upcomingSeasons, personMeta,
-          currentlyWatchingFeature, familyWatchlist, bookThemeCounts, nextWatchPins, nextWatchFacts, coWatchProgress,
+          currentlyWatchingFeature, familyWatchlist, bookThemeCounts, nextWatchPins, nextWatchFacts, coWatchProgress, coWatchWatchingNow,
           manualStars, watchTiers
         } = await loadAllData();
 
@@ -1230,8 +1230,14 @@ async function load() {
   renderRecPanel('movieRecDrama', mvWl.filter(c => !isLight(c)), mvCand.filter(c => !isLight(c)), enrichedMeta, omdbMeta, llmTags, reviewedTags, personMeta, 3);
 
   const coWatchRows = computeCoWatchRows(coWatchKeys, library, watchlist, candidatePool, fromWatchlist, fromCandidates, currentlyWatching, enrichedMeta, upcomingSeasons, coWatchProgress);
-  renderCoWatchCards('coWatchCards', coWatchRows, enrichedMeta, omdbMeta, llmTags, reviewedTags);
-  renderTogetherHero(coWatchRows, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  // coWatchProgress.json's watchingNow (when set) is the explicit list of shows being watched together right now.
+  const coWatchShown = coWatchWatchingNow ? coWatchRows.filter(r => coWatchWatchingNow.includes(r.titleKey)) : coWatchRows;
+  renderCoWatchCards('coWatchCards', coWatchShown, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  renderTogetherHero(coWatchShown, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  if (coWatchWatchingNow && !coWatchShown.length) {
+    const cards = document.getElementById('coWatchCards');
+    if (cards) cards.innerHTML = '<p class="tk-muted" style="margin:8px 0">Nothing in progress together right now. 🍿</p>';
+  }
   // Bill, 2026-10-19: "I dont want to toggle views anymore" — cards only.
   // Bill: "'What's Airing' show this as a table but still include the
   // cover image" — the card/table toggle this section used to have is

@@ -602,6 +602,8 @@ async function loadAllData() {
   const omdbMeta = mergeScrapedShowRatings(omdbMetaRaw, scrapedShowRatings);
   const bookThemeCounts = computeBookThemeCounts(goodreadsData);
   const coWatchProgress = coWatchProgressRaw?.overrides || {};
+  // Explicit "what we're watching together right now" list (Bill: "we're watching nothing right now"). null = not set, fall back to auto-detect.
+  const coWatchWatchingNow = Array.isArray(coWatchProgressRaw?.watchingNow) ? coWatchProgressRaw.watchingNow : null;
   // Give each Family Watch List title its real Trakt ids (slug) from the
   // Trakt-derived lists so the title can link to its Trakt page.
   const idsByKey = new Map();
@@ -611,7 +613,7 @@ async function loadAllData() {
   if (familyWatchlist?.titles) {
     familyWatchlist.titles = familyWatchlist.titles.map(t => ({ ...t, ids: t.ids || idsByKey.get(t.titleKey) }));
   }
-  return { dashboard, library, watchlist, candidatePool, enrichedMeta, omdbMeta, feedback, llmTags, reviewedTags, currentlyWatching, coWatchTags, upcomingSeasons, personMeta, currentlyWatchingFeature, familyWatchlist, releaseLog, bookThemeCounts, nextWatchFacts, nextWatchPins, coWatchProgress, manualStars, watchTiers };
+  return { dashboard, library, watchlist, candidatePool, enrichedMeta, omdbMeta, feedback, llmTags, reviewedTags, currentlyWatching, coWatchTags, upcomingSeasons, personMeta, currentlyWatchingFeature, familyWatchlist, releaseLog, bookThemeCounts, nextWatchFacts, nextWatchPins, coWatchProgress, coWatchWatchingNow, manualStars, watchTiers };
 }
 
 // Best Matches (Discover) and Prediction Misses (Quality) are two views of
