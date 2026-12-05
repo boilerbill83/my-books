@@ -300,7 +300,21 @@ section { padding: 14px 0; }
   width: 100%; height: 100%;
   object-fit: cover;
 }
-.otd-book-icon { font-size: 1.4rem; z-index: 0; }
+/* The On This Day cover reuses coverHtml()'s shared .book-cover markup
+   (same static-cover + OpenLibrary-retry + Google Books fallback chain
+   as the recommendation grid) rather than its own one-off <img> with no
+   fallback -- scaled down to this card's fixed 60x88 footprint instead
+   of the grid's flexible-width sizing, and with the placeholder's
+   title/author text hidden since there's no room to show it legibly. */
+.otd-cover .book-cover {
+  width: 100%; height: 100%;
+  aspect-ratio: auto;
+  margin: 0;
+}
+.otd-cover .cover-placeholder { padding: 2px; gap: 0; }
+.otd-cover .cover-icon { font-size: 1.4rem; }
+.otd-cover .cover-title,
+.otd-cover .cover-author { display: none; }
 .otd-info      { display: flex; flex-direction: column; gap: 3px; }
 .otd-title     { font-family: var(--font-serif); font-size: 1rem; font-weight: 700; line-height: 1.25; }
 .otd-author    { font-size: 0.82rem; color: var(--text-muted); font-style: italic; }

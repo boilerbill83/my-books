@@ -631,9 +631,6 @@ function renderOnThisDay() {
   const book     = matches[Math.floor(Math.random() * matches.length)];
   const year     = parseInt(book.dateRead.slice(0, 4));
   const yearsAgo = today.getFullYear() - year;
-  const color    = hashColor(book.bookKey || book.title);
-  const isbn     = book.isbn13 || book.isbn;
-  const coverUrl = isbn ? `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg` : '';
 
   onThisDay.hidden   = false;
   onThisDay.innerHTML = `
@@ -646,10 +643,7 @@ function renderOnThisDay() {
         </div>
       </div>
       <div class="otd-body">
-        <div class="otd-cover" style="background:${color}">
-          ${coverUrl ? `<img src="${esc(coverUrl)}" alt="" onerror="this.style.display='none'" />` : ''}
-          <span class="otd-book-icon">📖</span>
-        </div>
+        <div class="otd-cover">${coverHtml(book)}</div>
         <div class="otd-info">
           <div class="otd-title">${esc(book.title)}</div>
           <div class="otd-author">by ${esc(book.author)}</div>
