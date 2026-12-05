@@ -1,9 +1,23 @@
 {
-  "titleKey": null,
-  "titleKeys": [
-    "show:288673",
-    "show:95480"
-  ],
-  "setAt": "2026-11-05T00:00:00.000Z",
-  "note": "Bill said (2026-11-05) he is currently watching Carrie (show:288673) and Slow Horses (show:95480). With 2+ titleKeys the hero shows a compact card per show; a single titleKey uses the full hero with facts. Update or clear when he names a different current watch."
+  "titleKey": "show:247718",
+  "titleKeys": [],
+  "setAt": "2026-12-05T00:00:00.000Z",
+  "note": "Bill said (2026-12-05) he is currently watching MobLand (show:247718). A single titleKey uses the full hero with facts; 2+ titleKeys (titleKeys array) show a compact card per show. Update or clear when he names a different current watch. Facts must stay spoiler-free (see CLAUDE.md).",
+  "facts": [
+    {
+      "text": "MobLand began life as \"The Donovans,\" a planned Ray Donovan spin-off; in October 2024 Paramount+ dropped that plan and reworked it into a standalone series.",
+      "source": "https://www.slashfilm.com/1826503/mobland-spin-off-crime-series-ray-donovan",
+      "sourceLabel": "/Film"
+    },
+    {
+      "text": "It reunites Tom Hardy and director Guy Ritchie for the first time since their 2008 film RocknRolla.",
+      "source": "https://www.ctvnews.ca/entertainment/article/tom-hardy-and-guy-ritchie-reunite-for-gritty-crime-series-mobland/",
+      "sourceLabel": "CTV News"
+    },
+    {
+      "text": "Ronan Bennett, creator of Top Boy, created the series and wrote it with Jez Butterworth, and Ritchie directed the first two episodes himself.",
+      "source": "https://wikiwand.com/en/articles/MobLand",
+      "sourceLabel": "Wikipedia"
+    }
+  ]
 }

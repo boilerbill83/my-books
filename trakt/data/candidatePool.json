@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-11-05T16:31:37.256Z",
-    "count": 493,
+    "generatedAt": "2026-12-05T14:49:34.586Z",
+    "count": 494,
     "capPerType": 200
   },
   "titles": [
@@ -1300,16 +1300,6 @@
       "titleKey": "show:93544",
       "ids": {
         "tmdb": 93544
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 2
-    },
-    {
-      "type": "show",
-      "titleKey": "show:202879",
-      "ids": {
-        "tmdb": 202879
       },
       "title": null,
       "year": null,
@@ -4258,17 +4248,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:135250",
-      "ids": {
-        "tmdb": 135250
-      },
-      "title": "Mike",
-      "year": 2022,
-      "source": "book-theme-explore",
-      "discoveredVia": "book-theme:biography"
-    },
-    {
-      "type": "show",
       "titleKey": "show:80054",
       "ids": {
         "tmdb": 80054
@@ -4342,16 +4321,6 @@
       "source": "bill-manual"
     },
     {
-      "type": "show",
-      "titleKey": "show:95556",
-      "ids": {
-        "tmdb": 95556
-      },
-      "title": null,
-      "year": null,
-      "source": "bill-manual"
-    },
-    {
       "type": "movie",
       "titleKey": "movie:387426",
       "ids": {
@@ -4415,28 +4384,6 @@
       "year": 2018,
       "source": "genre-explore",
       "discoveredVia": "Comedy"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:675353",
-      "ids": {
-        "tmdb": 675353
-      },
-      "title": "Sonic the Hedgehog 2",
-      "year": 2022,
-      "source": "genre-explore",
-      "discoveredVia": "Adventure"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:810171",
-      "ids": {
-        "tmdb": 810171
-      },
-      "title": "The Valet",
-      "year": 2022,
-      "source": "genre-explore",
-      "discoveredVia": "Romance"
     },
     {
       "type": "movie",
@@ -4859,16 +4806,6 @@
     },
     {
       "type": "movie",
-      "titleKey": "movie:986966",
-      "ids": {
-        "tmdb": 986966
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 7
-    },
-    {
-      "type": "movie",
       "titleKey": "movie:1325678",
       "ids": {
         "tmdb": 1325678
@@ -4899,17 +4836,6 @@
       "year": 2026,
       "source": "genre-explore",
       "discoveredVia": "Comedy"
-    },
-    {
-      "type": "show",
-      "titleKey": "show:94813",
-      "ids": {
-        "tmdb": 94813
-      },
-      "title": "The Devil Next Door",
-      "year": 2019,
-      "source": "genre-explore",
-      "discoveredVia": "Documentary"
     },
     {
       "type": "movie",
@@ -5100,27 +5026,6 @@
     },
     {
       "type": "movie",
-      "titleKey": "movie:464502",
-      "ids": {
-        "tmdb": 464502
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 9
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:508763",
-      "ids": {
-        "tmdb": 508763
-      },
-      "title": "A Dog's Way Home",
-      "year": 2019,
-      "source": "genre-explore",
-      "discoveredVia": "Adventure"
-    },
-    {
-      "type": "movie",
       "titleKey": "movie:1504358",
       "ids": {
         "tmdb": 1504358
@@ -5129,17 +5034,6 @@
       "year": 2026,
       "source": "genre-explore",
       "discoveredVia": "Music"
-    },
-    {
-      "type": "show",
-      "titleKey": "show:108298",
-      "ids": {
-        "tmdb": 108298
-      },
-      "title": "Challenger: The Final Flight",
-      "year": 2020,
-      "source": "genre-explore",
-      "discoveredVia": "Documentary"
     },
     {
       "type": "movie",
@@ -5151,6 +5045,124 @@
       "year": 2017,
       "source": "book-theme-explore",
       "discoveredVia": "book-theme:legal"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:938150",
+      "ids": {
+        "tmdb": 938150
+      },
+      "title": "Wardriver",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Thriller"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:284605",
+      "ids": {
+        "tmdb": 284605
+      },
+      "title": null,
+      "year": null,
+      "source": "bill-manual"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:211178",
+      "ids": {
+        "tmdb": 211178
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 6
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:891621",
+      "ids": {
+        "tmdb": 891621
+      },
+      "title": "Wild Horse Nine",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Thriller"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1307373",
+      "ids": {
+        "tmdb": 1307373
+      },
+      "title": "Wasteman",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Thriller"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:472674",
+      "ids": {
+        "tmdb": 472674
+      },
+      "title": "The Goldfinch",
+      "year": 2019,
+      "source": "genre-explore",
+      "discoveredVia": "Mystery"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:131651",
+      "ids": {
+        "tmdb": 131651
+      },
+      "title": "Turning Point: 9/11 and the War on Terror",
+      "year": 2021,
+      "source": "genre-explore",
+      "discoveredVia": "War & Politics"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:218347",
+      "ids": {
+        "tmdb": 218347
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 6
+    },
+    {
+      "type": "show",
+      "titleKey": "show:291507",
+      "ids": {
+        "tmdb": 291507
+      },
+      "title": "The Body",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Mystery"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:242845",
+      "ids": {
+        "tmdb": 242845
+      },
+      "title": "American Nightmare",
+      "year": 2024,
+      "source": "genre-explore",
+      "discoveredVia": "Documentary"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1765072",
+      "ids": {
+        "tmdb": 1765072
+      },
+      "title": "You Can See Everything",
+      "year": 2026,
+      "source": "book-theme-explore",
+      "discoveredVia": "book-theme:tech history"
     }
   ]
 }

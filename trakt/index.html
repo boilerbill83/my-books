@@ -117,6 +117,15 @@
       .tk-rate-links { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:10px; font-size:.85rem; }
       .tk-rate-links .tk-btn { padding:4px 10px; }
       #coWatchHero:not(:empty) { margin-bottom:16px; }
+      /* Bill (Changes Requested): "too much white space" in Shows You Watch
+         Together — the two #1/#2 cards were each full-width with a huge
+         poster, and the 9th Ready card wrapped alone onto a second row.
+         Two-up cards with a smaller poster, and shelf cards narrow enough
+         for the whole Ready group to fit on one row at desktop width. */
+      #coWatchHero .tk-multi { flex-direction: row; margin-top: 6px; }
+      #coWatchHero .tk-multi-card { min-width: 0; }
+      #coWatchHero .tk-hero-img { width: 80px; height: 120px; }
+      @media (max-width: 800px) { #coWatchHero .tk-multi { flex-direction: column; } }
       .tk-hero-facts { scrollbar-width: thin; scrollbar-color: var(--accent-warm) var(--bg-subtle); }
       .tk-hero-facts::-webkit-scrollbar { width: 7px; }
       .tk-hero-facts::-webkit-scrollbar-track { background: var(--bg-subtle); border-radius: 4px; }
@@ -172,8 +181,9 @@
          instead, so #1 stays flush at the top and #8 flush at the bottom
          in both columns, matching exactly regardless of per-item content
          length. */
-      #movieRecCard, #showRecCard { display: flex; flex-direction: column; }
-      #movieRecCard .tk-rec-list, #showRecCard .tk-rec-list { flex: 1; justify-content: space-between; }
+      .tk-mv-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .tk-mv-cols > div { min-width: 0; }
+      @media (max-width: 800px) { .tk-mv-cols { grid-template-columns: 1fr; } }
 
       /* Genres You Rate Highest vs Most-Watched Actors (caught by
          trakt/verify_paired_layouts.py, 2026-10-01): a real, visible
@@ -240,6 +250,21 @@
          real cards genuinely fill the matched height on a typical
          desktop width, rather than trying to stretch or pad content that
          isn't there. */
+      .tk-nu { display: flex; gap: 14px; padding: 12px; margin-bottom: 14px; border: 2px solid var(--status-warning, #b8860b); border-radius: 10px; background: rgba(184,134,11,0.08); }
+      .tk-nu-poster { flex: 0 0 auto; }
+      .tk-nu-body { min-width: 0; flex: 1; }
+      .tk-nu-badge { display: inline-block; font-weight: 700; font-size: 0.8rem; padding: 2px 10px; border-radius: 999px; background: var(--status-warning, #b8860b); color: #fff; margin-bottom: 6px; }
+      .tk-nu-badge span { font-weight: 500; opacity: 0.9; }
+      .tk-nu-title { font-size: 1.2rem; font-weight: 700; overflow-wrap: anywhere; }
+      .tk-nu-stats { font-size: 0.85rem; opacity: 0.8; margin: 3px 0; }
+      .tk-nu-overview { font-size: 0.88rem; margin: 6px 0; }
+      .tk-nu-facts { margin: 8px 0; font-size: 0.85rem; }
+      .tk-nu-why { font-size: 0.85rem; font-style: italic; margin: 4px 0; }
+      @media (max-width: 600px) { .tk-nu { flex-direction: column; align-items: center; text-align: left; } }
+      .tk-nw-group { flex: 1 1 100%; min-width: 0; }
+      .tk-nw-group-title { font-weight: 700; margin: 6px 0 8px; }
+      .tk-nw-group-title span { font-weight: 400; opacity: 0.6; font-size: 0.85rem; }
+      .tk-nw-grid { display: flex; flex-wrap: wrap; gap: 14px; }
       #nextWatch .tk-shelf-card { width: 138px; }
       #nextWatch .tk-shelf-poster { width: 118px; height: 177px; }
 
@@ -266,8 +291,8 @@
          now has even more room to show multiple rows of cards at once than
          it did squeezed into half the page. */
       #coWatchSection #coWatchCards .tk-shelf { flex-wrap: wrap; overflow-x: visible; }
-      #coWatchSection #coWatchCards .tk-shelf-card { width: 138px; }
-      #coWatchSection #coWatchCards .tk-shelf-poster { width: 118px; height: 177px; }
+      #coWatchSection #coWatchCards .tk-shelf-card { width: 122px; }
+      #coWatchSection #coWatchCards .tk-shelf-poster { width: 104px; height: 156px; }
       /* Richer per-card info now that each card carries metaLine()'s full
          genre/creator/rating/critic/awards string (Bill: "add a lot more
          information for each show"), not just a 2-genre snippet — 3 lines
@@ -297,7 +322,8 @@
       .tk-cowatch-group-title { font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
       /* What's Airing list (Bill, 2026-10-19: table was hard to read). */
       .tk-air-group + .tk-air-group { margin-top: 20px; }
-      .tk-air-row { display: grid; grid-template-columns: 44px minmax(0, 1.6fr) 100px minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-top: 1px solid var(--border); }
+      .tk-air-scores { display: contents; }
+      .tk-air-row { display: grid; grid-template-columns: 44px minmax(0, 1.6fr) 100px minmax(0, 1fr) minmax(0, 1fr) repeat(3, 62px); gap: 16px; align-items: center; padding: 10px 0; border-top: 1px solid var(--border); }
       .tk-air-poster { width: 44px; height: 66px; border-radius: 4px; object-fit: cover; }
       .tk-air-title { font-weight: 600; font-size: 1rem; }
       .tk-air-status { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
@@ -309,7 +335,8 @@
       .tk-air-muted { font-weight: 400; color: var(--text-muted); }
       .tk-air-finale { color: var(--accent); }
       @media (max-width: 760px) {
-        .tk-air-row { grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-areas: "p m r" "p n n" "p f f"; row-gap: 6px; }
+        .tk-air-row { grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-areas: "p m r" "p n n" "p f f" "p s s"; row-gap: 6px; }
+        .tk-air-row > .tk-air-scores { grid-area: s; display: flex; gap: 18px; }
         .tk-air-row > .tk-air-poster { grid-area: p; align-self: start; }
         .tk-air-row > .tk-air-main { grid-area: m; }
         .tk-air-row > .tk-air-readycol { grid-area: r; }
@@ -343,23 +370,18 @@
         <div class="tk-top-row" style="margin-bottom: 24px;">
           <div class="tk-card tk-hero-card" id="heroPick"></div>
           <div class="tk-card tk-nw-card-wrap">
-            <div class="tk-card-heading">🍿 My Next Watch</div>
-            <div class="tk-card-note">From your watchlist — shows you've already started come first (ranked by your own rating, then how much is stacked up), then everything else ranked by how much you'll love it. Anything currently airing stays in What's Airing until it wraps, and a never-started show that hasn't aired an episode in the last six months is left out. Trakt has no "I dropped this" signal, so an in-progress show is never filtered by guesswork — your rating and episode count are shown as-is so you can judge for yourself. A ⭐ marks one of your real Trakt favorites — it always jumps to the very front of the list.</div>
+            <div class="tk-card-heading">✅ Ready for Me</div>
+            <div class="tk-card-note">Shows from your watchlist that are ready to watch right now: ⭐ Favorites and 🔥 Excited for, ranked by predicted score, with the top one featured. A show that's still mid-season stays in What's Airing until its season wraps. Everything else is in Watch Eventually below.</div>
+            <div id="nextUp"></div>
             <div id="nextWatch"></div>
           </div>
         </div>
 
-        <div class="tk-row2" style="margin-bottom:14px;">
-          <div class="tk-card" id="movieRecCard">
-            <div class="tk-card-heading">🎬 Movies You'll Love</div>
-            <div class="tk-rec-list" id="movieRecList"></div>
-          </div>
-          <div class="tk-card" id="showRecCard">
-            <div class="tk-card-heading">📺 Shows You'll Love</div>
-            <div class="tk-rec-list" id="showRecList"></div>
-          </div>
+        <div class="tk-card" style="margin-bottom: 24px;">
+          <div class="tk-card-heading">📅 What's Airing &amp; When You Can Watch</div>
+          <div class="tk-card-note">Shows you're mid-season on, plus airing shows you'd love, soonest next episode first. A show moves to Ready for Me once its season wraps.</div>
+          <div id="airingStatusList"></div>
         </div>
-        <div class="tk-rec-seeall" style="margin-bottom:24px;"><a href="./recommend.html">See the full ranked watchlist →</a></div>
 
         <div class="tk-card" style="margin-bottom:24px;" id="coWatchSection">
           <div class="tk-card-heading">📺 <a href="./watch-together.html" class="tk-heading-link">Shows You Watch Together</a></div>
@@ -368,16 +390,31 @@
           <div id="coWatchCards"></div>
         </div>
 
-        <div class="tk-card" style="margin-bottom: 24px;">
-          <div class="tk-card-heading">📅 What's Airing &amp; When You Can Watch</div>
-          <div class="tk-card-note">Shows you're mid-season on, plus airing shows you'd love, soonest next episode first. A show moves to My Next Watch once its season wraps.</div>
-          <div id="airingStatusList"></div>
+        <div class="tk-card" id="movieRecCard" style="margin-bottom: 14px;">
+          <div class="tk-card-heading">🎬 Movies You'll Love</div>
+          <div class="tk-mv-cols">
+            <div>
+              <div class="tk-nw-group-title">💥 Action &amp; Comedy</div>
+              <div class="tk-rec-list" id="movieRecLight"></div>
+            </div>
+            <div>
+              <div class="tk-nw-group-title">🎭 Drama</div>
+              <div class="tk-rec-list" id="movieRecDrama"></div>
+            </div>
+          </div>
         </div>
+        <div class="tk-rec-seeall" style="margin-bottom:24px;"><a href="./recommend.html">See the full ranked watchlist →</a></div>
 
         <div class="tk-card" id="familyWatchCard" style="margin-bottom: 24px;">
           <div class="tk-card-heading">👨‍👩‍👧‍👦 <a href="./family.html" class="tk-heading-link">Family Watch List</a></div>
           <div class="tk-card-note">Movies to watch with the whole family — a separate list from your solo picks above, so these never compete for a candidate-pool slot or show up uninvited in You'll Love. Release date and streaming availability are real, hand-researched (never guessed) since no metadata source tracks that reliably.</div>
           <div id="familyWatchList"></div>
+        </div>
+
+        <div class="tk-card" style="margin-bottom: 24px;">
+          <div class="tk-card-heading">🕰️ Watch Eventually <span id="eventuallyCount" style="font-weight:400;opacity:0.6;font-size:0.85rem;"></span></div>
+          <div class="tk-card-note">Everything on your watchlist that isn't a favorite or something you're excited for, sorted by predicted score.</div>
+          <div id="eventuallyWatch" class="tk-nw-grid"></div>
         </div>
 
         <div class="tk-card-note" id="genreSectionScopeNote" style="margin-bottom:14px;"></div>

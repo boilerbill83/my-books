@@ -18,7 +18,7 @@
     "myRating": 4,
     "ratedAt": "2026-07-29T00:23:53.000Z",
     "plays": 92,
-    "airedEpisodes": 97,
+    "airedEpisodes": 99,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2026-04-23T00:52:00.000Z",
     "favorite": false,
@@ -76,6 +76,31 @@
   },
   {
     "type": "show",
+    "titleKey": "show:130853",
+    "ids": {
+      "imdb": "tt15203646",
+      "plex": {
+        "guid": "6112643cfc96b7002c11dbea",
+        "slug": "bad-monkey"
+      },
+      "slug": "bad-monkey",
+      "tmdb": 130853,
+      "tvdb": 408436,
+      "trakt": 185699
+    },
+    "title": "Bad Monkey",
+    "year": 2024,
+    "myRating": 7,
+    "ratedAt": "2024-10-09T00:00:00.000Z",
+    "plays": 10,
+    "airedEpisodes": 11,
+    "completionStatus": "in-progress",
+    "lastWatchedAt": "1970-01-01T00:00:00.000Z",
+    "favorite": false,
+    "hasConfirmedWatchDate": false
+  },
+  {
+    "type": "show",
     "titleKey": "show:199318",
     "ids": {
       "imdb": "tt15469618",
@@ -101,26 +126,51 @@
   },
   {
     "type": "show",
-    "titleKey": "show:196322",
+    "titleKey": "show:225385",
     "ids": {
-      "imdb": "tt19231492",
+      "imdb": "tt27995113",
       "plex": {
-        "guid": "5fd2a1b82de5fd002dd4c7b1",
-        "slug": "dark-matter-2024"
+        "guid": "644bcba7cdd599038e7bf263",
+        "slug": "black-doves"
       },
-      "slug": "dark-matter-2024",
-      "tmdb": 196322,
-      "tvdb": 393159,
-      "trakt": 170597
+      "slug": "black-doves",
+      "tmdb": 225385,
+      "tvdb": 441315,
+      "trakt": 204762
     },
-    "title": "Dark Matter",
+    "title": "Black Doves",
     "year": 2024,
-    "myRating": 9,
-    "ratedAt": "2026-07-29T00:56:35.000Z",
-    "plays": 9,
-    "airedEpisodes": 19,
+    "myRating": 8,
+    "ratedAt": "2026-11-05T16:39:37.000Z",
+    "plays": 6,
+    "airedEpisodes": 12,
     "completionStatus": "in-progress",
-    "lastWatchedAt": "2024-06-26T03:02:00.000Z",
+    "lastWatchedAt": "2024-12-05T04:58:00.000Z",
+    "favorite": false,
+    "hasConfirmedWatchDate": true
+  },
+  {
+    "type": "show",
+    "titleKey": "show:288673",
+    "ids": {
+      "imdb": "tt11540908",
+      "plex": {
+        "guid": "671e44f76f2f5c8e20f67374",
+        "slug": "carrie"
+      },
+      "slug": "carrie",
+      "tmdb": 288673,
+      "tvdb": 455755,
+      "trakt": 282156
+    },
+    "title": "Carrie",
+    "year": 2026,
+    "myRating": 7,
+    "ratedAt": "2026-11-17T14:56:23.000Z",
+    "plays": 2,
+    "airedEpisodes": 8,
+    "completionStatus": "in-progress",
+    "lastWatchedAt": "2026-10-07T07:56:00.000Z",
     "favorite": false,
     "hasConfirmedWatchDate": true
   },
@@ -143,7 +193,7 @@
     "myRating": 9,
     "ratedAt": "2025-09-05T00:00:00.000Z",
     "plays": 10,
-    "airedEpisodes": 11,
+    "airedEpisodes": 16,
     "completionStatus": "in-progress",
     "lastWatchedAt": "1970-01-01T00:00:00.000Z",
     "favorite": false,
@@ -168,7 +218,7 @@
     "myRating": 8,
     "ratedAt": "2026-05-21T00:00:00.000Z",
     "plays": 30,
-    "airedEpisodes": 53,
+    "airedEpisodes": 57,
     "completionStatus": "in-progress",
     "lastWatchedAt": "1970-01-01T00:00:00.000Z",
     "favorite": false,
@@ -218,7 +268,7 @@
     "myRating": 6,
     "ratedAt": "2026-03-11T00:00:00.000Z",
     "plays": 136,
-    "airedEpisodes": 148,
+    "airedEpisodes": 149,
     "completionStatus": "in-progress",
     "lastWatchedAt": "1970-01-01T00:00:00.000Z",
     "favorite": false,
@@ -243,7 +293,7 @@
     "myRating": 10,
     "ratedAt": "2026-09-21T01:56:00.000Z",
     "plays": 10,
-    "airedEpisodes": 17,
+    "airedEpisodes": 20,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2025-06-01T07:55:00.000Z",
     "favorite": true,
@@ -293,36 +343,11 @@
     "myRating": 9,
     "ratedAt": "2026-10-01T21:08:36.000Z",
     "plays": 9,
-    "airedEpisodes": 16,
+    "airedEpisodes": 18,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2026-04-16T00:23:00.000Z",
     "favorite": false,
     "hasConfirmedWatchDate": true
-  },
-  {
-    "type": "show",
-    "titleKey": "show:95480",
-    "ids": {
-      "imdb": "tt5875444",
-      "plex": {
-        "guid": "5e1622a54f2292003e912fcf",
-        "slug": "slow-horses"
-      },
-      "slug": "slow-horses",
-      "tmdb": 95480,
-      "tvdb": 372264,
-      "trakt": 155534
-    },
-    "title": "Slow Horses",
-    "year": 2022,
-    "myRating": 8,
-    "ratedAt": "2025-10-29T00:00:00.000Z",
-    "plays": 30,
-    "airedEpisodes": 36,
-    "completionStatus": "in-progress",
-    "lastWatchedAt": "1970-01-01T00:00:00.000Z",
-    "favorite": false,
-    "hasConfirmedWatchDate": false
   },
   {
     "type": "show",
@@ -343,7 +368,7 @@
     "myRating": 6,
     "ratedAt": "2026-07-29T00:17:59.000Z",
     "plays": 36,
-    "airedEpisodes": 37,
+    "airedEpisodes": 40,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2026-04-07T00:22:00.000Z",
     "favorite": false,
@@ -368,7 +393,7 @@
     "myRating": 8,
     "ratedAt": "2026-08-13T13:32:31.000Z",
     "plays": 10,
-    "airedEpisodes": 12,
+    "airedEpisodes": 16,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2025-07-23T01:35:00.000Z",
     "favorite": false,
@@ -401,6 +426,31 @@
   },
   {
     "type": "show",
+    "titleKey": "show:253372",
+    "ids": {
+      "imdb": "tt10946316",
+      "plex": {
+        "guid": "663557c545f74b3415b7232d",
+        "slug": "the-institute"
+      },
+      "slug": "the-institute",
+      "tmdb": 253372,
+      "tvdb": 451177,
+      "trakt": 238108
+    },
+    "title": "The Institute",
+    "year": 2025,
+    "myRating": 6,
+    "ratedAt": "2026-07-29T00:18:22.000Z",
+    "plays": 8,
+    "airedEpisodes": 12,
+    "completionStatus": "in-progress",
+    "lastWatchedAt": "1970-01-01T00:00:00.000Z",
+    "favorite": false,
+    "hasConfirmedWatchDate": false
+  },
+  {
+    "type": "show",
     "titleKey": "show:273247",
     "ids": {
       "imdb": "tt31289994",
@@ -418,7 +468,7 @@
     "myRating": 9,
     "ratedAt": "2026-07-29T00:19:13.000Z",
     "plays": 8,
-    "airedEpisodes": 13,
+    "airedEpisodes": 16,
     "completionStatus": "in-progress",
     "lastWatchedAt": "1970-01-01T00:00:00.000Z",
     "favorite": false,
@@ -493,7 +543,7 @@
     "myRating": 8,
     "ratedAt": "2026-08-24T12:33:22.000Z",
     "plays": 8,
-    "airedEpisodes": 12,
+    "airedEpisodes": 16,
     "completionStatus": "in-progress",
     "lastWatchedAt": "2025-05-11T20:59:00.000Z",
     "favorite": false,
@@ -517,6 +567,31 @@
     "year": 2022,
     "myRating": 8,
     "ratedAt": "2025-11-23T00:00:00.000Z",
+    "plays": 29,
+    "airedEpisodes": 37,
+    "completionStatus": "in-progress",
+    "lastWatchedAt": "1970-01-01T00:00:00.000Z",
+    "favorite": false,
+    "hasConfirmedWatchDate": false
+  },
+  {
+    "type": "show",
+    "titleKey": "show:117488",
+    "ids": {
+      "imdb": "tt11041332",
+      "plex": {
+        "guid": "5f59a265388a680042616b11",
+        "slug": "yellowjackets"
+      },
+      "slug": "yellowjackets",
+      "tmdb": 117488,
+      "tvdb": 399731,
+      "trakt": 176276
+    },
+    "title": "Yellowjackets",
+    "year": 2021,
+    "myRating": 8,
+    "ratedAt": "2025-04-11T00:00:00.000Z",
     "plays": 29,
     "airedEpisodes": 32,
     "completionStatus": "in-progress",

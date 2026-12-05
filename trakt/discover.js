@@ -11,7 +11,7 @@
 
 import {
   rankAll, matchScore, hydrateTitle, popularityScore, criticScore, realAudienceScore,
-  awardsScore, posterUrl, diversityRerank, inferSubgenres, inferSubjects, inferEra,
+  awardsScore, posterUrl, diversityRerank, inferGenre, inferSubgenres, inferSubjects, inferEra,
   isActivelyAiring, traktUrl, prestigeScore, PRESTIGE_BADGE_THRESHOLD,
 } from './engine.js';
 import {
@@ -398,7 +398,7 @@ function renderAllTitlesTable(allRows) {
 // TMDB community rating — whatever's actually present, since candidate
 // stubs may still be mid-enrichment.
 
-function renderRecPanel(sectionId, watchlistItems, candidateItems, enrichedMeta, omdbMeta, llmTags = {}, reviewedTags = {}, personMeta = {}) {
+function renderRecPanel(sectionId, watchlistItems, candidateItems, enrichedMeta, omdbMeta, llmTags = {}, reviewedTags = {}, personMeta = {}, perOrigin = 4) {
   const el = document.getElementById(sectionId);
   // Bill: "exclude it from the You'll Love panel but don't adjust the
   // actual predicted score." Pulled out here, at the display layer only -
@@ -438,7 +438,7 @@ function renderRecPanel(sectionId, watchlistItems, candidateItems, enrichedMeta,
   // below) has to match or it would silently re-introduce the same
   // clamped-tie-order problem at the display layer.
   const sortFn = (a, b) => (b.bmtreScoreRaw - a.bmtreScoreRaw) || (b.confidenceScore - a.confidenceScore);
-  const HALF = 4;
+  const HALF = perOrigin;
   const wlRanked = diversityRerank([...watchlistItems].sort(sortFn), enrichedMeta, { windowSize: HALF, maxPerGenre: 2 });
   const candRanked = diversityRerank([...candidateItems].sort(sortFn), enrichedMeta, { windowSize: HALF, maxPerGenre: 2 });
   let wlPicks = wlRanked.slice(0, HALF);
@@ -892,6 +892,168 @@ function sortWithStarsFirst(picks, starredSet) {
   return [...starred, ...rest];
 }
 
+// "⭐ Watch This Next" — Bill (Nov 2026): a single, recommended pick above
+// the My Next Watch grid, with a special badge and fuller show details.
+// It is simply the front of the same sorted list the grid shows (favorites
+// first, then pinned, in-progress, then live ranking), so it can never
+// disagree with the grid; the grid below omits it to avoid a duplicate.
+function renderNextUp(pick, enrichedMeta, omdbMeta, starredSet, upcomingSeasons, nextWatchFacts, tierLabel) {
+  const el = document.getElementById('nextUp');
+  if (!el) return;
+  if (!pick) { el.innerHTML = ''; return; }
+  const meta = enrichedMeta[pick.titleKey] || {};
+  const cand = { titleKey: pick.titleKey, type: pick.type || 'show', title: pick.title || meta.title, year: pick.year || meta.year, ids: pick.ids };
+  const poster = posterUrl(pick.titleKey, enrichedMeta, 'w185');
+  const omdb = omdbMeta?.[pick.titleKey];
+  const critic = criticScore(omdb), audience = realAudienceScore(omdb);
+  const cast = castLine(meta);
+  const why = pick.inProgress
+    ? `You're already partway through this one${pick.episodesReady ? ` — ${pick.episodesReady} episode${pick.episodesReady === 1 ? '' : 's'} ready` : ''}${pick.myRating != null ? `, rated ${pick.myRating}/10 so far` : ''}.`
+    : (pick.reason || '');
+  const reasons = [tierLabel || (pick.inProgress ? 'In progress' : 'Top match')];
+  const stats = [
+    meta.voteAverage != null ? `${meta.voteAverage.toFixed(1)} TMDB` : null,
+    critic != null ? `${critic}/100 critics` : null,
+    audience != null ? `${audience}/100 audience` : null,
+    runtimeLabel(cand, enrichedMeta) || null,
+    meta.networks?.[0] || null,
+    meta.status === 'Returning Series' ? 'Ongoing' : (meta.status || null),
+  ].filter(Boolean);
+  const up = upcomingSeasons?.[pick.titleKey]?.shortWindow;
+  const facts = nextWatchFacts?.shows?.[pick.titleKey]?.facts || [];
+  el.innerHTML = `
+    <div class="tk-nu">
+      <div class="tk-nu-poster">${posterImgHtml(poster, 'tk-hero-img', 110, 165, true)}</div>
+      <div class="tk-nu-body">
+        <div class="tk-nu-badge">⭐ Watch This Next <span>· ${esc(reasons[0])}</span></div>
+        <div class="tk-nu-title">${typeIcon(cand.type)} ${titleLink(cand)}${cand.year ? ` <span class="tk-hero-year">(${esc(cand.year)})</span>` : ''}</div>
+        <div class="tk-nu-stats">${esc(stats.join(' · '))}</div>
+        ${cast ? `<div class="tk-hero-cast">Starring ${esc(cast)}</div>` : ''}
+        ${meta.overview ? `<div class="tk-nu-overview">${esc(meta.overview)}</div>` : ''}
+        ${why ? `<div class="tk-nu-why">${esc(why)}</div>` : ''}
+        ${up ? `<div class="tk-nu-stats">Next season: ${esc(up)}</div>` : ''}
+        ${facts.length ? `<div class="tk-nu-facts"><div class="tk-hero-facts-title">Fun facts (spoiler-free)</div>${facts.slice(0, 3).map(f => `<div class="tk-hero-fact">${esc(f.text)}${f.source ? ` <a href="${esc(f.source)}" target="_blank" rel="noopener" class="tk-hero-fact-source">${esc(f.sourceLabel || 'source')}</a>` : ''}</div>`).join('')}</div>` : ''}
+        <div class="tk-hero-actions">
+          <a class="tk-btn tk-btn-primary" href="./deepdive.html?key=${encodeURIComponent(pick.titleKey)}">🔎 Deep Dive</a>
+          <a class="tk-btn" href="${esc(traktUrl(cand))}" target="_blank" rel="noopener">Open on Trakt ↗</a>
+        </div>
+      </div>
+    </div>`;
+}
+
+// Three-tier My Next Watch (Bill, Nov 2026): Favorites / Excited for /
+// Watch eventually, from watchTiers.json. The first Favorite is featured in
+// the "Watch This Next" block; the rest render as card groups. A solo
+// watchlist show missing from the file falls into Watch eventually.
+// Bill (Nov 2026): Ready for Me / Watch Eventually only include a show once
+// the whole most recent season has aired. Incomplete when (a) the next
+// scheduled episode is mid-season (episode number > 1), (b) the show hasn't
+// premiered yet (future firstAirDate, or its next episode is S?E1 with no
+// episode aired before it). A next episode that is E1 of a NEW season after
+// an already-aired earlier season does not count: the latest aired season is
+// complete.
+function latestSeasonIncomplete(meta, today = new Date()) {
+  if (!meta) return true;
+  const next = meta.nextEpisodeToAir;
+  if (meta.firstAirDate && new Date(meta.firstAirDate + 'T00:00:00Z') > today) return true;
+  if (next && next.episodeNumber > 1) return true;
+  if (next && next.episodeNumber === 1 && !meta.lastEpisodeToAir) return true;
+  return false;
+}
+
+function buildTierRows(watchTiers, library, watchlist, scoredList, currentlyWatching, enrichedMeta, upcomingSeasons, coWatchProgress, coWatchSet, excludeKey, idx, omdbMeta, airingKeys = new Set()) {
+  const libByKey = new Map((library.titles || []).map(t => [t.titleKey, t]));
+  const wlByKey = new Map((watchlist.titles || []).map(t => [t.titleKey, t]));
+  const progByKey = new Map((currentlyWatching || []).map(t => [t.titleKey, t]));
+  const scoredByKey = new Map(scoredList.map(c => [c.titleKey, c]));
+  const mk = k => {
+    const lib = libByKey.get(k), scored = scoredByKey.get(k);
+    const row = buildWatchRow(k, { inLib: lib, inWl: wlByKey.get(k), inCandidate: null, progress: progByKey.get(k), scored }, enrichedMeta, upcomingSeasons, coWatchProgress);
+    // Same predicted score the All Titles table shows: rankAll()'s
+    // type-normalized bmtreScore when it scored the title, else a direct
+    // matchScore() (a show Bill's already started sits in library, which
+    // rankAll() excludes from its watchlist list).
+    const predicted = scored?.bmtreScore ?? matchScore(hydrateTitle(wlByKey.get(k) || lib || { titleKey: k, type: 'show' }, enrichedMeta), idx, enrichedMeta, omdbMeta);
+    return { ...row, predicted, score: row.score ?? predicted, reason: scored?.reason, inProgress: !!(lib && lib.plays != null && lib.airedEpisodes != null && lib.plays < lib.airedEpisodes) };
+  };
+  const ok = k => enrichedMeta[k] && k.startsWith('show:') && !coWatchSet.has(k) && k !== excludeKey && wlByKey.has(k)
+    && !latestSeasonIncomplete(enrichedMeta[k]); // Bill: only show once the whole most recent season has aired
+  const listed = new Set([...(watchTiers.favorites || []), ...(watchTiers.excited || []), ...(watchTiers.eventually || [])]);
+  const unlisted = [...wlByKey.keys()].filter(k => !listed.has(k));
+  // Bill (Nov 2026): anything sitting in Excited for more than 3 months
+  // (90 days) isn't really exciting him, so it bumps down to Watch
+  // eventually (placed first there, as the most recently demoted).
+  const EXCITED_MAX_DAYS = 90;
+  const stale = k => {
+    const since = watchTiers.excitedSince?.[k];
+    return since && (Date.now() - new Date(since + 'T00:00:00Z')) / 86400000 > EXCITED_MAX_DAYS;
+  };
+  const excitedKeys = (watchTiers.excited || []).filter(k => !stale(k));
+  const demoted = (watchTiers.excited || []).filter(stale);
+  // Within each tier, order by predicted score, highest first (Bill, Nov
+  // 2026). Tier membership still comes from watchTiers.json; only the
+  // order inside a tier is computed.
+  const byScore = rows => rows.sort((a, b) => (b.predicted ?? -1) - (a.predicted ?? -1));
+  return {
+    favorites: byScore((watchTiers.favorites || []).filter(ok).map(mk)),
+    excited: byScore(excitedKeys.filter(ok).map(mk)),
+    eventually: byScore([...demoted, ...(watchTiers.eventually || []), ...unlisted].filter(ok).map(mk)),
+  };
+}
+
+function renderTierGroups(tiers, enrichedMeta, starredSet) {
+  const subtitleFn = c => {
+    const meta = enrichedMeta[c.titleKey] || {};
+    const finaleIso0 = meta.lastEpisodeToAir?.airDate || meta.currentSeasonFinale?.finaleDate;
+    let since0 = null;
+    if (finaleIso0) {
+      const d0 = Math.round((new Date(new Date().toDateString()) - new Date(finaleIso0 + 'T00:00:00')) / 86400000);
+      if (d0 >= 0) since0 = d0 === 0 ? 'Finale aired today' : `Finale ${d0} day${d0 === 1 ? '' : 's'} ago`;
+    }
+    if (c.inProgress) {
+      const parts = [];
+      if (c.episodesReady) parts.push(`${c.episodesReady} episode${c.episodesReady === 1 ? '' : 's'} ready`);
+      if (c.myRating != null) parts.push(`rated ${c.myRating}/10 so far`);
+      if (since0) parts.push(since0);
+      return parts.join(' · ') || 'Ready to continue';
+    }
+    // Bill (Changes Requested): Excited for shows how many days since the
+    // finale. The season is complete by construction (see
+    // latestSeasonIncomplete()), so its last aired episode is the finale.
+    const finaleIso = meta.lastEpisodeToAir?.airDate || meta.currentSeasonFinale?.finaleDate;
+    let sinceFinale = null;
+    if (finaleIso) {
+      const d = Math.round((new Date(new Date().toDateString()) - new Date(finaleIso + 'T00:00:00')) / 86400000);
+      if (d >= 0) sinceFinale = d === 0 ? 'Finale aired today' : `Finale ${d} day${d === 1 ? '' : 's'} ago`;
+    }
+    return [meta.genres?.[0], meta.voteAverage != null ? `${meta.voteAverage.toFixed(1)} TMDB` : null, sinceFinale].filter(Boolean).join(' · ') || 'Ready to watch';
+  };
+  const reasonFn = c => c.inProgress ? 'You\'re already partway through this one.' : (c.reason || '');
+  const el = document.getElementById('nextWatch');
+  const groups = [['⭐ Favorites', 'nwFav', tiers.favorites], ['🔥 Excited for', 'nwExc', tiers.excited]];
+  // Watch eventually gets its own box (Bill, Nov 2026) — every title, no cap.
+  const evtEl = document.getElementById('eventuallyWatch');
+  if (evtEl) {
+    document.getElementById('eventuallyCount').textContent = tiers.eventually.length;
+    renderWatchCards('eventuallyWatch', tiers.eventually, enrichedMeta, subtitleFn, 'Nothing in Watch eventually right now.', reasonFn, starredSet);
+  }
+  // Bill: "this box has way too many items" — each tier shows its top
+  // TIER_VISIBLE cards (already sorted by predicted score); the rest sit
+  // behind a "Show all N" toggle.
+  const TIER_VISIBLE = 5;
+  el.innerHTML = groups.map(([label, id, rows]) => rows.length ? `<div class="tk-nw-group"><div class="tk-nw-group-title">${label} <span>${rows.length}</span></div><div class="tk-nw-grid" id="${id}"></div>${rows.length > TIER_VISIBLE ? `<button type="button" class="tk-btn tk-nw-more" data-for="${id}">Show all ${rows.length}</button>` : ''}</div>` : '').join('');
+  for (const [, id, rows] of groups) if (rows.length) renderWatchCards(id, rows.slice(0, TIER_VISIBLE), enrichedMeta, subtitleFn, '', reasonFn, starredSet);
+  el.querySelectorAll('.tk-nw-more').forEach(btn => {
+    const [, , rows] = groups.find(g => g[1] === btn.dataset.for);
+    let open = false;
+    btn.addEventListener('click', () => {
+      open = !open;
+      renderWatchCards(btn.dataset.for, open ? rows : rows.slice(0, TIER_VISIBLE), enrichedMeta, subtitleFn, '', reasonFn, starredSet);
+      btn.textContent = open ? 'Show top ' + TIER_VISIBLE : 'Show all ' + rows.length;
+    });
+  });
+}
+
 function renderNextWatch(picks, enrichedMeta, starredSet) {
   const subtitleFn = c => {
     if (c.inProgress) {
@@ -992,8 +1154,8 @@ function renderTasteLine(genreStats, crowdCompare, castStats, tenRatedCount) {
 async function load() {
   const { dashboard: d, library, watchlist, candidatePool, enrichedMeta, omdbMeta, feedback,
           llmTags, reviewedTags, currentlyWatching, coWatchTags, upcomingSeasons, personMeta,
-          currentlyWatchingFeature, familyWatchlist, bookThemeCounts, nextWatchPins, coWatchProgress,
-          manualStars
+          currentlyWatchingFeature, familyWatchlist, bookThemeCounts, nextWatchPins, nextWatchFacts, coWatchProgress, coWatchWatchingNow,
+          manualStars, watchTiers
         } = await loadAllData();
 
   const { idx, fromWatchlist, fromCandidates } = rankAll(library, watchlist, candidatePool, enrichedMeta, feedback, omdbMeta, llmTags, reviewedTags, bookThemeCounts);
@@ -1049,25 +1211,33 @@ async function load() {
   // (titles Bill has named directly), computed live off the full (not
   // co-watch-filtered) data — see computeFavoriteStars()'s own comment.
   const starredSet = computeFavoriteStars(library, watchlist, manualStars);
-  renderNextWatch(nextWatchPicks, enrichedMeta, starredSet);
+  const tiers = buildTierRows(watchTiers || {}, soloLibrary, soloWatchlistData, [...soloWatchlist, ...soloCandidates], soloCurrentlyWatching, enrichedMeta, upcomingSeasons, coWatchProgress, coWatchSet, watchingNow?.titleKey ?? null, idx, omdbMeta, airingKeys);
+  const featured = tiers.favorites[0] || tiers.excited[0] || tiers.eventually[0];
+  renderNextUp(featured, enrichedMeta, omdbMeta, starredSet, upcomingSeasons, nextWatchFacts, tiers.favorites[0] ? 'Favorite' : 'Excited for');
+  const restTiers = { favorites: tiers.favorites.filter(r => r !== featured), excited: tiers.excited.filter(r => r !== featured), eventually: tiers.eventually.filter(r => r !== featured) };
+  renderTierGroups(restTiers, enrichedMeta, starredSet);
 
   renderFamilyWatchList(familyWatchlist, enrichedMeta);
 
-  // Bill: "the separate section for me to find new shows will be the
-  // existing Shows You'll Love. If I show on my 'watch next' or 'shows we
-  // watch together', it shouldn't show up here." Co-watch is already
-  // excluded (soloWatchlist/soloCandidates, above) — this adds the same
-  // exclusion for whatever My Next Watch just picked, so a title can never
-  // appear in both panels at once. Movies aren't affected (My Next Watch
-  // is shows-only), so movieRecList's pool is untouched.
-  const nextWatchKeySet = new Set(nextWatchPicks.map(c => c.titleKey));
-  const showWatchlistForRec = byType(soloWatchlist, 'show').filter(c => !nextWatchKeySet.has(c.titleKey));
-  renderRecPanel('movieRecList', byType(soloWatchlist, 'movie'), byType(soloCandidates, 'movie'), enrichedMeta, omdbMeta, llmTags, reviewedTags, personMeta);
-  renderRecPanel('showRecList', showWatchlistForRec, byType(soloCandidates, 'show'), enrichedMeta, omdbMeta, llmTags, reviewedTags, personMeta);
+  // Shows You'll Love was removed (Bill, Nov 2026). Movies You'll Love is
+  // two columns: Action/Comedy (and its lighter siblings) vs. Drama (and
+  // everything heavier), split on the clean single-valued Genre field.
+  const LIGHT_GENRES = new Set(['action', 'comedy', 'adventure', 'science-fiction', 'fantasy']);
+  const movieGenre = c => inferGenre(enrichedMeta[c.titleKey], llmTags[c.titleKey], reviewedTags[c.titleKey]);
+  const isLight = c => LIGHT_GENRES.has(movieGenre(c));
+  const mvWl = byType(soloWatchlist, 'movie'), mvCand = byType(soloCandidates, 'movie');
+  renderRecPanel('movieRecLight', mvWl.filter(isLight), mvCand.filter(isLight), enrichedMeta, omdbMeta, llmTags, reviewedTags, personMeta, 3);
+  renderRecPanel('movieRecDrama', mvWl.filter(c => !isLight(c)), mvCand.filter(c => !isLight(c)), enrichedMeta, omdbMeta, llmTags, reviewedTags, personMeta, 3);
 
   const coWatchRows = computeCoWatchRows(coWatchKeys, library, watchlist, candidatePool, fromWatchlist, fromCandidates, currentlyWatching, enrichedMeta, upcomingSeasons, coWatchProgress);
-  renderCoWatchCards('coWatchCards', coWatchRows, enrichedMeta, omdbMeta, llmTags, reviewedTags);
-  renderTogetherHero(coWatchRows, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  // coWatchProgress.json's watchingNow (when set) is the explicit list of shows being watched together right now.
+  const coWatchShown = coWatchWatchingNow ? coWatchRows.filter(r => coWatchWatchingNow.includes(r.titleKey)) : coWatchRows;
+  renderCoWatchCards('coWatchCards', coWatchShown, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  renderTogetherHero(coWatchShown, enrichedMeta, omdbMeta, llmTags, reviewedTags);
+  if (coWatchWatchingNow && !coWatchShown.length) {
+    const cards = document.getElementById('coWatchCards');
+    if (cards) cards.innerHTML = '<p class="tk-muted" style="margin:8px 0">Nothing in progress together right now. 🍿</p>';
+  }
   // Bill, 2026-10-19: "I dont want to toggle views anymore" — cards only.
   // Bill: "'What's Airing' show this as a table but still include the
   // cover image" — the card/table toggle this section used to have is
@@ -1075,7 +1245,10 @@ async function load() {
   // renderWatchStatusTable()'s own enrichedMeta param), same as the
   // request's literal wording for this section specifically (co-watch,
   // just above, keeps its card view since Bill didn't ask to change it).
-  renderAiringList('airingStatusList', airingRows, enrichedMeta);
+  for (const r of airingRows) {
+    if (r.score == null) r.score = matchScore(hydrateTitle({ titleKey: r.titleKey, type: r.type, title: r.title, year: r.year, ids: r.ids }, enrichedMeta), idx, enrichedMeta, omdbMeta);
+  }
+  renderAiringList('airingStatusList', airingRows, enrichedMeta, omdbMeta);
 
   const enrichedCount = Object.keys(enrichedMeta).length;
   document.getElementById('genreSectionScopeNote').textContent =
@@ -1129,7 +1302,7 @@ function airingStatusLine(r) {
   const rating = r.myRating != null ? ` · ★${r.myRating}/10` : '';
   return `You're watching${rating}`;
 }
-function renderAiringList(elementId, rows, enrichedMeta) {
+function renderAiringList(elementId, rows, enrichedMeta, omdbMeta = {}) {
   const el = document.getElementById(elementId);
   if (!rows.length) {
     el.innerHTML = '<div class="tk-empty">Nothing you\'re tracking or would love is currently mid-season or airing.</div>';
@@ -1144,6 +1317,7 @@ function renderAiringList(elementId, rows, enrichedMeta) {
       ? `<span class="tk-air-ready">${r.episodesReady} ready</span>`
       : '<span class="tk-air-ready tk-air-ready-none">Caught up</span>';
     const isFinaleNext = r.nextEpisode != null && r.finaleEpisode != null && r.nextEpisode === r.finaleEpisode;
+    const critic = criticScore(omdbMeta?.[r.titleKey]), audience = realAudienceScore(omdbMeta?.[r.titleKey]);
     let next;
     if (r.nextEpisodeDate) {
       next = `<div class="tk-air-label">Next episode${r.season != null && r.nextEpisode != null ? ` · S${r.season}E${r.nextEpisode}` : ''}</div>
@@ -1166,6 +1340,11 @@ function renderAiringList(elementId, rows, enrichedMeta) {
       <div class="tk-air-col tk-air-readycol">${ready}</div>
       <div class="tk-air-col">${next}</div>
       <div class="tk-air-col">${finale}</div>
+      <div class="tk-air-scores">
+        <div class="tk-air-col tk-air-score"><div class="tk-air-label">Predicted</div><div class="tk-air-value">${r.score != null ? Math.round(r.score) : '—'}</div></div>
+        <div class="tk-air-col tk-air-score"><div class="tk-air-label">Critics</div><div class="tk-air-value">${critic != null ? critic : '—'}</div></div>
+        <div class="tk-air-col tk-air-score"><div class="tk-air-label">Audience</div><div class="tk-air-value">${audience != null ? audience : '—'}</div></div>
+      </div>
     </div>`;
   };
   const thisWeek = sorted.filter(r => r.daysUntilNextEpisode != null && r.daysUntilNextEpisode <= 7);

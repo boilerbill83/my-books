@@ -304,7 +304,7 @@ Run manually:   python3 trakt/scrape_show_ratings.py [batch_size]
 GitHub Action:  .github/workflows/trakt-scrape-show-ratings.yml
 """
 
-import json, re, sys, time, random
+import json, re, sys, time, random, signal
 from datetime import datetime, timedelta
 from html import unescape
 from pathlib import Path
@@ -320,6 +320,33 @@ BATCH_SIZE = int(sys.argv[1]) if len(sys.argv) > 1 else 40
 # delay, not zero, since this is still a live third-party site.
 MIN_DELAY = 3
 MAX_DELAY = 6
+# Hang protection (2026-11-27 incident: one run sat 120 minutes with no output
+# and was killed by the workflow timeout, losing everything). Each title gets a
+# hard wall-clock limit, and the whole run stops cleanly (saving the cache)
+# before the workflow's own timeout can kill it.
+PER_TITLE_LIMIT_S = 150
+RUN_BUDGET_S = 90 * 60
+
+
+class _TitleTimeout(Exception):
+    pass
+
+
+def _fresh_page(ctx, old):
+    """After a timeout the page may be wedged mid-navigation; replace it."""
+    try:
+        old.close()
+    except Exception:
+        pass
+    pg = ctx.new_page()
+    pg.route('**/*.{png,jpg,jpeg,gif,webp,woff,woff2,ttf}', lambda r: r.abort())
+    return pg
+
+
+def _on_alarm(signum, frame):
+    raise _TitleTimeout('per-title time limit hit')
+
+
 RETRY_COOLDOWN_DAYS = 14   # same convention as scrape_ratings.py: a miss
                             # (not a permanent "no score exists") is retried
                             # after this long, a real score is cached forever
@@ -2098,6 +2125,8 @@ def main():
             viewport={'width': 1280, 'height': 900},
             locale='en-US',
         )
+        ctx.set_default_timeout(30_000)
+        ctx.set_default_navigation_timeout(30_000)
         page = ctx.new_page()
         # svg deliberately NOT blocked here (round 4c finding): RT's real
         # Popcornmeter/audience-score widget is hypothesized to be an
@@ -2108,9 +2137,16 @@ def main():
         # considered, distinct from guessing RT's own markup/architecture.
         page.route('**/*.{png,jpg,jpeg,gif,webp,woff,woff2,ttf}', lambda r: r.abort())
 
+        run_start = time.time()
+        signal.signal(signal.SIGALRM, _on_alarm)
         for i, t in enumerate(batch, 1):
+            if time.time() - run_start > RUN_BUDGET_S:
+                print(f'Run budget of {RUN_BUDGET_S // 60} min reached after {i - 1} titles; '
+                      f'saving what is done and stopping cleanly.')
+                break
             label = f"{t['title']} ({t['year']})" if t['year'] else t['title']
             print(f"[{i:3}/{len(batch)}] {label[:60]} [{t['type']}]")
+            signal.alarm(PER_TITLE_LIMIT_S)
 
             rt = None
             if t['needsRT']:
@@ -2118,16 +2154,21 @@ def main():
                 try:
                     rt = scrape_rt(page, t['title'], t['year'], t['type'], t.get('imdbId'))
                 except Exception as e:
-                    print(f'         RT error: {e}')
+                    print(f'         RT error: {e!r}', flush=True)
+                    if isinstance(e, _TitleTimeout):
+                        page = _fresh_page(ctx, page)
                 time.sleep(random.uniform(MIN_DELAY, MAX_DELAY))
 
             mc = None
             if t['needsMC']:
+                signal.alarm(PER_TITLE_LIMIT_S)  # fresh limit: RT may have used up the first
                 mc_attempted += 1
                 try:
                     mc = scrape_metacritic(page, t['title'], t['year'], t['type'], t.get('imdbId'))
                 except Exception as e:
-                    print(f'         MC error: {e}')
+                    print(f'         MC error: {e!r}', flush=True)
+                    if isinstance(e, _TitleTimeout):
+                        page = _fresh_page(ctx, page)
                 time.sleep(random.uniform(MIN_DELAY, MAX_DELAY))
 
             unreleased = is_unreleased(t.get('releaseDate'))
@@ -2210,9 +2251,10 @@ def main():
             if mc and mc.get('debug_link_count') is not None and entry.get('metacritic') is None:
                 print(f"         MC search page had {mc['debug_link_count']} /tv//movie/ links total")
 
-            if i % 10 == 0:
-                save_cache(cache)
+            signal.alarm(0)
+            save_cache(cache)
 
+        signal.alarm(0)
         browser.close()
 
     save_cache(cache)

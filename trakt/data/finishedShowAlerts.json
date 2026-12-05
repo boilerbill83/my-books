@@ -1,3 +1,32 @@
 {
- "alerts": []
+ "alerts": [
+  {
+   "titleKey": "show:95480",
+   "title": "Slow Horses",
+   "year": 2022,
+   "season": 6,
+   "detectedAt": "2026-11-06",
+   "facts": [
+    "They filmed two versions of River's final scene, and one of them was a happy ending that never made it into the season.",
+    "Olivia Cooke's Sid is missing from the premiere because she was off shooting House of the Dragon.",
+    "The big Coe death sequence plays out in a bathroom, a bowling alley and a motorway service station, locations picked so the characters could be kept apart during the shootout."
+   ],
+   "sentAt": "2026-11-06",
+   "nextSeason": "Season 7 is already renewed (six episodes, adapting Mick Herron's Bad Actors) but Apple hasn't announced a date. Speculation: a new season has landed every year since 2022, so most likely sometime in 2027."
+  },
+  {
+   "titleKey": "show:196322",
+   "title": "Dark Matter",
+   "year": 2024,
+   "season": 2,
+   "detectedAt": "2026-11-17",
+   "facts": [
+    "Blake Crouch wasn't sure a second season was worth making until his writers broke episode 5, the nearly dialogue-free \"Love and Be Loved,\" which made him want to do the whole season just for that one episode.",
+    "That silent episode reworks the most tragic scene from Crouch's novel and hands it to a variant of Jason left behind after season one.",
+    "With the book used up, season 2 is entirely original story, which Crouch called \"totally freeing\" after first finding it hard."
+   ],
+   "sentAt": "2026-11-17",
+   "nextSeason": "Apple hasn't renewed or cancelled it as of late October. Crouch says it was planned as three seasons and he wants to make a third. Speculation: seasons 1 and 2 were about 27 months apart, so a renewal would likely mean a 2028 finale season."
+  }
+ ]
 }

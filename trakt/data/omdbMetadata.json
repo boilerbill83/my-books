@@ -29591,7 +29591,7 @@
  },
  "show:225634": {
   "omdbError": "Error getting data.",
-  "checkedAt": "2026-11-05"
+  "checkedAt": "2026-12-03"
  },
  "movie:1398050": {
   "rottenTomatoes": null,
@@ -40894,5 +40894,455 @@
   "director": "Elliott Lester",
   "rated": "R",
   "fetchedAt": "2026-11-02"
+ },
+ "show:225385": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 17,
+   "raw": "Nominated for 1 BAFTA Award. 1 win & 17 nominations total"
+  },
+  "imdbRating": 7.2,
+  "imdbVotes": 76581,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-07"
+ },
+ "show:127948": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 2,
+   "raw": "2 nominations total"
+  },
+  "imdbRating": 6.6,
+  "imdbVotes": 7888,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-09"
+ },
+ "movie:938150": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 5.6,
+  "imdbVotes": 2586,
+  "director": "Rebecca Thomas",
+  "rated": "R",
+  "fetchedAt": "2026-11-09"
+ },
+ "show:114479": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 1,
+   "totalWins": 3,
+   "totalNominations": 7,
+   "raw": "Nominated for 1 Primetime Emmy. 3 wins & 7 nominations total"
+  },
+  "imdbRating": 4.3,
+  "imdbVotes": 146414,
+  "director": null,
+  "rated": "TV-14",
+  "fetchedAt": "2026-11-09"
+ },
+ "movie:1757386": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 4,
+   "raw": "4 nominations total"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": "Brett Harvey",
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:249565": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:290826": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:308007": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:254630": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:334470": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:336199": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "show:312693": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 8.1,
+  "imdbVotes": 8022,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-10"
+ },
+ "movie:1242011": {
+  "rottenTomatoes": 89,
+  "metacritic": 75,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 23,
+   "raw": "23 nominations total"
+  },
+  "imdbRating": 6.7,
+  "imdbVotes": 89469,
+  "director": "Michael Shanks",
+  "rated": "R",
+  "fetchedAt": "2026-11-15"
+ },
+ "show:211178": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 3,
+   "raw": "3 nominations total"
+  },
+  "imdbRating": 6.7,
+  "imdbVotes": 1131,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-16"
+ },
+ "movie:891621": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": "Martin McDonagh",
+  "rated": null,
+  "fetchedAt": "2026-11-16"
+ },
+ "movie:550231": {
+  "rottenTomatoes": 28,
+  "metacritic": 32,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 2,
+   "raw": "2 nominations total"
+  },
+  "imdbRating": 6.6,
+  "imdbVotes": 20500,
+  "director": "Andy Tennant",
+  "rated": "PG",
+  "fetchedAt": "2026-11-16"
+ },
+ "show:211288": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 4,
+   "totalNominations": 7,
+   "raw": "4 wins & 7 nominations total"
+  },
+  "imdbRating": 7.2,
+  "imdbVotes": 31529,
+  "director": null,
+  "rated": "TV-14",
+  "fetchedAt": "2026-11-23"
+ },
+ "movie:1307373": {
+  "rottenTomatoes": null,
+  "metacritic": 76,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 8,
+   "raw": "Nominated for 1 BAFTA Award. 1 win & 8 nominations total"
+  },
+  "imdbRating": 7.2,
+  "imdbVotes": 9967,
+  "director": "Cal McMau",
+  "rated": "Not Rated",
+  "fetchedAt": "2026-11-23"
+ },
+ "movie:1300968": {
+  "rottenTomatoes": null,
+  "metacritic": 56,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 3,
+   "raw": "1 win & 3 nominations total"
+  },
+  "imdbRating": 7.6,
+  "imdbVotes": 22802,
+  "director": "Francis Lawrence",
+  "rated": "PG-13",
+  "fetchedAt": "2026-11-23"
+ },
+ "movie:472674": {
+  "rottenTomatoes": null,
+  "metacritic": 40,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 3,
+   "raw": "3 nominations total"
+  },
+  "imdbRating": 6.4,
+  "imdbVotes": 30534,
+  "director": "John Crowley",
+  "rated": "R",
+  "fetchedAt": "2026-11-23"
+ },
+ "show:131651": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 1,
+   "raw": "1 nomination total"
+  },
+  "imdbRating": 7.9,
+  "imdbVotes": 13519,
+  "director": null,
+  "rated": "TV-14",
+  "fetchedAt": "2026-11-23"
+ },
+ "show:218347": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 5,
+   "raw": "Won 1 BAFTA Award. 2 wins & 5 nominations total"
+  },
+  "imdbRating": 7.2,
+  "imdbVotes": 23169,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-30"
+ },
+ "show:291507": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-11-30"
+ },
+ "show:242845": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 4,
+   "raw": "Nominated for 2 BAFTA Awards. 1 win & 4 nominations total"
+  },
+  "imdbRating": 7.5,
+  "imdbVotes": 24999,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-11-30"
+ },
+ "movie:1765072": {
+  "rottenTomatoes": null,
+  "metacritic": 98,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 7.9,
+  "imdbVotes": 165,
+  "director": "Nathan Fielder, Lance Oppenheim",
+  "rated": "R",
+  "fetchedAt": "2026-11-30"
  }
 }

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-11-05T16:31:36.650Z",
-    "movieCount": 270,
-    "showCount": 399
+    "generatedAt": "2026-12-05T14:49:33.617Z",
+    "movieCount": 272,
+    "showCount": 401
   },
   "titles": [
     {
@@ -505,7 +505,7 @@
       "myRating": 4,
       "ratedAt": "2026-07-29T00:23:53.000Z",
       "plays": 92,
-      "airedEpisodes": 97,
+      "airedEpisodes": 99,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2026-04-23T00:52:00.000Z",
       "favorite": false,
@@ -1287,8 +1287,8 @@
       "myRating": 7,
       "ratedAt": "2024-10-09T00:00:00.000Z",
       "plays": 10,
-      "airedEpisodes": 10,
-      "completionStatus": "caught-up",
+      "airedEpisodes": 11,
+      "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": false
@@ -1768,6 +1768,31 @@
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": false
+    },
+    {
+      "type": "show",
+      "titleKey": "show:225385",
+      "ids": {
+        "imdb": "tt27995113",
+        "plex": {
+          "guid": "644bcba7cdd599038e7bf263",
+          "slug": "black-doves"
+        },
+        "slug": "black-doves",
+        "tmdb": 225385,
+        "tvdb": 441315,
+        "trakt": 204762
+      },
+      "title": "Black Doves",
+      "year": 2024,
+      "myRating": 8,
+      "ratedAt": "2026-11-05T16:39:37.000Z",
+      "plays": 6,
+      "airedEpisodes": 12,
+      "completionStatus": "in-progress",
+      "lastWatchedAt": "2024-12-05T04:58:00.000Z",
+      "favorite": false,
+      "hasConfirmedWatchDate": true
     },
     {
       "type": "movie",
@@ -2347,6 +2372,31 @@
       "airedEpisodes": 10,
       "completionStatus": "caught-up",
       "lastWatchedAt": "2026-07-31T01:49:00.000Z",
+      "favorite": false,
+      "hasConfirmedWatchDate": true
+    },
+    {
+      "type": "show",
+      "titleKey": "show:288673",
+      "ids": {
+        "imdb": "tt11540908",
+        "plex": {
+          "guid": "671e44f76f2f5c8e20f67374",
+          "slug": "carrie"
+        },
+        "slug": "carrie",
+        "tmdb": 288673,
+        "tvdb": 455755,
+        "trakt": 282156
+      },
+      "title": "Carrie",
+      "year": 2026,
+      "myRating": 7,
+      "ratedAt": "2026-11-17T14:56:23.000Z",
+      "plays": 2,
+      "airedEpisodes": 8,
+      "completionStatus": "in-progress",
+      "lastWatchedAt": "2026-10-07T07:56:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": true
     },
@@ -2970,10 +3020,10 @@
       "year": 2024,
       "myRating": 9,
       "ratedAt": "2026-07-29T00:56:35.000Z",
-      "plays": 9,
+      "plays": 19,
       "airedEpisodes": 19,
-      "completionStatus": "in-progress",
-      "lastWatchedAt": "2024-06-26T03:02:00.000Z",
+      "completionStatus": "caught-up",
+      "lastWatchedAt": "2026-11-17T14:55:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": true
     },
@@ -3326,7 +3376,7 @@
       "myRating": 9,
       "ratedAt": "2025-09-05T00:00:00.000Z",
       "plays": 10,
-      "airedEpisodes": 11,
+      "airedEpisodes": 16,
       "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
@@ -3543,8 +3593,8 @@
       },
       "title": "Drive",
       "year": 2011,
-      "myRating": null,
-      "ratedAt": null,
+      "myRating": 8,
+      "ratedAt": "2026-11-05T22:02:10.000Z",
       "plays": 1,
       "lastWatchedAt": "2011-09-16T00:00:00.000Z",
       "favorite": false
@@ -3702,7 +3752,7 @@
       "myRating": 8,
       "ratedAt": "2026-05-21T00:00:00.000Z",
       "plays": 30,
-      "airedEpisodes": 53,
+      "airedEpisodes": 57,
       "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
@@ -3933,6 +3983,27 @@
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": false
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1101412",
+      "ids": {
+        "imdb": "tt31192372",
+        "plex": {
+          "guid": "65cc295c05655407c7e17060",
+          "slug": "fall-2-2026"
+        },
+        "slug": "fall-2-deadpoint-2026",
+        "tmdb": 1101412,
+        "trakt": 886011
+      },
+      "title": "Fall 2: Deadpoint",
+      "year": 2026,
+      "myRating": 5,
+      "ratedAt": "2026-12-05T14:46:47.000Z",
+      "plays": 1,
+      "lastWatchedAt": "2026-12-05T14:46:00.000Z",
+      "favorite": false
     },
     {
       "type": "show",
@@ -6870,7 +6941,7 @@
       "myRating": 6,
       "ratedAt": "2026-03-11T00:00:00.000Z",
       "plays": 136,
-      "airedEpisodes": 148,
+      "airedEpisodes": 149,
       "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
@@ -7576,7 +7647,7 @@
       "myRating": 10,
       "ratedAt": "2026-09-21T01:56:00.000Z",
       "plays": 10,
-      "airedEpisodes": 17,
+      "airedEpisodes": 20,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2025-06-01T07:55:00.000Z",
       "favorite": true,
@@ -9608,7 +9679,7 @@
       "myRating": 9,
       "ratedAt": "2026-10-01T21:08:36.000Z",
       "plays": 9,
-      "airedEpisodes": 16,
+      "airedEpisodes": 18,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2026-04-16T00:23:00.000Z",
       "favorite": false,
@@ -10104,12 +10175,12 @@
       "year": 2022,
       "myRating": 8,
       "ratedAt": "2025-10-29T00:00:00.000Z",
-      "plays": 30,
+      "plays": 36,
       "airedEpisodes": 36,
-      "completionStatus": "in-progress",
-      "lastWatchedAt": "1970-01-01T00:00:00.000Z",
+      "completionStatus": "caught-up",
+      "lastWatchedAt": "2026-10-21T21:02:00.000Z",
       "favorite": false,
-      "hasConfirmedWatchDate": false
+      "hasConfirmedWatchDate": true
     },
     {
       "type": "movie",
@@ -10364,7 +10435,7 @@
       "myRating": 6,
       "ratedAt": "2026-07-29T00:17:59.000Z",
       "plays": 36,
-      "airedEpisodes": 37,
+      "airedEpisodes": 40,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2026-04-07T00:22:00.000Z",
       "favorite": false,
@@ -10460,7 +10531,7 @@
       "myRating": 8,
       "ratedAt": "2026-08-13T13:32:31.000Z",
       "plays": 10,
-      "airedEpisodes": 12,
+      "airedEpisodes": 16,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2025-07-23T01:35:00.000Z",
       "favorite": false,
@@ -12261,8 +12332,8 @@
       "myRating": 6,
       "ratedAt": "2026-07-29T00:18:22.000Z",
       "plays": 8,
-      "airedEpisodes": 8,
-      "completionStatus": "caught-up",
+      "airedEpisodes": 12,
+      "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": false
@@ -12608,7 +12679,7 @@
       "myRating": 9,
       "ratedAt": "2026-07-29T00:19:13.000Z",
       "plays": 8,
-      "airedEpisodes": 13,
+      "airedEpisodes": 16,
       "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
@@ -14237,7 +14308,7 @@
       "myRating": 8,
       "ratedAt": "2026-08-24T12:33:22.000Z",
       "plays": 8,
-      "airedEpisodes": 12,
+      "airedEpisodes": 16,
       "completionStatus": "in-progress",
       "lastWatchedAt": "2025-05-11T20:59:00.000Z",
       "favorite": false,
@@ -14359,6 +14430,27 @@
       "lastWatchedAt": "2026-08-13T04:28:00.000Z",
       "favorite": true,
       "hasConfirmedWatchDate": true
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1242011",
+      "ids": {
+        "imdb": "tt31184028",
+        "plex": {
+          "guid": "65cc295216bb4db33e2cfef6",
+          "slug": "together-2025-1"
+        },
+        "slug": "together-2025",
+        "tmdb": 1242011,
+        "trakt": 1005421
+      },
+      "title": "Together",
+      "year": 2025,
+      "myRating": 8,
+      "ratedAt": "2026-11-10T02:01:39.000Z",
+      "plays": 1,
+      "lastWatchedAt": "2026-11-10T02:01:00.000Z",
+      "favorite": false
     },
     {
       "type": "show",
@@ -14525,7 +14617,7 @@
       "myRating": 8,
       "ratedAt": "2025-11-23T00:00:00.000Z",
       "plays": 29,
-      "airedEpisodes": 32,
+      "airedEpisodes": 37,
       "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
@@ -15448,8 +15540,8 @@
       "myRating": 8,
       "ratedAt": "2025-04-11T00:00:00.000Z",
       "plays": 29,
-      "airedEpisodes": 29,
-      "completionStatus": "caught-up",
+      "airedEpisodes": 32,
+      "completionStatus": "in-progress",
       "lastWatchedAt": "1970-01-01T00:00:00.000Z",
       "favorite": false,
       "hasConfirmedWatchDate": false

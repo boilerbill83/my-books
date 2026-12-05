@@ -22,7 +22,8 @@
   "lastFinaleFollowupSent": "2026-09-21"
  },
  "show:291084": {
-  "lastPremiereSent": "2026-09-20"
+  "lastPremiereSent": "2026-09-20",
+  "lastFinaleWarnSent": "2026-11-29"
  },
  "show:295778": {
   "lastPremiereSent": "2026-09-30"
@@ -54,7 +55,8 @@
   "lastPremiereSent": "2026-10-15"
  },
  "show:273247": {
-  "lastPremiereSent": "2026-10-14"
+  "lastPremiereSent": "2026-10-14",
+  "lastFinaleWarnSent": "2026-11-23"
  },
  "show:95480": {
   "lastFinaleWarnSent": "2026-10-19"
@@ -70,5 +72,30 @@
  },
  "show:99353": {
   "lastFinaleWarnSent": "2026-11-06"
+ },
+ "show:249565": {
+  "lastFinaleWarnSent": "2026-11-10",
+  "lastPremiereSent": "2026-11-12"
+ },
+ "show:254630": {
+  "lastPremiereSent": "2026-11-12"
+ },
+ "show:336199": {
+  "lastPremiereSent": "2026-11-16",
+  "lastFinaleWarnSent": "2026-11-17"
+ },
+ "show:308007": {
+  "lastFinaleWarnSent": "2026-11-17",
+  "lastPremiereSent": "2026-11-19"
+ },
+ "show:247718": {
+  "lastFinaleWarnSent": "2026-11-18"
+ },
+ "show:298852": {
+  "lastFinaleWarnSent": "2026-11-18"
+ },
+ "show:290826": {
+  "lastFinaleWarnSent": "2026-11-21",
+  "lastPremiereSent": "2026-11-23"
  }
 }
