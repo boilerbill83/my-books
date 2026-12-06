@@ -585622,5 +585622,2785 @@
   "year": 2026,
   "type": "movie",
   "fetchedAt": "2026-11-29"
+ },
+ "movie:11368": {
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "overview": "The owner of a seedy small-town Texas bar discovers that one of his employees is having an affair with his wife. A chaotic chain of misunderstandings, lies and mischief ensues after he devises a plot to have them murdered.",
+  "keywords": [
+   "husband wife relationship",
+   "boss",
+   "texas",
+   "lover",
+   "employee",
+   "money",
+   "killer",
+   "double cross",
+   "extramarital affair",
+   "shallow grave",
+   "private detective",
+   "hired killer",
+   "neo-noir"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0086979",
+  "voteAverage": 7.25,
+  "voteCount": 1735,
+  "popularity": 3.7172,
+  "posterPath": "/n8D1gVXUgmW4kkDzUzzoezAmUUa.jpg",
+  "similarToIds": [
+   10675,
+   10683,
+   10651,
+   10652,
+   10630,
+   10632,
+   10636,
+   10644,
+   10795,
+   10822,
+   10824,
+   1056133,
+   10844,
+   10871,
+   10900,
+   10909,
+   10763,
+   10778,
+   10733,
+   10742
+  ],
+  "recommendedIds": [
+   9303,
+   1965,
+   247,
+   311667,
+   26337,
+   1480,
+   413992,
+   549514,
+   5916,
+   1920,
+   73567,
+   317744,
+   37414,
+   928270,
+   11707,
+   678,
+   53714,
+   3432,
+   169917,
+   26124
+  ],
+  "productionCompanies": [
+   "River Road Productions",
+   "Foxton Entertainment"
+  ],
+  "topCast": [
+   "John Getz",
+   "Frances McDormand",
+   "Dan Hedaya",
+   "Samm-Art Williams",
+   "M. Emmet Walsh"
+  ],
+  "topCastDetail": [
+   {
+    "id": 20211,
+    "name": "John Getz",
+    "gender": 2
+   },
+   {
+    "id": 3910,
+    "name": "Frances McDormand",
+    "gender": 1
+   },
+   {
+    "id": 6486,
+    "name": "Dan Hedaya",
+    "gender": 2
+   },
+   {
+    "id": 3017,
+    "name": "Samm-Art Williams",
+    "gender": 2
+   },
+   {
+    "id": 588,
+    "name": "M. Emmet Walsh",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1985-01-18",
+  "runtime": 97,
+  "director": "Joel Coen",
+  "directors": [
+   "Joel Coen"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Joel Coen",
+   "Ethan Coen",
+   "Daniel F. Bacaner"
+  ],
+  "title": "Blood Simple",
+  "year": 1985,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:11372": {
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Action",
+   "Thriller",
+   "War"
+  ],
+  "overview": "When the Nazi high command learns in late 1943 that Winston Churchill will be spending time at a country estate in Norfolk, it hatches an audacious scheme to kidnap the prime minister and spirit him to Germany for enforced negotiations with Hitler.",
+  "keywords": [
+   "based on novel or book",
+   "nazi",
+   "england",
+   "world war ii",
+   "benito mussolini",
+   "british politics",
+   "eye patch",
+   "norfolk",
+   "1940s",
+   "winston churchill",
+   "alderney"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0074452",
+  "voteAverage": 6.7,
+  "voteCount": 410,
+  "popularity": 7.0298,
+  "posterPath": "/dxLuj7VIv0ZRdvaIB6eY5fApONF.jpg",
+  "similarToIds": [
+   38828,
+   305291,
+   1277306,
+   305642,
+   38984,
+   38985,
+   38992,
+   39008,
+   39110,
+   39127,
+   1678855,
+   39175,
+   39056,
+   39061,
+   39142,
+   39169,
+   1087891,
+   38846,
+   38867,
+   38805
+  ],
+  "recommendedIds": [
+   39419,
+   10911,
+   15497,
+   256476,
+   14911,
+   13922,
+   35939,
+   31623,
+   17339,
+   37305,
+   542196,
+   4375,
+   13813,
+   9314,
+   1654,
+   43930,
+   424,
+   489245,
+   504949,
+   256917
+  ],
+  "productionCompanies": [
+   "Associated General Films",
+   "ITC Entertainment"
+  ],
+  "topCast": [
+   "Michael Caine",
+   "Donald Sutherland",
+   "Robert Duvall",
+   "Jenny Agutter",
+   "Donald Pleasence"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3895,
+    "name": "Michael Caine",
+    "gender": 2
+   },
+   {
+    "id": 55636,
+    "name": "Donald Sutherland",
+    "gender": 2
+   },
+   {
+    "id": 3087,
+    "name": "Robert Duvall",
+    "gender": 2
+   },
+   {
+    "id": 14464,
+    "name": "Jenny Agutter",
+    "gender": 1
+   },
+   {
+    "id": 9221,
+    "name": "Donald Pleasence",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1976-12-24",
+  "runtime": 135,
+  "director": "John Sturges",
+  "directors": [
+   "John Sturges"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "John Sturges",
+   "Jack Wiener",
+   "David Niven Jr."
+  ],
+  "title": "The Eagle Has Landed",
+  "year": 1976,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:11426": {
+  "genres": [
+   "War",
+   "Romance",
+   "Drama"
+  ],
+  "overview": "In 1941 Hawaii, a private is cruelly punished for not boxing on his unit's team, while his captain's wife and second in command are falling in love.",
+  "keywords": [
+   "beach",
+   "based on novel or book",
+   "hawaii",
+   "world war ii",
+   "harassment",
+   "pearl harbor",
+   "military base",
+   "black and white",
+   "bombing",
+   "extramarital affair",
+   "military life",
+   "army base",
+   "1940s",
+   "boxing",
+   "army bugler"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0045793",
+  "voteAverage": 7.258,
+  "voteCount": 755,
+  "popularity": 3.5046,
+  "posterPath": "/sP3T6hTkTMCksUXb0wzzOgbXIfk.jpg",
+  "similarToIds": [
+   2576,
+   2594,
+   1047997,
+   2731,
+   2742,
+   2748,
+   1241478,
+   1241486,
+   648050,
+   846250,
+   1636729,
+   2779,
+   2786,
+   2800,
+   271561,
+   2757,
+   2911,
+   2923,
+   1636155,
+   271042
+  ],
+  "recommendedIds": [
+   8741,
+   15497,
+   10911,
+   797838,
+   1458300,
+   1251,
+   3683,
+   14911,
+   21666,
+   31623,
+   26652,
+   1018332,
+   433502,
+   16121,
+   31037,
+   31935,
+   489245,
+   29586,
+   256476,
+   24559
+  ],
+  "productionCompanies": [
+   "Columbia Pictures"
+  ],
+  "topCast": [
+   "Burt Lancaster",
+   "Montgomery Clift",
+   "Deborah Kerr",
+   "Frank Sinatra",
+   "Donna Reed"
+  ],
+  "topCastDetail": [
+   {
+    "id": 13784,
+    "name": "Burt Lancaster",
+    "gender": 2
+   },
+   {
+    "id": 12151,
+    "name": "Montgomery Clift",
+    "gender": 2
+   },
+   {
+    "id": 20141,
+    "name": "Deborah Kerr",
+    "gender": 1
+   },
+   {
+    "id": 4347,
+    "name": "Frank Sinatra",
+    "gender": 2
+   },
+   {
+    "id": 17752,
+    "name": "Donna Reed",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1953-08-28",
+  "runtime": 118,
+  "director": "Fred Zinnemann",
+  "directors": [
+   "Fred Zinnemann"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Fred Zinnemann",
+   "Buddy Adler"
+  ],
+  "title": "From Here to Eternity",
+  "year": 1953,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:1809": {
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "overview": "The incredibly spoiled and overprivileged students of Camden College are a backdrop for an unusual love triangle between a drug dealer, a virgin and a bisexual classmate.",
+  "keywords": [
+   "suicide",
+   "rape",
+   "based on novel or book",
+   "love triangle",
+   "bisexuality",
+   "college",
+   "new hampshire",
+   "inspirational",
+   "hilarious"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0292644",
+  "voteAverage": 6.18,
+  "voteCount": 648,
+  "popularity": 4.2269,
+  "posterPath": "/6OybelUmwUkDm7fbX1BI7OhpYeQ.jpg",
+  "similarToIds": [
+   10680,
+   10683,
+   10779,
+   10734,
+   10784,
+   10708,
+   467738,
+   10648,
+   10657,
+   1644733,
+   1644744,
+   853361,
+   10625,
+   10635,
+   10642,
+   10644,
+   10795,
+   10797,
+   10810,
+   10830
+  ],
+  "recommendedIds": [
+   36492,
+   258099,
+   696,
+   1029955,
+   434203,
+   337167,
+   2251,
+   23159,
+   10683,
+   763148,
+   42719,
+   341174,
+   14758,
+   77469,
+   276844,
+   250124,
+   1378,
+   42634,
+   16229,
+   910571
+  ],
+  "productionCompanies": [
+   "Kingsgate Films",
+   "Roger Avary Filmproduktion GmbH",
+   "Lionsgate"
+  ],
+  "topCast": [
+   "James Van Der Beek",
+   "Shannyn Sossamon",
+   "Ian Somerhalder",
+   "Jessica Biel",
+   "Kate Bosworth"
+  ],
+  "topCastDetail": [
+   {
+    "id": 19210,
+    "name": "James Van Der Beek",
+    "gender": 2
+   },
+   {
+    "id": 27855,
+    "name": "Shannyn Sossamon",
+    "gender": 1
+   },
+   {
+    "id": 19211,
+    "name": "Ian Somerhalder",
+    "gender": 2
+   },
+   {
+    "id": 10860,
+    "name": "Jessica Biel",
+    "gender": 1
+   },
+   {
+    "id": 7517,
+    "name": "Kate Bosworth",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2002-10-11",
+  "runtime": 110,
+  "director": "Roger Avary",
+  "directors": [
+   "Roger Avary"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Roger Avary",
+   "Greg Shapiro"
+  ],
+  "title": "The Rules of Attraction",
+  "year": 2002,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:11318": {
+  "genres": [
+   "Comedy",
+   "Drama",
+   "History"
+  ],
+  "overview": "Aging King George III of England is exhibiting signs of madness, a problem little understood in 1788. As the monarch alternates between bouts of confusion and near-violent outbursts of temper, his hapless doctors attempt the ineffectual cures of the day. Meanwhile, Queen Charlotte and Prime Minister William Pitt the Younger attempt to prevent the king's political enemies, led by the Prince of Wales, from usurping the throne.",
+  "keywords": [
+   "husband wife relationship",
+   "biography",
+   "based on true story",
+   "based on play or musical",
+   "parliament",
+   "mental illness",
+   "mental health",
+   "18th century",
+   "king of england",
+   "assassination attempt",
+   "aristocracy",
+   "british monarchy",
+   "self destructiveness"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0110428",
+  "voteAverage": 6.733,
+  "voteCount": 281,
+  "popularity": 2.6837,
+  "posterPath": "/1dTSY023ZyBbgVSKDRuA6JLGSnZ.jpg",
+  "similarToIds": [
+   456970,
+   261,
+   297,
+   316,
+   351,
+   389,
+   396,
+   398,
+   268191,
+   1439660,
+   268347,
+   268354,
+   268253,
+   268263,
+   279,
+   1439808,
+   453,
+   454,
+   457,
+   458
+  ],
+  "recommendedIds": [
+   375262,
+   848439,
+   4518,
+   11365,
+   15271,
+   40950,
+   36950,
+   457136,
+   1029955,
+   553087,
+   15185,
+   30892,
+   644495,
+   1195631,
+   10831,
+   416144,
+   15421,
+   10381,
+   39130,
+   986
+  ],
+  "productionCompanies": [
+   "The Samuel Goldwyn Company",
+   "Close Call Films",
+   "Film4 Productions"
+  ],
+  "topCast": [
+   "Nigel Hawthorne",
+   "Helen Mirren",
+   "Ian Holm",
+   "Anthony Calf",
+   "Amanda Donohoe"
+  ],
+  "topCastDetail": [
+   {
+    "id": 15788,
+    "name": "Nigel Hawthorne",
+    "gender": 2
+   },
+   {
+    "id": 15735,
+    "name": "Helen Mirren",
+    "gender": 1
+   },
+   {
+    "id": 65,
+    "name": "Ian Holm",
+    "gender": 2
+   },
+   {
+    "id": 192846,
+    "name": "Anthony Calf",
+    "gender": 2
+   },
+   {
+    "id": 18191,
+    "name": "Amanda Donohoe",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1994-12-28",
+  "runtime": 107,
+  "director": "Nicholas Hytner",
+  "directors": [
+   "Nicholas Hytner"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Nicholas Hytner",
+   "David Parfitt",
+   "Stephen Evans"
+  ],
+  "title": "The Madness of King George",
+  "year": 1994,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:2264": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Germany in the autumn of 1957: Lola, a seductive cabaret singer-prostitute exults in her power as a temptress of men, but she wants out\u2014she wants money, property, and love. Pitting a corrupt building contractor against the new straight-arrow building commissioner, Lola launches an outrageous plan to elevate herself in a world where everything, and everyone, is for sale. Shot in childlike candy colors, Fassbinder\u2019s homage to Josef von Sternberg\u2019s classic The Blue Angel stands as a satiric tribute to capitalism.",
+  "keywords": [
+   "corruption",
+   "based on novel or book",
+   "sexual obsession",
+   "capitalism",
+   "bavaria, germany",
+   "coburg",
+   "femme fatale",
+   "post war germany",
+   "mistress",
+   "prostitution",
+   "the miracle on the rhine",
+   "adenauer",
+   "whorehouse",
+   "cabaret performer",
+   "west germany"
+  ],
+  "originalLanguage": "de",
+  "imdbId": "tt0082671",
+  "voteAverage": 6.932,
+  "voteCount": 147,
+  "popularity": 1.9228,
+  "posterPath": "/rZqgDP5kRqh2eaPj5uLzYEbWz40.jpg",
+  "similarToIds": [
+   646034,
+   269092,
+   802,
+   805,
+   815,
+   819,
+   458488,
+   1124,
+   1213,
+   1251,
+   1252,
+   1398,
+   1412,
+   270733,
+   270749,
+   1847,
+   1937,
+   1944,
+   270807,
+   459702
+  ],
+  "recommendedIds": [
+   11911,
+   12161,
+   254578,
+   42254,
+   42987,
+   493483,
+   42203,
+   1020006,
+   4999,
+   88875,
+   77560,
+   37315,
+   203833,
+   46948,
+   760336,
+   888321,
+   500245,
+   430446,
+   16958,
+   55562
+  ],
+  "productionCompanies": [
+   "Rialto Film",
+   "Trio Film"
+  ],
+  "topCast": [
+   "Barbara Sukowa",
+   "Armin Mueller-Stahl",
+   "Mario Adorf",
+   "Matthias Fuchs",
+   "Helga Feddersen"
+  ],
+  "topCastDetail": [
+   {
+    "id": 23378,
+    "name": "Barbara Sukowa",
+    "gender": 1
+   },
+   {
+    "id": 12647,
+    "name": "Armin Mueller-Stahl",
+    "gender": 2
+   },
+   {
+    "id": 10254,
+    "name": "Mario Adorf",
+    "gender": 2
+   },
+   {
+    "id": 23379,
+    "name": "Matthias Fuchs",
+    "gender": 2
+   },
+   {
+    "id": 23380,
+    "name": "Helga Feddersen",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1981-08-20",
+  "runtime": 113,
+  "director": "Rainer Werner Fassbinder",
+  "directors": [
+   "Rainer Werner Fassbinder"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Rainer Werner Fassbinder",
+   "Horst Wendlandt",
+   "Wolf-Dietrich Br\u00fccker"
+  ],
+  "title": "Lola",
+  "year": 1981,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:455717": {
+  "genres": [
+   "Drama",
+   "TV Movie"
+  ],
+  "overview": "A woman who has confronted the sour side of success finds love and discovers herself in this made-for-TV drama. Nikka (Vanessa Bell Calloway) is a writer who enjoys unexpected success with her first novel, but her brush with fame and fortune has a serious downside when she's threatened with legal action by the Internal Revenue Service for non-payment of taxes. Turning to her family and friends for help, Nikka's new life begins to fall apart, but she begins to develop a greater sense of herself in the process, and she decides to take a trip to Africa in hopes of coming to terms with her heritage.",
+  "keywords": [
+   "based on novel or book"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0264947",
+  "voteAverage": 9.0,
+  "voteCount": 1,
+  "popularity": 0.367,
+  "posterPath": "/aAxEVhqmjgJvDD3uKrkQhJVsk0M.jpg",
+  "similarToIds": [
+   672627,
+   672634,
+   672822,
+   35052,
+   493562,
+   301765,
+   493681,
+   34186,
+   34193,
+   34282,
+   680531,
+   34601,
+   34615,
+   34623,
+   1082777,
+   34527,
+   35166,
+   35022,
+   35109,
+   681299
+  ],
+  "recommendedIds": [
+   413337,
+   27874,
+   16236,
+   159389,
+   481847,
+   270756,
+   269981,
+   622963,
+   800425,
+   37432,
+   15869,
+   578561,
+   49007,
+   29804,
+   479606,
+   463158,
+   371718,
+   348536,
+   127717,
+   209091
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Vanessa Bell Calloway",
+   "Clifton Powell",
+   "Lou Myers",
+   "Casey Lee",
+   "Janet MacLachlan"
+  ],
+  "topCastDetail": [
+   {
+    "id": 100653,
+    "name": "Vanessa Bell Calloway",
+    "gender": 1
+   },
+   {
+    "id": 58924,
+    "name": "Clifton Powell",
+    "gender": 2
+   },
+   {
+    "id": 20748,
+    "name": "Lou Myers",
+    "gender": 2
+   },
+   {
+    "id": 165262,
+    "name": "Casey Lee",
+    "gender": 2
+   },
+   {
+    "id": 15375,
+    "name": "Janet MacLachlan",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2000-08-26",
+  "runtime": 95,
+  "director": "Michael Toshiyuki Uno",
+  "directors": [
+   "Michael Toshiyuki Uno"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Michael Toshiyuki Uno",
+   "Kimberly Ogletree"
+  ],
+  "title": "A Private Affair",
+  "year": 2000,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:2360": {
+  "genres": [
+   "Crime",
+   "Comedy"
+  ],
+  "overview": "Unexpectedly widowed, prim and proper housewife Grace Trevethyn finds herself in dire financial straits when she inherits massive debts her late husband had been accruing for years. Faced with losing her house, she decides to use her talent for horticulture and hatches a plan to grow potent marijuana which can be sold at an astronomical price, thus solving her financial crisis.",
+  "keywords": [
+   "drug dealer",
+   "police",
+   "widow",
+   "greenhouse",
+   "cornwall, england",
+   "marijuana",
+   "drugs",
+   "hoodlum"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0195234",
+  "voteAverage": 6.526,
+  "voteCount": 463,
+  "popularity": 2.219,
+  "posterPath": "/ml8XwUomPfisNsKmluP8TIZOR89.jpg",
+  "similarToIds": [
+   268171,
+   299,
+   302,
+   275,
+   457064,
+   268729,
+   268774,
+   319,
+   327,
+   332,
+   344,
+   482,
+   457004,
+   96,
+   184,
+   186,
+   401,
+   407,
+   645708,
+   507
+  ],
+  "recommendedIds": [
+   10189,
+   20794,
+   3529,
+   13054,
+   974250,
+   27561,
+   10723,
+   367462,
+   14588,
+   9490,
+   522627,
+   67913,
+   13612,
+   13168,
+   1239193,
+   122930,
+   11455,
+   678,
+   340022,
+   18391
+  ],
+  "productionCompanies": [
+   "Fine Line Features",
+   "Homerun Productions",
+   "Portman Entertainment Group"
+  ],
+  "topCast": [
+   "Brenda Blethyn",
+   "Craig Ferguson",
+   "Martin Clunes",
+   "Tch\u00e9ky Karyo",
+   "Jamie Foreman"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4154,
+    "name": "Brenda Blethyn",
+    "gender": 1
+   },
+   {
+    "id": 24264,
+    "name": "Craig Ferguson",
+    "gender": 2
+   },
+   {
+    "id": 22159,
+    "name": "Martin Clunes",
+    "gender": 2
+   },
+   {
+    "id": 10698,
+    "name": "Tch\u00e9ky Karyo",
+    "gender": 2
+   },
+   {
+    "id": 3543,
+    "name": "Jamie Foreman",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2000-01-24",
+  "runtime": 93,
+  "director": "Nigel Cole",
+  "directors": [
+   "Nigel Cole"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Nigel Cole",
+   "Mark Crowdy",
+   "Cat Villiers"
+  ],
+  "title": "Saving Grace",
+  "year": 2000,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:11240": {
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "overview": "A young Pakistani Briton manages a rundown laundrette with his lover while dealing with tension in his family, the local Pakistani community, and a persistent mob of skinheads.",
+  "keywords": [
+   "london, england",
+   "skinhead",
+   "society",
+   "fascism",
+   "immigration",
+   "family business ",
+   "laundromat",
+   "working class",
+   "racism",
+   "car dealership",
+   "racial tension",
+   "laundry",
+   "lgbt",
+   "alcoholic father",
+   "star crossed lovers"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0091578",
+  "voteAverage": 6.727,
+  "voteCount": 326,
+  "popularity": 2.0537,
+  "posterPath": "/hfGWxrtbRnxg19ouEYBtQKtMZcN.jpg",
+  "similarToIds": [
+   10678,
+   10779,
+   10780,
+   10784,
+   10654,
+   10633,
+   10635,
+   10637,
+   10802,
+   10806,
+   10818,
+   10822,
+   10844,
+   853799,
+   10735,
+   10707,
+   10712,
+   10714,
+   10757,
+   10728
+  ],
+  "recommendedIds": [
+   57978,
+   542417,
+   59408,
+   42744,
+   37230,
+   13446,
+   814757,
+   1287141,
+   11013,
+   30309,
+   42719,
+   47212,
+   14585,
+   436459,
+   21542,
+   14061,
+   25641,
+   33765,
+   13650,
+   894686
+  ],
+  "productionCompanies": [
+   "Working Title",
+   "SAF Productions",
+   "Channel Four Films"
+  ],
+  "topCast": [
+   "Gordon Warnecke",
+   "Daniel Day-Lewis",
+   "Roshan Seth",
+   "Saeed Jaffrey",
+   "Derrick Branche"
+  ],
+  "topCastDetail": [
+   {
+    "id": 68718,
+    "name": "Gordon Warnecke",
+    "gender": 2
+   },
+   {
+    "id": 11856,
+    "name": "Daniel Day-Lewis",
+    "gender": 2
+   },
+   {
+    "id": 693,
+    "name": "Roshan Seth",
+    "gender": 2
+   },
+   {
+    "id": 11852,
+    "name": "Saeed Jaffrey",
+    "gender": 2
+   },
+   {
+    "id": 68719,
+    "name": "Derrick Branche",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1985-11-16",
+  "runtime": 98,
+  "director": "Stephen Frears",
+  "directors": [
+   "Stephen Frears"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Stephen Frears",
+   "Tim Bevan",
+   "Sarah Radclyffe"
+  ],
+  "title": "My Beautiful Laundrette",
+  "year": 1985,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:27": {
+  "genres": [
+   "Drama",
+   "Music",
+   "Romance"
+  ],
+  "overview": "Matt, a young glaciologist, soars across the vast, silent, icebound immensities of the South Pole as he recalls his love affair with Lisa. They meet at a mobbed rock concert in a vast music hall - London's Brixton Academy. They are in bed at night's end. Together, over a period of several months, they pursue a mutual sexual passion whose inevitable stages unfold in counterpoint to nine live-concert songs.",
+  "keywords": [
+   "london, england",
+   "concert",
+   "rock 'n' roll",
+   "sexuality",
+   "orgasm",
+   "cocaine",
+   "blow job",
+   "man woman relationship",
+   "condom",
+   "love",
+   "sexual fantasy",
+   "pubic hair",
+   "breast",
+   "ejaculation",
+   "american"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0411705",
+  "voteAverage": 5.525,
+  "voteCount": 620,
+  "popularity": 19.8706,
+  "posterPath": "/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
+  "similarToIds": [
+   268906,
+   457970,
+   1440195,
+   843388,
+   269148,
+   458083,
+   458085,
+   1238813,
+   801,
+   812,
+   458344,
+   458464,
+   1124,
+   1127,
+   1244,
+   1245,
+   1247,
+   1253,
+   1391,
+   1411
+  ],
+  "recommendedIds": [
+   10373,
+   434203,
+   7515,
+   10537,
+   28054,
+   250225,
+   1278,
+   21323,
+   763148,
+   976581,
+   2251,
+   370663,
+   11845,
+   910571,
+   2057,
+   12537,
+   24461,
+   337167,
+   57575,
+   14484
+  ],
+  "productionCompanies": [
+   "Revolution Films"
+  ],
+  "topCast": [
+   "Kieran O'Brien",
+   "Margo Stilley",
+   "Courtney Taylor-Taylor",
+   "Alex Kapranos",
+   "Guy Garvey"
+  ],
+  "topCastDetail": [
+   {
+    "id": 176,
+    "name": "Kieran O'Brien",
+    "gender": 2
+   },
+   {
+    "id": 177,
+    "name": "Margo Stilley",
+    "gender": 1
+   },
+   {
+    "id": 1759241,
+    "name": "Courtney Taylor-Taylor",
+    "gender": 2
+   },
+   {
+    "id": 1759261,
+    "name": "Alex Kapranos",
+    "gender": 2
+   },
+   {
+    "id": 1357012,
+    "name": "Guy Garvey",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2004-07-16",
+  "runtime": 70,
+  "director": "Michael Winterbottom",
+  "directors": [
+   "Michael Winterbottom"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Michael Winterbottom",
+   "Andrew Eaton"
+  ],
+  "title": "9 Songs",
+  "year": 2004,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:30083": {
+  "genres": [
+   "Animation",
+   "Drama"
+  ],
+  "overview": "Kuroo Hazama, also known as \"Black Jack,\" is a legend in the medical world. Famous for being one of the best, as well as not having a license, Hazama and his assistant Pinoko save countless lives that other doctors cannot... for a price; an exorbitant price, in fact, which causes many to view the genius as greedy and heartless. Despite these claims, however, none can deny his skill and the lengths that he will go to treat his patients. This dark medical drama tells the story of the ominous and mysterious world of underground medicine as Black Jack risks his life to cure some of the most bizarre diseases imaginable, even if it means breaking every law in the process.",
+  "keywords": [
+   "tragedy",
+   "doctor",
+   "based on manga",
+   "medical drama",
+   "anime",
+   "philosophical",
+   "original video animation (ova)",
+   "inspirational",
+   "depressing",
+   "cruel"
+  ],
+  "originalLanguage": "ja",
+  "imdbId": "tt5778326",
+  "voteAverage": 6.7,
+  "voteCount": 12,
+  "popularity": 10.5229,
+  "posterPath": "/aveuKnsIiDhWVaC1X6qmafiSLUu.jpg",
+  "similarToIds": [
+   30606,
+   30669,
+   129599,
+   129600,
+   96261,
+   96316,
+   96130,
+   96139,
+   96150,
+   96164,
+   61970,
+   213331,
+   61865,
+   62022,
+   889,
+   890,
+   899,
+   902,
+   61663,
+   61529
+  ],
+  "recommendedIds": [
+   221310,
+   30981,
+   23587,
+   256721,
+   46052,
+   83097,
+   60862,
+   118443,
+   42855,
+   250994,
+   25760,
+   137718,
+   206799,
+   26867,
+   65942,
+   100436,
+   70292,
+   114892,
+   66103,
+   72517
+  ],
+  "productionCompanies": [
+   "Tezuka Productions",
+   "Animax Broadcast Japan"
+  ],
+  "topCast": [
+   "Akio Otsuka",
+   "Yuko Mizutani"
+  ],
+  "topCastDetail": [
+   {
+    "id": 40451,
+    "name": "Akio Otsuka",
+    "gender": 2
+   },
+   {
+    "id": 112138,
+    "name": "Yuko Mizutani",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "1993-12-12",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2011-12-16",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "The Beautiful Avenger"
+  },
+  "currentSeasonFinale": null,
+  "networks": [],
+  "creatorCredits": [
+   "Takayuki Matsutani"
+  ],
+  "title": "Black Jack",
+  "year": 1993,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:128844": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Set in 1930s Shanghai, the drama follows Ma Tianming, a cunning conman who becomes entangled in a dangerous political conflict. After a twist of fate makes him a suspect in a case, he assumes the identity of Hengshan Hospital\u2019s chief doctor, Cai Likun\u2014only to discover that Cai is a member of the underground Communist Party. As he struggles to maintain his cover, Ma Tianming finds himself caught between survival and a greater cause.",
+  "keywords": [
+   "corruption",
+   "spy",
+   "shanghai, china",
+   "investigation",
+   "hospital",
+   "historical fiction",
+   "hidden identity",
+   "japanese occupation of china"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": null,
+  "voteAverage": 2.0,
+  "voteCount": 1,
+  "popularity": 5.0085,
+  "posterPath": "/aswNIFBMiddhggeIHhAczo43HzA.jpg",
+  "similarToIds": [
+   94857,
+   60602,
+   60605,
+   95066,
+   128720,
+   128723,
+   128712,
+   128714,
+   128715,
+   94892,
+   128609,
+   95111,
+   95142,
+   547,
+   129010,
+   61197,
+   61209,
+   95457,
+   95341,
+   61014
+  ],
+  "recommendedIds": [
+   65176,
+   230835,
+   90296,
+   66912,
+   252640,
+   294607,
+   220102,
+   1425,
+   61859,
+   240445,
+   85853,
+   72311,
+   61014,
+   211089,
+   243224,
+   13925,
+   71100,
+   39358,
+   125282,
+   1408
+  ],
+  "productionCompanies": [
+   "Tencent Video"
+  ],
+  "topCast": [
+   "Qin Junjie",
+   "Sun Yi",
+   "Tu Songyan",
+   "Liu Congfei",
+   "Xi Meijuan"
+  ],
+  "topCastDetail": [
+   {
+    "id": 17385,
+    "name": "Qin Junjie",
+    "gender": 2
+   },
+   {
+    "id": 2027617,
+    "name": "Sun Yi",
+    "gender": 1
+   },
+   {
+    "id": 2276453,
+    "name": "Tu Songyan",
+    "gender": 2
+   },
+   {
+    "id": 2994674,
+    "name": "Liu Congfei",
+    "gender": 2
+   },
+   {
+    "id": 145096,
+    "name": "Xi Meijuan",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2021-07-08",
+  "episodeRunTime": 45,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 34,
+  "seasonEpisodeCounts": {
+   "1": 34
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2021-07-15",
+   "seasonNumber": 1,
+   "episodeNumber": 34,
+   "name": "Episode 34"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "CCTV-8",
+   "iQiyi",
+   "Youku",
+   "Tencent Video"
+  ],
+  "creatorCredits": [],
+  "title": "Hengshan Hospital",
+  "year": 2021,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:316456": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "Drug-addicted party-animal Frankie has blown it all up - her inheritance, her relationships, and most recently, her sister's house. It's time to go to rehab.",
+  "keywords": [
+   "rehabilitation",
+   "addiction",
+   "inheritance",
+   "drugs",
+   "sister sister relationship",
+   "self-destructive behavior"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt39797992",
+  "voteAverage": 6.0,
+  "voteCount": 5,
+  "popularity": 1.7365,
+  "posterPath": "/kFan6zkpglIV93sAfKQxHL418C5.jpg",
+  "similarToIds": [
+   2204,
+   214184,
+   246717,
+   97400,
+   32398,
+   2489,
+   315826,
+   63351,
+   32357,
+   284968,
+   2856,
+   132217,
+   132122,
+   34114,
+   34415,
+   34307,
+   4539,
+   65953,
+   34715,
+   134675
+  ],
+  "recommendedIds": [
+   71199,
+   85727,
+   116450,
+   210805,
+   126914,
+   39525,
+   123084,
+   66620,
+   73925,
+   61637,
+   211,
+   136044,
+   67280,
+   119845,
+   136745,
+   65315,
+   70796,
+   81317,
+   62704,
+   6850
+  ],
+  "productionCompanies": [
+   "Warner Bros. International Television Production New Zealand"
+  ],
+  "topCast": [
+   "Holly Shervey",
+   "Ana Scotney",
+   "Tania Nolan",
+   "Sara Wiseman",
+   "Miriama Smith"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2621805,
+    "name": "Holly Shervey",
+    "gender": 1
+   },
+   {
+    "id": 1971088,
+    "name": "Ana Scotney",
+    "gender": 1
+   },
+   {
+    "id": 107546,
+    "name": "Tania Nolan",
+    "gender": 1
+   },
+   {
+    "id": 103406,
+    "name": "Sara Wiseman",
+    "gender": 1
+   },
+   {
+    "id": 186450,
+    "name": "Miriama Smith",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2026-03-12",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Holly Shervey"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2026-04-16",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "If the Strait Jacket Fits"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Three"
+  ],
+  "creatorCredits": [
+   "Holly Shervey"
+  ],
+  "title": "Crackhead",
+  "year": 2026,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:285234": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "The holiday in Turkey with husband Philip and their three children ends fatally for Sabine Winter: Customs finds heroin in her bag.",
+  "keywords": [
+   "drugs",
+   "wrongfully accused"
+  ],
+  "originalLanguage": "de",
+  "imdbId": "tt0362668",
+  "voteAverage": 8.0,
+  "voteCount": 1,
+  "popularity": 1.2973,
+  "posterPath": null,
+  "similarToIds": [
+   5738,
+   67586,
+   66676,
+   66385,
+   36692,
+   68890,
+   136644,
+   61068,
+   129127,
+   61014,
+   95467,
+   212203,
+   900,
+   61611,
+   3322,
+   64673,
+   99047,
+   99257,
+   248764,
+   99480
+  ],
+  "recommendedIds": [
+   86588,
+   66676,
+   158083,
+   241549,
+   6127,
+   39852,
+   32940,
+   3216,
+   10370,
+   135868,
+   248698,
+   126167,
+   205272,
+   157061,
+   213306,
+   211564,
+   100414,
+   241372,
+   925,
+   226174
+  ],
+  "productionCompanies": [
+   "teamWorx"
+  ],
+  "topCast": [
+   "Veronica Ferres",
+   "Walter Sittler",
+   "Erol Sander",
+   "Cornelia Gr\u00f6schel",
+   "Frederic Welter"
+  ],
+  "topCastDetail": [
+   {
+    "id": 23524,
+    "name": "Veronica Ferres",
+    "gender": 1
+   },
+   {
+    "id": 36908,
+    "name": "Walter Sittler",
+    "gender": 2
+   },
+   {
+    "id": 27420,
+    "name": "Erol Sander",
+    "gender": 2
+   },
+   {
+    "id": 1180685,
+    "name": "Cornelia Gr\u00f6schel",
+    "gender": 1
+   },
+   {
+    "id": 445372,
+    "name": "Frederic Welter",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2003-04-28",
+  "episodeRunTime": 92,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 2,
+  "seasonEpisodeCounts": {
+   "1": 2
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2003-04-29",
+   "seasonNumber": 1,
+   "episodeNumber": 2,
+   "name": "Episode 2"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "SAT.1"
+  ],
+  "creatorCredits": [],
+  "title": "F\u00fcr immer verloren",
+  "year": 2003,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:248698": {
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "overview": "DCI Jeanette Kilburn and eminent psychotherapist Dr. Sophia Craven join forces to hunt the killer of young men. The investigation takes Jeanette and Sophia into a dangerous world of historic abuse and murder.",
+  "keywords": [
+   "detective",
+   "based on novel or book",
+   "murder",
+   "psychotherapist",
+   "absurd",
+   "thriller",
+   "clich\u00e9"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt30063915",
+  "voteAverage": 6.476,
+  "voteCount": 42,
+  "popularity": 6.9338,
+  "posterPath": "/9vCFSNwql5Be5W1LrS7hGVZYnbm.jpg",
+  "similarToIds": [
+   212412,
+   212312,
+   282269,
+   282149,
+   282159,
+   282166,
+   212553,
+   61219,
+   95341,
+   95344,
+   95357,
+   29954,
+   282326,
+   313963,
+   313964,
+   95555,
+   95556,
+   95558,
+   95396,
+   623
+  ],
+  "recommendedIds": [
+   241549,
+   6127,
+   34235,
+   13266,
+   3216,
+   85586,
+   62823,
+   587,
+   790,
+   1167,
+   58057,
+   4464,
+   157409,
+   5273,
+   1415,
+   59134,
+   126660,
+   4177,
+   6554,
+   130273
+  ],
+  "productionCompanies": [
+   "Buccaneer Media"
+  ],
+  "topCast": [
+   "Eve Myles",
+   "Katherine Kelly",
+   "Clara Rugaard",
+   "Elliot Edusah",
+   "Victoria Hamilton"
+  ],
+  "topCastDetail": [
+   {
+    "id": 119908,
+    "name": "Eve Myles",
+    "gender": 1
+   },
+   {
+    "id": 543632,
+    "name": "Katherine Kelly",
+    "gender": 1
+   },
+   {
+    "id": 1443492,
+    "name": "Clara Rugaard",
+    "gender": 1
+   },
+   {
+    "id": 2478458,
+    "name": "Elliot Edusah",
+    "gender": 2
+   },
+   {
+    "id": 55645,
+    "name": "Victoria Hamilton",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2025-01-16",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Milly Thomas"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 6,
+   "2": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2026-07-20",
+   "seasonNumber": 2,
+   "episodeNumber": 6,
+   "name": "Alma Mater"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Paramount+"
+  ],
+  "creatorCredits": [
+   "Milly Thomas",
+   "Tony Wood",
+   "Slash"
+  ],
+  "title": "The Crow Girl",
+  "year": 2025,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:5608": {
+  "genres": [
+   "Action & Adventure",
+   "Drama",
+   "Western"
+  ],
+  "overview": "The economic and cultural growth of town of Centennial, Colorado, through the intertwining lives of the brave men and women inhabiting it. Spanning two centuries from the settling of the area in the 1700s, to the late 1970s.",
+  "keywords": [
+   "based on novel or book",
+   "colorado",
+   "fur trapping",
+   "miniseries",
+   "wild west",
+   "family saga"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0076993",
+  "voteAverage": 7.7,
+  "voteCount": 39,
+  "popularity": 8.449,
+  "posterPath": "/xh38j3lFuwpDxX6S22AmhaDMS92.jpg",
+  "similarToIds": [
+   129747,
+   129748,
+   30609,
+   30646,
+   30658,
+   129676,
+   129680,
+   129682,
+   129694,
+   30684,
+   129612,
+   96228,
+   96237,
+   96286,
+   245703,
+   96295,
+   129552,
+   96128,
+   245640,
+   283073
+  ],
+  "recommendedIds": [
+   13837,
+   11099,
+   1018,
+   13859,
+   99121,
+   1676,
+   4324,
+   758,
+   39255,
+   2389,
+   11174,
+   600,
+   9855,
+   10360,
+   1532,
+   11129,
+   10083,
+   2255,
+   67466,
+   4414
+  ],
+  "productionCompanies": [
+   "Universal Television",
+   "Universal Television Entertainment"
+  ],
+  "topCast": [
+   "Robert Conrad",
+   "Richard Chamberlain",
+   "Sally Kellerman",
+   "Barbara Carrera",
+   "Richard Crenna"
+  ],
+  "topCastDetail": [
+   {
+    "id": 129317,
+    "name": "Robert Conrad",
+    "gender": 2
+   },
+   {
+    "id": 28906,
+    "name": "Richard Chamberlain",
+    "gender": 2
+   },
+   {
+    "id": 9805,
+    "name": "Sally Kellerman",
+    "gender": 1
+   },
+   {
+    "id": 10938,
+    "name": "Barbara Carrera",
+    "gender": 1
+   },
+   {
+    "id": 16554,
+    "name": "Richard Crenna",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1978-10-01",
+  "episodeRunTime": 90,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1979-02-04",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "The Scream of Eagles"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "NBC"
+  ],
+  "creatorCredits": [
+   "John Wilder"
+  ],
+  "title": "Centennial",
+  "year": 1978,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:5635": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "Andrew and Maggie Prentice have taken early retirement and plan to move to France, however when tragedy strikes they are left to care for their three grandchildren: Georgia, Jake and Michael and are going nowhere fast.",
+  "keywords": [
+   "grandchildren",
+   "retirement",
+   "middle class",
+   "family",
+   "death",
+   "sitcom"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0112096",
+  "voteAverage": 7.3,
+  "voteCount": 3,
+  "popularity": 2.534,
+  "posterPath": "/3CucKJkLTvnzOKcwj2TSg9Vr8wu.jpg",
+  "similarToIds": [
+   94861,
+   60605,
+   29463,
+   29597,
+   29603,
+   29560,
+   94951,
+   29621,
+   285,
+   295,
+   227,
+   60783,
+   60839,
+   60859,
+   29673,
+   402,
+   545,
+   550,
+   555,
+   95513
+  ],
+  "recommendedIds": [
+   10118,
+   6445,
+   5133,
+   4453,
+   1759,
+   1530,
+   63398,
+   1566,
+   10649,
+   402,
+   341,
+   1777,
+   494,
+   3346,
+   67117,
+   9985,
+   2685,
+   21762,
+   4635,
+   39297
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Penelope Keith",
+   "William Gaunt",
+   "Wanda Ventham",
+   "Timothy Carlton",
+   "Tracie Bennett"
+  ],
+  "topCastDetail": [
+   {
+    "id": 199725,
+    "name": "Penelope Keith",
+    "gender": 1
+   },
+   {
+    "id": 192937,
+    "name": "William Gaunt",
+    "gender": 2
+   },
+   {
+    "id": 100099,
+    "name": "Wanda Ventham",
+    "gender": 1
+   },
+   {
+    "id": 96182,
+    "name": "Timothy Carlton",
+    "gender": 2
+   },
+   {
+    "id": 1215189,
+    "name": "Tracie Bennett",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "1995-05-15",
+  "episodeRunTime": 30,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 3,
+  "numberOfEpisodes": 22,
+  "seasonEpisodeCounts": {
+   "1": 7,
+   "2": 7,
+   "3": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2002-01-09",
+   "seasonNumber": 2,
+   "episodeNumber": 2,
+   "name": "Pollution"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC One"
+  ],
+  "creatorCredits": [],
+  "title": "Next of Kin",
+  "year": 1995,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:60804": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "The stories of the men and women who work the overnight shift at San Antonio Memorial Hospital. They are an irreverent and special breed, particularly adrenaline junkie T.C. Callahan.",
+  "keywords": [
+   "night shift",
+   "hospital",
+   "doctor",
+   "emergency room",
+   "ex military",
+   "medical drama",
+   "san antonio, texas"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt2477230",
+  "voteAverage": 7.498,
+  "voteCount": 253,
+  "popularity": 18.9425,
+  "posterPath": "/qSfjudewdGEHAva8LvlbyH0ydof.jpg",
+  "similarToIds": [
+   60726,
+   95066,
+   94972,
+   94903,
+   547,
+   61197,
+   95341,
+   61014,
+   95386,
+   61096,
+   245079,
+   658,
+   61399,
+   61444,
+   30083,
+   268,
+   60803,
+   333,
+   60956,
+   95205
+  ],
+  "recommendedIds": [
+   18856,
+   74016,
+   18415,
+   1021,
+   247784,
+   6467,
+   95386,
+   133908,
+   43097,
+   223389,
+   512,
+   13905,
+   3828,
+   99121,
+   237748,
+   61241,
+   84007,
+   1532,
+   1059,
+   5325
+  ],
+  "productionCompanies": [
+   "Sony Pictures Television",
+   "Sachs/Judah Productions"
+  ],
+  "topCast": [
+   "Eoin Macken",
+   "Jill Flint",
+   "Brendan Fehr",
+   "Robert Bailey Jr.",
+   "James Roch"
+  ],
+  "topCastDetail": [
+   {
+    "id": 111801,
+    "name": "Eoin Macken",
+    "gender": 2
+   },
+   {
+    "id": 118494,
+    "name": "Jill Flint",
+    "gender": 1
+   },
+   {
+    "id": 72440,
+    "name": "Brendan Fehr",
+    "gender": 2
+   },
+   {
+    "id": 55426,
+    "name": "Robert Bailey Jr.",
+    "gender": 2
+   },
+   {
+    "id": 1158063,
+    "name": "James Roch",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2014-05-27",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Gabe Sachs",
+   "Jeff Judah"
+  ],
+  "status": "Canceled",
+  "numberOfSeasons": 4,
+  "numberOfEpisodes": 45,
+  "seasonEpisodeCounts": {
+   "1": 8,
+   "2": 14,
+   "3": 13,
+   "4": 10
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2017-08-31",
+   "seasonNumber": 4,
+   "episodeNumber": 10,
+   "name": "Resurgence"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "NBC"
+  ],
+  "creatorCredits": [
+   "Gabe Sachs",
+   "Jeff Judah"
+  ],
+  "title": "The Night Shift",
+  "year": 2014,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:127896": {
+  "genres": [
+   "Crime",
+   "Mystery"
+  ],
+  "overview": "Twelve years ago, several homicides caused a sensation in the city. The victims were all from the bottom of society, and their bodies were found in deserted and remote places.It is speculated that the murderer may be the same person, but because of his extremely cunning, the case is very difficult for the time being. Through unremitting investigations and evidence collection, the criminal police gradually identified the main suspect. On the way to a meeting with his daughter Ling Ran, the criminal policeman Ling Bin hunted down the suspect and died in the line of duty.\n\nTwelve years later, Ling Bin's daughter Ling Ran (played by Yu Nan) worked in the Polygraph Center of the Technical Division of the Criminal Police Detachment. She used polygraph technology to successfully solve several major cases and became famous. Chen Hu, head of Interpol Detachment Crime Unit (Xing Jiadong ornaments) and her partner,",
+  "keywords": [
+   "detective",
+   "investigation",
+   "based on true story",
+   "murder",
+   "death",
+   "police department",
+   "suspense"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": null,
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 2.5442,
+  "posterPath": "/yUkZDKE9yPixwZTIAOjn9pTRlNS.jpg",
+  "similarToIds": [
+   128780,
+   212553,
+   61178,
+   61219,
+   245009,
+   128985,
+   61056,
+   282247,
+   547,
+   484,
+   129003,
+   61239,
+   61246,
+   313891,
+   95485,
+   212750,
+   129127,
+   61277,
+   652,
+   658
+  ],
+  "recommendedIds": [
+   3216,
+   45194,
+   4464,
+   256317,
+   40675,
+   1426,
+   46316,
+   925,
+   1486,
+   1167,
+   137127,
+   790,
+   587,
+   46648,
+   764,
+   241549,
+   3572,
+   1419,
+   72748,
+   96488
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Yu Nan",
+   "Xing Jiadong",
+   "Shen Wei",
+   "Gao Yu Xi",
+   "Yuan Fufu"
+  ],
+  "topCastDetail": [
+   {
+    "id": 27084,
+    "name": "Yu Nan",
+    "gender": 1
+   },
+   {
+    "id": 1614347,
+    "name": "Xing Jiadong",
+    "gender": 2
+   },
+   {
+    "id": 2140110,
+    "name": "Shen Wei",
+    "gender": 1
+   },
+   {
+    "id": 3565693,
+    "name": "Gao Yu Xi",
+    "gender": 2
+   },
+   {
+    "id": 2227997,
+    "name": "Yuan Fufu",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2021-06-21",
+  "episodeRunTime": 45,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 16,
+  "seasonEpisodeCounts": {
+   "1": 16
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2021-06-30",
+   "seasonNumber": 1,
+   "episodeNumber": 16,
+   "name": "Episode 16"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Mango TV"
+  ],
+  "creatorCredits": [],
+  "title": "The Lie Detective",
+  "year": 2021,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:210946": {
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy",
+   "Mystery"
+  ],
+  "overview": "In the gilded enclave of the imperial court, Minamoto Hiromasa befriends the mystic Abe Seimei, solving tricky cases rising from the demonic realm.",
+  "keywords": [
+   "based on novel or book",
+   "supernatural",
+   "bromance",
+   "anime",
+   "onmy\u014dji"
+  ],
+  "originalLanguage": "ja",
+  "imdbId": "tt22264252",
+  "voteAverage": 6.5,
+  "voteCount": 20,
+  "popularity": 6.348,
+  "posterPath": "/cRMdU69ZbPzZNU5p6yEhtoNcj6O.jpg",
+  "similarToIds": [
+   128843,
+   212412,
+   128824,
+   128826,
+   128828,
+   282269,
+   128936,
+   128940,
+   128948,
+   282149,
+   282159,
+   282166,
+   245059,
+   61178,
+   61202,
+   95341,
+   95344,
+   95346,
+   95357,
+   29954
+  ],
+  "recommendedIds": [
+   68185,
+   240641,
+   295999,
+   293489,
+   282662,
+   26201,
+   78462,
+   62883,
+   243141,
+   26318,
+   36250,
+   283891,
+   232926,
+   288659,
+   73223,
+   62430,
+   156510,
+   42828,
+   286345,
+   298994
+  ],
+  "productionCompanies": [
+   "Marvy Jack"
+  ],
+  "topCast": [
+   "Daisuke Namikawa",
+   "Shintaro Asanuma",
+   "Yui Ishikawa",
+   "Kenji Hamada",
+   "Daisuke Kishio"
+  ],
+  "topCastDetail": [
+   {
+    "id": 110665,
+    "name": "Daisuke Namikawa",
+    "gender": 2
+   },
+   {
+    "id": 1247778,
+    "name": "Shintaro Asanuma",
+    "gender": 2
+   },
+   {
+    "id": 1224288,
+    "name": "Yui Ishikawa",
+    "gender": 1
+   },
+   {
+    "id": 1247847,
+    "name": "Kenji Hamada",
+    "gender": 2
+   },
+   {
+    "id": 115302,
+    "name": "Daisuke Kishio",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2023-11-28",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 13,
+  "seasonEpisodeCounts": {
+   "1": 13
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2023-11-28",
+   "seasonNumber": 1,
+   "episodeNumber": 13,
+   "name": "The Demon Within"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Netflix"
+  ],
+  "creatorCredits": [],
+  "title": "Onmyoji",
+  "year": 2023,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
+ },
+ "movie:1458300": {
+  "genres": [
+   "War",
+   "Drama"
+  ],
+  "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+  "keywords": [
+   "based on novel or book",
+   "american football",
+   "world war ii",
+   "pearl harbor",
+   "marine corps",
+   "based on true story",
+   "okinawa",
+   "historical drama",
+   "1940s",
+   "college american football",
+   "battle of okinawa",
+   "sports drama"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt36413910",
+  "voteAverage": 7.5,
+  "voteCount": 195,
+  "popularity": 53.4903,
+  "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+  "similarToIds": [
+   1044768,
+   645296,
+   266,
+   271,
+   290,
+   294,
+   307,
+   311,
+   350,
+   387,
+   392,
+   398,
+   268286,
+   1439660,
+   268340,
+   268253,
+   268263,
+   268271,
+   278,
+   279
+  ],
+  "recommendedIds": [
+   10911,
+   625169,
+   8741,
+   383585,
+   14911,
+   37305,
+   15497,
+   1251,
+   3683,
+   291851,
+   13922,
+   531876,
+   61370,
+   193756,
+   39787,
+   9361,
+   293767,
+   530915,
+   39419,
+   256476
+  ],
+  "productionCompanies": [
+   "Imagine Entertainment",
+   "Film 44"
+  ],
+  "topCast": [
+   "Nicholas Galitzine",
+   "Bill Skarsg\u00e5rd",
+   "Ray Nicholson",
+   "Tom Francis",
+   "Brent Comer"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1425934,
+    "name": "Nicholas Galitzine",
+    "gender": 2
+   },
+   {
+    "id": 137905,
+    "name": "Bill Skarsg\u00e5rd",
+    "gender": 2
+   },
+   {
+    "id": 60960,
+    "name": "Ray Nicholson",
+    "gender": 2
+   },
+   {
+    "id": 2882960,
+    "name": "Tom Francis",
+    "gender": 2
+   },
+   {
+    "id": 5552596,
+    "name": "Brent Comer",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2026-10-29",
+  "runtime": 129,
+  "director": "Peter Berg",
+  "directors": [
+   "Peter Berg"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Peter Berg",
+   "Brian Grazer",
+   "Alexander H. Gayner"
+  ],
+  "title": "The Mosquito Bowl",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-06"
+ },
+ "show:12597": {
+  "genres": [
+   "Comedy",
+   "War & Politics"
+  ],
+  "overview": "James Hacker MP the Government's bumbling minister  for Administrative Affairs is propelled along the corridors of power to the very pinnacle of politics - No. 10.  Could this have possibly have been managed by his trusted Permanent Private Secretary, the formidably political Sir Humphrey Appleby who must move to the \u201cTop Job\u201d in Downing Street to support him, together with his much put upon PPS Bernard Wolley. \n\nWhat could possibly go wrong?",
+  "keywords": [
+   "england",
+   "prime minister",
+   "politics",
+   "government",
+   "satire",
+   "sequel",
+   "british prime minister",
+   "sitcom",
+   "political humor"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0086831",
+  "voteAverage": 8.31,
+  "voteCount": 150,
+  "popularity": 8.6024,
+  "posterPath": "/n0QRcx4P9ZJFGnTBbNt359MvUh0.jpg",
+  "similarToIds": [
+   30666,
+   30667,
+   30680,
+   30567,
+   30571,
+   30723,
+   96231,
+   96148,
+   61969,
+   61871,
+   61876,
+   61884,
+   62019,
+   1243,
+   1250,
+   61828,
+   61831,
+   900,
+   903,
+   964
+  ],
+  "recommendedIds": [
+   6056,
+   72031,
+   2759,
+   5258,
+   2040,
+   11089,
+   63699,
+   905,
+   2187,
+   7246,
+   245,
+   3968,
+   33056,
+   7166,
+   113477,
+   62819,
+   192,
+   62479,
+   2211,
+   812
+  ],
+  "productionCompanies": [
+   "BBC"
+  ],
+  "topCast": [
+   "Paul Eddington",
+   "Nigel Hawthorne",
+   "Derek Fowlds"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1198078,
+    "name": "Paul Eddington",
+    "gender": 2
+   },
+   {
+    "id": 15788,
+    "name": "Nigel Hawthorne",
+    "gender": 2
+   },
+   {
+    "id": 21608,
+    "name": "Derek Fowlds",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1986-01-09",
+  "episodeRunTime": 30,
+  "createdBy": [
+   "Antony Jay",
+   "Jonathan Lynn"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 16,
+  "seasonEpisodeCounts": {
+   "1": 8,
+   "2": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1988-01-28",
+   "seasonNumber": 2,
+   "episodeNumber": 8,
+   "name": "The Tangled Web"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC Two"
+  ],
+  "creatorCredits": [
+   "Antony Jay",
+   "Jonathan Lynn"
+  ],
+  "title": "Yes, Prime Minister",
+  "year": 1986,
+  "type": "show",
+  "fetchedAt": "2026-12-06"
  }
 }

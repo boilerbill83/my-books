@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T12:20:12.072Z",
+    "generatedAt": "2026-12-06T18:22:54.776Z",
     "count": 494,
     "capPerType": 200
   },
@@ -1370,16 +1370,6 @@
       "titleKey": "show:261363",
       "ids": {
         "tmdb": 261363
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 1
-    },
-    {
-      "type": "show",
-      "titleKey": "show:71885",
-      "ids": {
-        "tmdb": 71885
       },
       "title": null,
       "year": null,
@@ -4686,27 +4676,6 @@
     },
     {
       "type": "movie",
-      "titleKey": "movie:400650",
-      "ids": {
-        "tmdb": 400650
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 7
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:977942",
-      "ids": {
-        "tmdb": 977942
-      },
-      "title": "The Uprising",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Drama"
-    },
-    {
-      "type": "movie",
       "titleKey": "movie:1026880",
       "ids": {
         "tmdb": 1026880
@@ -5059,16 +5028,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:284605",
-      "ids": {
-        "tmdb": 284605
-      },
-      "title": null,
-      "year": null,
-      "source": "bill-manual"
-    },
-    {
-      "type": "show",
       "titleKey": "show:211178",
       "ids": {
         "tmdb": 211178
@@ -5163,6 +5122,47 @@
       "year": 2026,
       "source": "book-theme-explore",
       "discoveredVia": "book-theme:tech history"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:2360",
+      "ids": {
+        "tmdb": 2360
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "show",
+      "titleKey": "show:316456",
+      "ids": {
+        "tmdb": 316456
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "show",
+      "titleKey": "show:248698",
+      "ids": {
+        "tmdb": 248698
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1458300",
+      "ids": {
+        "tmdb": 1458300
+      },
+      "title": "The Mosquito Bowl",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "War"
     }
   ]
 }
