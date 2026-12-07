@@ -184,6 +184,9 @@ form button{
   <div class="chips" id="chips" role="group" aria-label="Pick a type of movie"></div>
   <div id="idea" role="status" aria-live="polite"></div>
 
+  <h2>🔁 Our Yearly Traditions</h2>
+  <ul id="yearly"></ul>
+
   <h2>🌟 To Watch</h2>
   <ul id="todo"></ul>
 
@@ -209,9 +212,9 @@ const START = [
   { id:'klaus',    title:'Klaus' },
   { id:'night',    title:'The Night Before' },
   { id:'happiest', title:'Happiest Season' },
-  { id:'actually', title:'Love Actually' },
-  { id:'badsanta', title:'Bad Santa' },
-  { id:'lampoon',  title:"National Lampoon's Christmas Vacation" },
+  { id:'actually', yearly:true, title:'Love Actually' },
+  { id:'badsanta', yearly:true, title:'Bad Santa' },
+  { id:'lampoon', yearly:true,  title:"National Lampoon's Christmas Vacation" },
   { id:'dearsanta',title:'Dear Santa', done:true, date:'2026-11-28' },
   { id:'homealone',title:'Home Alone', done:true, date:'2026-11-22' },
   { id:'xmasstory',title:'A Christmas Story' },
@@ -249,10 +252,12 @@ function row(it, justId){
     <span class="t">${esc(it.title)}${note}</span>${rm}</li>`;
 }
 function render(justId){
-  const todo = state.items.filter(i => !i.done), done = state.items.filter(i => i.done);
+  const yearly = state.items.filter(i => i.yearly), rest = state.items.filter(i => !i.yearly);
+  const todo = rest.filter(i => !i.done), done = rest.filter(i => i.done);
+  $('yearly').innerHTML = yearly.map(i => `<li><span class="mark" aria-hidden="true">🔁</span><span class="t">${esc(i.title)}</span></li>`).join('');
   $('todo').innerHTML = todo.map(i => row(i, justId)).join('') || '<li><span class="t">All watched — now go enjoy Christmas! 🎄</span></li>';
   $('done').innerHTML = done.map(i => row(i, justId)).join('') || '<li><span class="t" style="color:var(--muted)">Nothing yet — pick one!</span></li>';
-  const pct = state.items.length ? Math.round(done.length / state.items.length * 100) : 0;
+  const pct = rest.length ? Math.round(done.length / rest.length * 100) : 0;
   $('sDone').textContent = done.length; $('sLeft').textContent = todo.length;
   $('bar').firstElementChild.style.width = pct + '%'; $('bar').setAttribute('aria-valuenow', pct);
 }
@@ -268,7 +273,7 @@ $('add').addEventListener('submit', e => {
   $('newTitle').value = ''; render();
 });
 $('pick').addEventListener('click', () => {
-  const todo = state.items.filter(i => !i.done), box = $('tonight');
+  const todo = state.items.filter(i => !i.done && !i.yearly), box = $('tonight');
   box.style.display = 'block';
   box.innerHTML = todo.length
     ? `<small>Tonight's pick</small><strong>${esc(todo[Math.floor(Math.random()*todo.length)].title)}</strong>`
@@ -384,7 +389,7 @@ function burst(list){
     e.style.left=Math.random()*96+'vw';e.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3500);}
 }
 function startRound(){
-  const todo=state.items.filter(i=>!i.done).map(i=>i.title).sort(()=>Math.random()-.5).slice(0,3);
+  const todo=state.items.filter(i=>!i.done&&!i.yearly).map(i=>i.title).sort(()=>Math.random()-.5).slice(0,3);
   const box=$('vote');box.style.display='block';
   if(todo.length<2){box.innerHTML='<h3>Need at least 2 movies on the To Watch list!</h3>';return;}
   const id=Date.now().toString(36), v=vload(); v[id]={o:todo,votes:{},mine:true}; vsave(v);
