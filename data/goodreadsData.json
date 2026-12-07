@@ -1587,11 +1587,11 @@
       "bookId": "238226942",
       "title": "Yesteryear",
       "author": "Caro Claire Burke",
-      "shelf": "to-read",
-      "myRating": 0,
+      "shelf": "read",
+      "myRating": 3,
       "avgRating": 3.9,
       "pages": 400,
-      "dateRead": null,
+      "dateRead": "2026/12/02",
       "dateAdded": "2026/03/18",
       "isbn": null,
       "isbn13": "9781039057937",
@@ -5907,7 +5907,7 @@
       ],
       "themeToneReviewed": true,
       "allTimeFave": true,
-      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780553448139-M.jpg"
+      "coverUrl": "https://books.google.com/books/content?id=qqg_DwAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&source=gbs_api"
     },
     {
       "bookKey": "the-arsenal-of-democracy-fdr-detroit-and-an-epic-quest-to-arm-an-america-at-war|a-j-baime",
@@ -32724,7 +32724,8 @@
         "satirical"
       ],
       "themeToneReviewed": true,
-      "dnfReason": "not_interesting"
+      "dnfReason": "not_interesting",
+      "coverUrl": "https://books.google.com/books/content?id=AfJkEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&source=gbs_api"
     },
     {
       "bookKey": "zone-one|colson-whitehead",
@@ -39780,6 +39781,7 @@
     },
     {
       "bookKey": "you-ll-love-it-here|natalie-sue",
+      "dateRead": "2026/12/02",
       "dateAdded": "2026/08/21",
       "bookId": "243820124",
       "title": "You\u2019ll Love It Here",
@@ -39793,8 +39795,8 @@
       "year": 2026,
       "pages": 320,
       "coverUrl": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1762864653l/243820124._SY475_.jpg",
-      "shelf": "to-read",
-      "myRating": 0,
+      "shelf": "read",
+      "myRating": 5,
       "type": "fiction",
       "themes": [
         "contemporary",
