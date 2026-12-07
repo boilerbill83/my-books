@@ -41344,5 +41344,77 @@
   "director": "Nathan Fielder, Lance Oppenheim",
   "rated": "R",
   "fetchedAt": "2026-11-30"
+ },
+ "movie:2360": {
+  "rottenTomatoes": 63,
+  "metacritic": 62,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 4,
+   "totalNominations": 9,
+   "raw": "Nominated for 1 BAFTA Award. 4 wins & 9 nominations total"
+  },
+  "imdbRating": 6.9,
+  "imdbVotes": 20333,
+  "director": "Nigel Cole",
+  "rated": "R",
+  "fetchedAt": "2026-12-07"
+ },
+ "show:316456": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-12-07"
+ },
+ "show:248698": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 6.8,
+  "imdbVotes": 5814,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-12-07"
+ },
+ "movie:1458300": {
+  "rottenTomatoes": 43,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": "Peter Berg",
+  "rated": null,
+  "fetchedAt": "2026-12-07"
  }
 }
