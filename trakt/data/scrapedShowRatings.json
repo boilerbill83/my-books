@@ -12608,13 +12608,13 @@
   "rottenTomatoes": null,
   "rtAudience": null,
   "rtUrl": null,
-  "rtAttempted": "2026-11-26",
+  "rtAttempted": "2026-12-11",
   "rtAudienceAttempted": true,
   "rtCandidatesTried": 3,
   "metacritic": 78,
   "metacriticUser": 69,
   "mcUrl": "https://www.metacritic.com/movie/barbarian/",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-11",
   "mcUserAttempted": true,
   "rtCountAttempted": true,
   "rtCriticCount": null,
@@ -24560,7 +24560,7 @@
   "rottenTomatoes": null,
   "rtAudience": null,
   "rtUrl": null,
-  "rtAttempted": "2026-11-26",
+  "rtAttempted": "2026-12-11",
   "rtAudienceAttempted": true,
   "rtCountAttempted": true,
   "rtCriticCount": null,
@@ -24571,7 +24571,7 @@
   "mcUserAttempted": true,
   "mcCountAttempted": true,
   "metacriticCount": 40,
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-11"
  },
  "show:244243": {
   "rottenTomatoes": 50,
