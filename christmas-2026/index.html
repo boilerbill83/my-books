@@ -214,7 +214,7 @@ const START = [
   { id:'happiest', title:'Happiest Season' },
   { id:'actually', yearly:true, title:'Love Actually' },
   { id:'badsanta', yearly:true, title:'Bad Santa' },
-  { id:'lampoon', yearly:true,  title:"National Lampoon's Christmas Vacation" },
+  { id:'lampoon', yearly:true, done:true, date:'2026-12-13', title:"National Lampoon's Christmas Vacation" },
   { id:'dearsanta',title:'Dear Santa', done:true, date:'2026-11-28' },
   { id:'homealone',title:'Home Alone', done:true, date:'2026-11-22' },
   { id:'xmasstory',title:'A Christmas Story' },
@@ -255,7 +255,7 @@ function row(it, justId){
 function render(justId){
   const yearly = state.items.filter(i => i.yearly), rest = state.items.filter(i => !i.yearly);
   const todo = rest.filter(i => !i.done), done = rest.filter(i => i.done);
-  $('yearly').innerHTML = yearly.map(i => `<li><span class="mark" aria-hidden="true">🔁</span><span class="t">${esc(i.title)}</span></li>`).join('');
+  $('yearly').innerHTML = yearly.map(i => `<li><span class="mark" aria-hidden="true">🔁</span><span class="t">${esc(i.title)}${i.done&&i.date?' — watched '+new Date(i.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):''}</span></li>`).join('');
   $('todo').innerHTML = todo.map(i => row(i, justId)).join('') || '<li><span class="t">All watched — now go enjoy Christmas! 🎄</span></li>';
   $('done').innerHTML = done.map(i => row(i, justId)).join('') || '<li><span class="t" style="color:var(--muted)">Nothing yet — pick one!</span></li>';
   const pct = rest.length ? Math.round(done.length / rest.length * 100) : 0;
