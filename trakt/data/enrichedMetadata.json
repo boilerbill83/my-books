@@ -588417,5 +588417,2752 @@
   "year": 1986,
   "type": "show",
   "fetchedAt": "2026-12-06"
+ },
+ "movie:166": {
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "overview": "A thirteen-year-old French girl deals with moving to a new city and school in Paris, while at the same time her parents are getting a divorce.",
+  "keywords": [
+   "puberty",
+   "daughter",
+   "adultery",
+   "dancing",
+   "paris, france",
+   "parent child relationship",
+   "date",
+   "family relationships",
+   "teen movie",
+   "teenage crush",
+   "relationship",
+   "celebration",
+   "boyfriend girlfriend relationship",
+   "father daughter relationship",
+   "mother daughter relationship"
+  ],
+  "originalLanguage": "fr",
+  "imdbId": "tt0082100",
+  "voteAverage": 6.6,
+  "voteCount": 1253,
+  "popularity": 3.4921,
+  "posterPath": "/usGV1Q7KWR0Uq4dOIppGZ0ba8kz.jpg",
+  "similarToIds": [
+   458536,
+   1047846,
+   297,
+   300,
+   303,
+   309,
+   310,
+   312,
+   334,
+   337,
+   339,
+   342,
+   345,
+   269148,
+   267,
+   269,
+   271,
+   273,
+   276,
+   347
+  ],
+  "recommendedIds": [
+   171,
+   10241,
+   747779,
+   194,
+   82327,
+   6964,
+   42513,
+   61280,
+   9762,
+   88,
+   121986,
+   80271,
+   1235304,
+   63418,
+   44524,
+   259,
+   282296,
+   1788,
+   1321439,
+   10525
+  ],
+  "productionCompanies": [
+   "Productions Marcel Dassault",
+   "Gaumont",
+   "Gaumont International"
+  ],
+  "topCast": [
+   "Claude Brasseur",
+   "Brigitte Fossey",
+   "Sophie Marceau",
+   "Denise Grey",
+   "Jean-Michel Dupuis"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1958,
+    "name": "Claude Brasseur",
+    "gender": 2
+   },
+   {
+    "id": 1959,
+    "name": "Brigitte Fossey",
+    "gender": 1
+   },
+   {
+    "id": 1957,
+    "name": "Sophie Marceau",
+    "gender": 1
+   },
+   {
+    "id": 1969,
+    "name": "Denise Grey",
+    "gender": 1
+   },
+   {
+    "id": 1974,
+    "name": "Jean-Michel Dupuis",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1980-12-17",
+  "runtime": 110,
+  "director": "Claude Pinoteau",
+  "directors": [
+   "Claude Pinoteau"
+  ],
+  "belongsToCollection": {
+   "id": 41649,
+   "name": "The Party Collection"
+  },
+  "creatorCredits": [
+   "Claude Pinoteau",
+   "Marcel Dassault"
+  ],
+  "title": "The Party",
+  "year": 1980,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:457955": {
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "overview": "After waking up to find himself all alone in an apartment where a massive party was being held the night before, Sam is immediately forced to face a terrifying reality: the living dead have invaded the streets of Paris.",
+  "keywords": [
+   "paris, france",
+   "based on novel or book",
+   "survival horror",
+   "living dead",
+   "zombie apocalypse"
+  ],
+  "originalLanguage": "fr",
+  "imdbId": "tt4266076",
+  "voteAverage": 6.0,
+  "voteCount": 856,
+  "popularity": 2.3152,
+  "posterPath": "/2rR2PxT0clt1Hhw5Cv0YGk5DD2H.jpg",
+  "similarToIds": [
+   612,
+   628,
+   633,
+   635,
+   775,
+   963,
+   964,
+   979,
+   931,
+   934,
+   954,
+   1124,
+   1213,
+   1248,
+   1359,
+   1398,
+   1267,
+   270894,
+   1415,
+   460097
+  ],
+  "recommendedIds": [
+   37905,
+   1141182,
+   72190,
+   11683,
+   1100988,
+   375366,
+   11954,
+   338676,
+   324670,
+   1266798,
+   30694,
+   1576,
+   715123,
+   294254,
+   675531,
+   170,
+   604079,
+   11503,
+   399894,
+   123105
+  ],
+  "productionCompanies": [
+   "Haut et Court",
+   "Canal+",
+   "Cin\u00e9+"
+  ],
+  "topCast": [
+   "Anders Danielsen Lie",
+   "Golshifteh Farahani",
+   "Denis Lavant",
+   "Sigrid Bouaziz",
+   "David Kammenos"
+  ],
+  "topCastDetail": [
+   {
+    "id": 71610,
+    "name": "Anders Danielsen Lie",
+    "gender": 2
+   },
+   {
+    "id": 229932,
+    "name": "Golshifteh Farahani",
+    "gender": 1
+   },
+   {
+    "id": 27978,
+    "name": "Denis Lavant",
+    "gender": 2
+   },
+   {
+    "id": 1330967,
+    "name": "Sigrid Bouaziz",
+    "gender": 1
+   },
+   {
+    "id": 544686,
+    "name": "David Kammenos",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2018-03-07",
+  "runtime": 94,
+  "director": "Dominique Rocher",
+  "directors": [
+   "Dominique Rocher"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Dominique Rocher",
+   "Carole Scotta"
+  ],
+  "title": "The Night Eats the World",
+  "year": 2018,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:5486": {
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "overview": "An elderly heiress is killed by her husband who wants control of her fortunes. What ensues is an all-out murder spree as relatives and friends attempt to reduce the inheritance playing field, complicated by some teenagers who decide to camp out in a dilapidated building on the estate.",
+  "keywords": [
+   "suicide",
+   "octopus",
+   "psychopath",
+   "mass murder",
+   "wheelchair",
+   "gore",
+   "murder",
+   "serial killer",
+   "slasher",
+   "skinny dipping",
+   "maniac",
+   "axe murder",
+   "video nasty",
+   "proto-slasher",
+   "ax"
+  ],
+  "originalLanguage": "it",
+  "imdbId": "tt0067656",
+  "voteAverage": 6.58,
+  "voteCount": 462,
+  "popularity": 2.5673,
+  "posterPath": "/cTqmAcZwaEY609QDCLpgBlwijn9.jpg",
+  "similarToIds": [
+   14125,
+   474051,
+   14147,
+   14148,
+   14212,
+   14215,
+   14229,
+   1063574,
+   283034,
+   662659,
+   14615,
+   14620,
+   14638,
+   283445,
+   283613,
+   14730,
+   14735,
+   861332,
+   14452
+  ],
+  "recommendedIds": [
+   9373,
+   31624,
+   285923,
+   28794,
+   297608,
+   103620,
+   1476740,
+   543917,
+   21407,
+   30497,
+   11357,
+   176,
+   619778,
+   30903,
+   298250,
+   10781,
+   25155,
+   435615,
+   53459,
+   199534
+  ],
+  "productionCompanies": [
+   "Nuova Linea Cinematografica"
+  ],
+  "topCast": [
+   "Claudine Auger",
+   "Luigi Pistilli",
+   "Claudio Camaso",
+   "Anna Maria Rosati",
+   "Chris Avram"
+  ],
+  "topCastDetail": [
+   {
+    "id": 9919,
+    "name": "Claudine Auger",
+    "gender": 1
+   },
+   {
+    "id": 5814,
+    "name": "Luigi Pistilli",
+    "gender": 2
+   },
+   {
+    "id": 44987,
+    "name": "Claudio Camaso",
+    "gender": 2
+   },
+   {
+    "id": 44988,
+    "name": "Anna Maria Rosati",
+    "gender": 0
+   },
+   {
+    "id": 27382,
+    "name": "Chris Avram",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1971-09-08",
+  "runtime": 85,
+  "director": "Mario Bava",
+  "directors": [
+   "Mario Bava"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Mario Bava",
+   "Giuseppe Zaccariello",
+   "Alfredo Bini"
+  ],
+  "title": "A Bay of Blood",
+  "year": 1971,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:5336": {
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "overview": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
+  "keywords": [
+   "sexual abuse",
+   "rage and hate",
+   "based on novel or book",
+   "nazi",
+   "italian",
+   "sadism",
+   "christianity",
+   "philosophy",
+   "fascism",
+   "world war ii",
+   "bishop",
+   "political instability",
+   "conflict",
+   "torture",
+   "taboo"
+  ],
+  "originalLanguage": "it",
+  "imdbId": "tt0073650",
+  "voteAverage": 6.312,
+  "voteCount": 2431,
+  "popularity": 5.0147,
+  "posterPath": "/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
+  "similarToIds": [
+   600,
+   613,
+   615,
+   617,
+   624,
+   625,
+   626,
+   627,
+   628,
+   633,
+   634,
+   637,
+   665,
+   769,
+   770,
+   269971,
+   1242434,
+   459422,
+   269998,
+   270005
+  ],
+  "recommendedIds": [
+   31767,
+   15356,
+   476299,
+   65599,
+   39988,
+   9064,
+   101669,
+   5719,
+   808396,
+   17609,
+   9740,
+   138765,
+   25239,
+   324560,
+   9552,
+   16395,
+   25318,
+   7452,
+   3870,
+   311
+  ],
+  "productionCompanies": [
+   "Les Productions Artistes Associ\u00e9s",
+   "PEA"
+  ],
+  "topCast": [
+   "Paolo Bonacelli",
+   "Giorgio Cataldi",
+   "Uberto Paolo Quintavalle",
+   "Aldo Valletti",
+   "Caterina Boratto"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4819,
+    "name": "Paolo Bonacelli",
+    "gender": 2
+   },
+   {
+    "id": 42845,
+    "name": "Giorgio Cataldi",
+    "gender": 2
+   },
+   {
+    "id": 42846,
+    "name": "Uberto Paolo Quintavalle",
+    "gender": 2
+   },
+   {
+    "id": 42847,
+    "name": "Aldo Valletti",
+    "gender": 2
+   },
+   {
+    "id": 5686,
+    "name": "Caterina Boratto",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1976-01-10",
+  "runtime": 117,
+  "director": "Pier Paolo Pasolini",
+  "directors": [
+   "Pier Paolo Pasolini"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Pier Paolo Pasolini",
+   "Alberto De Stefanis",
+   "Alberto Grimaldi"
+  ],
+  "title": "Sal\u00f2, or the 120 Days of Sodom",
+  "year": 1976,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:11683": {
+  "genres": [
+   "Horror",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "overview": "The living dead have taken over the world, and the remaining humans live in a walled city to protect themselves as they cope with the situation.",
+  "keywords": [
+   "dystopia",
+   "halloween",
+   "sequel",
+   "cage",
+   "zombie",
+   "zombie apocalypse",
+   "apocalyptic vision"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0418819",
+  "voteAverage": 6.28,
+  "voteCount": 1955,
+  "popularity": 5.5082,
+  "posterPath": "/xxp0qcZ3n2YA53SIzWilDSfIaA4.jpg",
+  "similarToIds": [
+   296,
+   298,
+   330,
+   331,
+   280,
+   281,
+   348,
+   377,
+   458713,
+   1446765,
+   463065,
+   1052194,
+   4233,
+   4234,
+   1245944,
+   3509,
+   3600,
+   3602,
+   3688,
+   1643135
+  ],
+  "recommendedIds": [
+   338676,
+   1141182,
+   1577,
+   7737,
+   1320330,
+   1272837,
+   1100988,
+   123105,
+   399894,
+   106845,
+   1576,
+   13059,
+   316727,
+   285923,
+   294254,
+   514847,
+   12088,
+   10225,
+   424139,
+   4923
+  ],
+  "productionCompanies": [
+   "Romero-Grunwald Productions",
+   "Universal Pictures",
+   "Atmosphere Entertainment MM"
+  ],
+  "topCast": [
+   "Simon Baker",
+   "John Leguizamo",
+   "Dennis Hopper",
+   "Asia Argento",
+   "Robert Joy"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1284159,
+    "name": "Simon Baker",
+    "gender": 2
+   },
+   {
+    "id": 5723,
+    "name": "John Leguizamo",
+    "gender": 2
+   },
+   {
+    "id": 2778,
+    "name": "Dennis Hopper",
+    "gender": 2
+   },
+   {
+    "id": 18514,
+    "name": "Asia Argento",
+    "gender": 1
+   },
+   {
+    "id": 19976,
+    "name": "Robert Joy",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2005-06-18",
+  "runtime": 93,
+  "director": "George A. Romero",
+  "directors": [
+   "George A. Romero"
+  ],
+  "belongsToCollection": {
+   "id": 261590,
+   "name": "Living Dead Collection"
+  },
+  "creatorCredits": [
+   "George A. Romero",
+   "Mark Canton",
+   "Bernie Goldmann"
+  ],
+  "title": "Land of the Dead",
+  "year": 2005,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:198": {
+  "genres": [
+   "Comedy",
+   "War",
+   "Romance"
+  ],
+  "overview": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+  "keywords": [
+   "infidelity",
+   "london, england",
+   "airplane",
+   "nazi",
+   "love triangle",
+   "espionage",
+   "warsaw ghetto",
+   "jewish ghetto",
+   "polish resistance",
+   "parachuting",
+   "military officer",
+   "world war ii",
+   "dark comedy",
+   "black and white",
+   "adolf hitler"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0035446",
+  "voteAverage": 7.829,
+  "voteCount": 894,
+  "popularity": 3.1643,
+  "posterPath": "/dDQRpEoyjHT4fzw9cNklIvZuXYg.jpg",
+  "similarToIds": [
+   459243,
+   459317,
+   606,
+   613,
+   623,
+   631,
+   633,
+   634,
+   637,
+   269804,
+   775,
+   846383,
+   269984,
+   1048771,
+   961,
+   962,
+   975,
+   977,
+   981,
+   930
+  ],
+  "recommendedIds": [
+   22998,
+   9660,
+   21335,
+   25767,
+   36283,
+   32110,
+   59962,
+   4967,
+   43841,
+   15184,
+   245906,
+   10297,
+   3063,
+   53423,
+   961,
+   27171,
+   22682,
+   14845,
+   1430593,
+   1618945
+  ],
+  "productionCompanies": [
+   "Romaine Film Corporation"
+  ],
+  "topCast": [
+   "Carole Lombard",
+   "Jack Benny",
+   "Robert Stack",
+   "Felix Bressart",
+   "Lionel Atwill"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2491,
+    "name": "Carole Lombard",
+    "gender": 1
+   },
+   {
+    "id": 2492,
+    "name": "Jack Benny",
+    "gender": 2
+   },
+   {
+    "id": 2493,
+    "name": "Robert Stack",
+    "gender": 2
+   },
+   {
+    "id": 2494,
+    "name": "Felix Bressart",
+    "gender": 2
+   },
+   {
+    "id": 2495,
+    "name": "Lionel Atwill",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1942-03-06",
+  "runtime": 99,
+  "director": "Ernst Lubitsch",
+  "directors": [
+   "Ernst Lubitsch"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Ernst Lubitsch"
+  ],
+  "title": "To Be or Not to Be",
+  "year": 1942,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:111": {
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "overview": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
+  "keywords": [
+   "sibling relationship",
+   "miami, florida",
+   "cuba",
+   "gangster",
+   "cocaine",
+   "rise and fall",
+   "remake",
+   "tragedy",
+   "drug cartel",
+   "mafia",
+   "drug lord",
+   "bitterness",
+   "rise to power",
+   "miami beach",
+   "drug war"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0086250",
+  "voteAverage": 8.154,
+  "voteCount": 13803,
+  "popularity": 22.1362,
+  "posterPath": "/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
+  "similarToIds": [
+   598,
+   599,
+   600,
+   638,
+   665,
+   641,
+   769,
+   773,
+   1242434,
+   270005,
+   964,
+   966,
+   976,
+   979,
+   459910,
+   988,
+   955,
+   459991,
+   1103,
+   1116
+  ],
+  "recommendedIds": [
+   25006,
+   79026,
+   20762,
+   538207,
+   52633,
+   325173,
+   11018,
+   10952,
+   13830,
+   9455,
+   1662,
+   2034,
+   43051,
+   14362,
+   22021,
+   21344,
+   13054,
+   31017,
+   180894,
+   9604
+  ],
+  "productionCompanies": [
+   "Universal Pictures",
+   "Martin Bregman Productions"
+  ],
+  "topCast": [
+   "Al Pacino",
+   "Steven Bauer",
+   "Michelle Pfeiffer",
+   "Mary Elizabeth Mastrantonio",
+   "Robert Loggia"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1158,
+    "name": "Al Pacino",
+    "gender": 2
+   },
+   {
+    "id": 1159,
+    "name": "Steven Bauer",
+    "gender": 2
+   },
+   {
+    "id": 1160,
+    "name": "Michelle Pfeiffer",
+    "gender": 1
+   },
+   {
+    "id": 1161,
+    "name": "Mary Elizabeth Mastrantonio",
+    "gender": 1
+   },
+   {
+    "id": 1162,
+    "name": "Robert Loggia",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1983-12-09",
+  "runtime": 170,
+  "director": "Brian De Palma",
+  "directors": [
+   "Brian De Palma"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Brian De Palma",
+   "Martin Bregman",
+   "Louis A. Stroller"
+  ],
+  "title": "Scarface",
+  "year": 1983,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:11317": {
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "overview": "Vada Sultenfuss has a holiday coming up, and an assignment: to do an essay on someone she admires and has never met. She decides she wants to do an assignment on her mother, but quickly realises she knows very little about her. She manages to get her father to agree to let her go to LA to stay with her Uncle Phil and do some research on her mother.",
+  "keywords": [
+   "research",
+   "loss of loved one",
+   "holiday",
+   "cousin",
+   "uncle",
+   "spring",
+   "sequel"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0110613",
+  "voteAverage": 6.0,
+  "voteCount": 561,
+  "popularity": 3.7932,
+  "posterPath": "/hEZ6L72eBORRnoUxf4pip5U76pq.jpg",
+  "similarToIds": [
+   601,
+   608,
+   637,
+   1048771,
+   928,
+   933,
+   648686,
+   847463,
+   1269,
+   1497,
+   1499,
+   460398,
+   460399,
+   950,
+   1415,
+   1088,
+   1420,
+   1268,
+   1581,
+   1585
+  ],
+  "recommendedIds": [
+   929340,
+   78080,
+   632856,
+   454467,
+   12606,
+   419680,
+   33871,
+   323675,
+   38843,
+   772,
+   798021,
+   70587,
+   50327,
+   870358,
+   119738,
+   10054,
+   1363123,
+   829400,
+   20694,
+   2758
+  ],
+  "productionCompanies": [
+   "Columbia Pictures",
+   "Imagine Entertainment"
+  ],
+  "topCast": [
+   "Anna Chlumsky",
+   "Austin O'Brien",
+   "Dan Aykroyd",
+   "Jamie Lee Curtis",
+   "Richard Masur"
+  ],
+  "topCastDetail": [
+   {
+    "id": 34612,
+    "name": "Anna Chlumsky",
+    "gender": 1
+   },
+   {
+    "id": 58119,
+    "name": "Austin O'Brien",
+    "gender": 2
+   },
+   {
+    "id": 707,
+    "name": "Dan Aykroyd",
+    "gender": 2
+   },
+   {
+    "id": 8944,
+    "name": "Jamie Lee Curtis",
+    "gender": 1
+   },
+   {
+    "id": 15416,
+    "name": "Richard Masur",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1994-02-11",
+  "runtime": 99,
+  "director": "Howard Zieff",
+  "directors": [
+   "Howard Zieff"
+  ],
+  "belongsToCollection": {
+   "id": 85960,
+   "name": "My Girl Collection"
+  },
+  "creatorCredits": [
+   "Howard Zieff",
+   "Brian Grazer",
+   "David T. Friendly"
+  ],
+  "title": "My Girl 2",
+  "year": 1994,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:11418": {
+  "genres": [
+   "Adventure",
+   "Comedy"
+  ],
+  "overview": "The Griswolds win a vacation to Europe on a game show, and so pack their bags for the continent. They do their best to catch the flavor of Europe, but they just don't know how to be be good tourists. Besides, they have trouble taking holidays in countries where they CAN speak the language.",
+  "keywords": [
+   "london, england",
+   "chaos",
+   "game show",
+   "vacation",
+   "sequel",
+   "travel",
+   "family vacation",
+   "eiffel tower, paris",
+   "marriage problems",
+   "interrupted vacation",
+   "woman director",
+   "satirical",
+   "absurd"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0089670",
+  "voteAverage": 6.162,
+  "voteCount": 1082,
+  "popularity": 4.6199,
+  "posterPath": "/hZL7g1oSDrA0Lx5wcHpEl99MYKi.jpg",
+  "similarToIds": [
+   647813,
+   608,
+   620,
+   634,
+   1242372,
+   1444606,
+   772,
+   773,
+   1048771,
+   956,
+   928,
+   935,
+   954,
+   955,
+   1361,
+   1369,
+   1370,
+   846961,
+   1406,
+   1544
+  ],
+  "recommendedIds": [
+   11419,
+   60062,
+   50794,
+   19357,
+   42515,
+   10204,
+   1268,
+   1363123,
+   454640,
+   429617,
+   1239146,
+   44683,
+   47533,
+   980804,
+   26736,
+   347689,
+   12242,
+   9641,
+   49013,
+   534789
+  ],
+  "productionCompanies": [
+   "Warner Bros. Pictures"
+  ],
+  "topCast": [
+   "Chevy Chase",
+   "Beverly D'Angelo",
+   "Jason Lively",
+   "Dana Hill",
+   "Victor Lanoux"
+  ],
+  "topCastDetail": [
+   {
+    "id": 54812,
+    "name": "Chevy Chase",
+    "gender": 2
+   },
+   {
+    "id": 821,
+    "name": "Beverly D'Angelo",
+    "gender": 1
+   },
+   {
+    "id": 69345,
+    "name": "Jason Lively",
+    "gender": 2
+   },
+   {
+    "id": 69344,
+    "name": "Dana Hill",
+    "gender": 1
+   },
+   {
+    "id": 25180,
+    "name": "Victor Lanoux",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1985-07-25",
+  "runtime": 95,
+  "director": "Amy Heckerling",
+  "directors": [
+   "Amy Heckerling"
+  ],
+  "belongsToCollection": {
+   "id": 108693,
+   "name": "National Lampoon's Vacation Collection"
+  },
+  "creatorCredits": [
+   "Amy Heckerling",
+   "Matty Simmons"
+  ],
+  "title": "National Lampoon's European Vacation",
+  "year": 1985,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:11419": {
+  "genres": [
+   "Comedy"
+  ],
+  "overview": "The Griswold family hits the road again for a typically ill-fated vacation, this time to the glitzy mecca of slots and showgirls\u2014Las Vegas.",
+  "keywords": [
+   "gambling",
+   "chaos",
+   "roulette",
+   "sequel",
+   "las vegas",
+   "family holiday"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0120434",
+  "voteAverage": 5.981,
+  "voteCount": 772,
+  "popularity": 4.5124,
+  "posterPath": "/jUOreo2AWDnPuRJsUp6T1i66tUe.jpg",
+  "similarToIds": [
+   299,
+   306,
+   344,
+   3688,
+   4248,
+   4256,
+   4257,
+   4258,
+   1051959,
+   284053,
+   15250,
+   15261,
+   15482,
+   15567,
+   15582,
+   15590,
+   15653,
+   15670,
+   15931,
+   15602
+  ],
+  "recommendedIds": [
+   11418,
+   27223,
+   9896,
+   347689,
+   19357,
+   19249,
+   419680,
+   12606,
+   60062,
+   5825,
+   50794,
+   61728,
+   227159,
+   1387866,
+   323675,
+   137093,
+   26736,
+   46094,
+   10380,
+   1263256
+  ],
+  "productionCompanies": [
+   "Jerry Weintraub Productions",
+   "Warner Bros. Pictures"
+  ],
+  "topCast": [
+   "Chevy Chase",
+   "Beverly D'Angelo",
+   "Randy Quaid",
+   "Ethan Embry",
+   "Marisol Nichols"
+  ],
+  "topCastDetail": [
+   {
+    "id": 54812,
+    "name": "Chevy Chase",
+    "gender": 2
+   },
+   {
+    "id": 821,
+    "name": "Beverly D'Angelo",
+    "gender": 1
+   },
+   {
+    "id": 1811,
+    "name": "Randy Quaid",
+    "gender": 2
+   },
+   {
+    "id": 58019,
+    "name": "Ethan Embry",
+    "gender": 2
+   },
+   {
+    "id": 84457,
+    "name": "Marisol Nichols",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1997-02-13",
+  "runtime": 93,
+  "director": "Stephen Kessler",
+  "directors": [
+   "Stephen Kessler"
+  ],
+  "belongsToCollection": {
+   "id": 108693,
+   "name": "National Lampoon's Vacation Collection"
+  },
+  "creatorCredits": [
+   "Stephen Kessler",
+   "Jerry Weintraub",
+   "Susan Ekins"
+  ],
+  "title": "Vegas Vacation",
+  "year": 1997,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:30110": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "To Serve Them All My Days is a 1980-81 British television drama serial, adapted by Andrew Davies from R. F. Delderfield's 1972 novel of the same name. David Powlett-Jones, a shell-shocked World War I veteran, becomes a teacher at an elite English boarding school, Bamfylde. The drama explores his personal growth, relationships, and evolving views on society over his 20-year career at the school.",
+  "keywords": [
+   "based on novel or book",
+   "teacher",
+   "miniseries",
+   "public school",
+   "schoolmaster",
+   "boys' school",
+   "1910s",
+   "devon"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0080298",
+  "voteAverage": 7.8,
+  "voteCount": 4,
+  "popularity": 4.7131,
+  "posterPath": "/XQEP2nirHRQklwglQHymVdPP74.jpg",
+  "similarToIds": [
+   3636,
+   286701,
+   33862,
+   286617,
+   65813,
+   318902,
+   318947,
+   65890,
+   65919,
+   216895,
+   3576,
+   3591,
+   65708,
+   249548,
+   99581,
+   99009,
+   286255,
+   286106,
+   248937,
+   286160
+  ],
+  "recommendedIds": [
+   61865,
+   34539,
+   2802,
+   81131,
+   1457,
+   2327,
+   156085,
+   13892,
+   88640,
+   15724,
+   13851,
+   206903,
+   3437,
+   61940,
+   124834,
+   256711,
+   38848,
+   3365,
+   17836,
+   92875
+  ],
+  "productionCompanies": [
+   "Australian Broadcasting Corporation",
+   "BBC"
+  ],
+  "topCast": [
+   "John Duttine",
+   "Frank Middlemass"
+  ],
+  "topCastDetail": [
+   {
+    "id": 24716,
+    "name": "John Duttine",
+    "gender": 2
+   },
+   {
+    "id": 31718,
+    "name": "Frank Middlemass",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1980-10-17",
+  "episodeRunTime": 50,
+  "createdBy": [
+   "Andrew Davies"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 13,
+  "seasonEpisodeCounts": {
+   "1": 13
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1981-01-16",
+   "seasonNumber": 1,
+   "episodeNumber": 13,
+   "name": "Part Thirteen"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC One"
+  ],
+  "creatorCredits": [
+   "Andrew Davies"
+  ],
+  "title": "To Serve Them All My Days",
+  "year": 1980,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:29954": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "Charming tennis player Lysander Hawkley seduces wealthy, married women to make their husbands jealous, leading to romantic and comedic chaos in the fictional county of Rutshire.",
+  "keywords": [
+   "adultery",
+   "based on novel or book",
+   "romcom",
+   "miniseries"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0159892",
+  "voteAverage": 3.7,
+  "voteCount": 3,
+  "popularity": 2.7213,
+  "posterPath": "/8KuBjqyz7arCdLIl4T4Chw1iDbn.jpg",
+  "similarToIds": [
+   245640,
+   245703,
+   314655,
+   30101,
+   129612,
+   658,
+   282961,
+   61498,
+   61511,
+   129680,
+   129682,
+   129694,
+   61585,
+   314830,
+   61559,
+   30110,
+   30119,
+   129747,
+   129748,
+   787
+  ],
+  "recommendedIds": [
+   94686,
+   256711,
+   2191,
+   124010,
+   33155,
+   47813,
+   1510,
+   881,
+   1825,
+   50132,
+   51388,
+   3696,
+   39367,
+   4454,
+   42548,
+   1849,
+   3004,
+   1054,
+   6127,
+   1530
+  ],
+  "productionCompanies": [
+   "Lawson Productions",
+   "Anglia Television",
+   "ITV Studios"
+  ],
+  "topCast": [
+   "Stephen Billington",
+   "Hugh Bonneville",
+   "T.R. Bowen",
+   "Donna King",
+   "Mac McDonald"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2477,
+    "name": "Stephen Billington",
+    "gender": 2
+   },
+   {
+    "id": 19923,
+    "name": "Hugh Bonneville",
+    "gender": 2
+   },
+   {
+    "id": 133038,
+    "name": "T.R. Bowen",
+    "gender": 2
+   },
+   {
+    "id": 1109248,
+    "name": "Donna King",
+    "gender": 1
+   },
+   {
+    "id": 33403,
+    "name": "Mac McDonald",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1997-06-06",
+  "episodeRunTime": 50,
+  "createdBy": [
+   "Harvey Bamberg",
+   "Andrew MacLear"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 3,
+  "seasonEpisodeCounts": {
+   "1": 3
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1997-06-20",
+   "seasonNumber": 1,
+   "episodeNumber": 3,
+   "name": "Part 3"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "ITV1"
+  ],
+  "creatorCredits": [
+   "Harvey Bamberg",
+   "Andrew MacLear",
+   "Sarah Lawson"
+  ],
+  "title": "The Man Who Made Husbands Jealous",
+  "year": 1997,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:3587": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "No Angels is a critically acclaimed British television comedy drama series, produced by the independent production company World Productions for Channel 4, which ran for three series from 2004 to 2006. It was devised by Toby Whithouse.",
+  "keywords": [
+   "england",
+   "nurse",
+   "northern england",
+   "female friendship",
+   "yorkshire",
+   "dark comedy",
+   "sexual humor",
+   "hospital",
+   "workplace comedy"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0389664",
+  "voteAverage": 5.889,
+  "voteCount": 9,
+  "popularity": 6.3987,
+  "posterPath": "/Tk8gwmFYvPY1sRpVOPDfoT4mod.jpg",
+  "similarToIds": [
+   216795,
+   65836,
+   33907,
+   3111,
+   3166,
+   65251,
+   99053,
+   249042,
+   3315,
+   3333,
+   3436,
+   3213,
+   3234,
+   65186,
+   33400,
+   3239,
+   3253,
+   286487,
+   3475,
+   99530
+  ],
+  "recommendedIds": [
+   4556,
+   2398,
+   2349,
+   1456,
+   749,
+   60616,
+   295778,
+   192,
+   94686,
+   905,
+   3696,
+   60705,
+   2331,
+   1021,
+   1073,
+   60782,
+   44857,
+   1803,
+   31500,
+   51388
+  ],
+  "productionCompanies": [
+   "World Productions"
+  ],
+  "topCast": [
+   "Kaye Wragg",
+   "Jo Joyner",
+   "Louise Delamere",
+   "Sunetra Sarker",
+   "James Frost"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1234327,
+    "name": "Kaye Wragg",
+    "gender": 1
+   },
+   {
+    "id": 1220278,
+    "name": "Jo Joyner",
+    "gender": 1
+   },
+   {
+    "id": 130464,
+    "name": "Louise Delamere",
+    "gender": 1
+   },
+   {
+    "id": 1221985,
+    "name": "Sunetra Sarker",
+    "gender": 1
+   },
+   {
+    "id": 6030853,
+    "name": "James Frost",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2004-03-02",
+  "episodeRunTime": 60,
+  "createdBy": [
+   "Toby Whithouse"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 3,
+  "numberOfEpisodes": 26,
+  "seasonEpisodeCounts": {
+   "1": 10,
+   "2": 8,
+   "3": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2006-04-18",
+   "seasonNumber": 3,
+   "episodeNumber": 8,
+   "name": "Episode 308"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Channel 4"
+  ],
+  "creatorCredits": [
+   "Toby Whithouse",
+   "Simon Heath",
+   "Helen Gregory"
+  ],
+  "title": "No Angels",
+  "year": 2004,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:65713": {
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy"
+  ],
+  "overview": "In the Four Islands Archipelago, people can use Grav-Shoes to fly around! This is the story of Asuka Kurashina, a transfer student that arrives at Kunahama Academy from outside the Four Islands. After seeing the ability of wearers to soar in the sky, she quickly develops an interest in flying with the Grav-Shoes and also joins the school's FC (Flying Circus) club to further her passion.",
+  "keywords": [
+   "flying",
+   "friendship",
+   "sports",
+   "high school",
+   "romance",
+   "school",
+   "based on video game",
+   "anime",
+   "based on visual novel",
+   "anti-gravity",
+   "shoes",
+   "inspirational",
+   "fictional sport"
+  ],
+  "originalLanguage": "ja",
+  "imdbId": "tt5354314",
+  "voteAverage": 6.9,
+  "voteCount": 25,
+  "popularity": 7.6161,
+  "posterPath": "/p7qJXTAoA3ITA8yf7lyLJSXwEgX.jpg",
+  "similarToIds": [
+   212963,
+   29955,
+   30083,
+   30093,
+   314801,
+   129599,
+   129600,
+   129604,
+   652,
+   282984,
+   314647,
+   61485,
+   61491,
+   61492,
+   61512,
+   129685,
+   129694,
+   61579,
+   61580,
+   314829
+  ],
+  "recommendedIds": [
+   124396,
+   135335,
+   66958,
+   23374,
+   3251,
+   237233,
+   45209,
+   77939,
+   42980,
+   38251,
+   62450,
+   131041,
+   95269,
+   87142,
+   196400,
+   74097,
+   88041,
+   82766,
+   45790,
+   60833
+  ],
+  "productionCompanies": [
+   "GONZO"
+  ],
+  "topCast": [
+   "Misato Fukuen",
+   "Azumi Asakura",
+   "Nozomi Yamamoto",
+   "Madoka Yonezawa",
+   "Ryota Osaka"
+  ],
+  "topCastDetail": [
+   {
+    "id": 219575,
+    "name": "Misato Fukuen",
+    "gender": 1
+   },
+   {
+    "id": 1325958,
+    "name": "Azumi Asakura",
+    "gender": 1
+   },
+   {
+    "id": 1491335,
+    "name": "Nozomi Yamamoto",
+    "gender": 1
+   },
+   {
+    "id": 1072777,
+    "name": "Madoka Yonezawa",
+    "gender": 1
+   },
+   {
+    "id": 1324468,
+    "name": "Ryota Osaka",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2016-01-12",
+  "episodeRunTime": 24,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2016-03-29",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "Let's... Keep Flying!!"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "TV Tokyo"
+  ],
+  "creatorCredits": [],
+  "title": "AOKANA: Four Rhythm Across the Blue",
+  "year": 2016,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:61448": {
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "overview": "Set in London, each episode is a self-contained story, starting with a news report, then following the team of three detectives as they investigate the circumstances the crime. The cases themselves are hard-hitting with contemporary themes, such as the search for a soldier with PTSD, a murder that has been made to look like an assisted suicide and the gang rape of a young teenager.",
+  "keywords": [
+   "london, england",
+   "detective",
+   "investigation",
+   "police",
+   "crime investigation"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt3149010",
+  "voteAverage": 5.6,
+  "voteCount": 23,
+  "popularity": 5.9637,
+  "posterPath": "/yak88sPje9rEc8pHHE8dGIjg19f.jpg",
+  "similarToIds": [
+   99636,
+   133632,
+   3725,
+   66079,
+   3743,
+   217108,
+   3782,
+   3828,
+   3840,
+   65953,
+   65965,
+   3716,
+   66068,
+   66023,
+   4003,
+   217324,
+   133876,
+   3572,
+   65819,
+   65895
+  ],
+  "recommendedIds": [
+   62505,
+   66023,
+   228026,
+   72748,
+   1426,
+   3476,
+   96450,
+   2583,
+   16343,
+   202296,
+   40675,
+   2750,
+   19885,
+   137127,
+   4860,
+   1486,
+   58841,
+   39483,
+   85021,
+   17450
+  ],
+  "productionCompanies": [
+   "Newman Street"
+  ],
+  "topCast": [
+   "Damien Molony",
+   "Clare-Hope Ashitey",
+   "Fay Ripley"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1240398,
+    "name": "Damien Molony",
+    "gender": 2
+   },
+   {
+    "id": 64986,
+    "name": "Clare-Hope Ashitey",
+    "gender": 1
+   },
+   {
+    "id": 102754,
+    "name": "Fay Ripley",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2014-02-12",
+  "episodeRunTime": 45,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 5,
+  "numberOfEpisodes": 23,
+  "seasonEpisodeCounts": {
+   "1": 5,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2016-08-31",
+   "seasonNumber": 5,
+   "episodeNumber": 6,
+   "name": "The Enemy Within (Part 6)"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "5"
+  ],
+  "creatorCredits": [],
+  "title": "Suspects",
+  "year": 2014,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:314655": {
+  "genres": [
+   "Action & Adventure",
+   "Drama"
+  ],
+  "overview": "Amid troubled times, Li Chi leads his troops to end wars and protect the people of Jizhou\u2014where Prince Yu holds sole power. The story blends political intrigue, youthful growth, national righteousness and heartfelt bonds.",
+  "keywords": [
+   "based on novel or book",
+   "coming of age",
+   "costume drama"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": "tt40059052",
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 1.2916,
+  "posterPath": "/tCHPUJStnjFa7Dq19pQIgLU9v9d.jpg",
+  "similarToIds": [
+   216820,
+   286701,
+   65841,
+   33862,
+   33880,
+   65805,
+   65813,
+   318902,
+   318947,
+   33907,
+   65890,
+   65917,
+   65919,
+   216895,
+   3576,
+   65693,
+   3591,
+   286587,
+   286654,
+   249548
+  ],
+  "recommendedIds": [
+   203367,
+   114165,
+   219760,
+   254482,
+   300146,
+   206484,
+   2321,
+   263034,
+   63333,
+   106617,
+   1465,
+   240686,
+   104359,
+   13561,
+   71663,
+   238680,
+   239389,
+   10360,
+   272484,
+   72645
+  ],
+  "productionCompanies": [
+   "Tencent Video",
+   "Xinguang Pictures"
+  ],
+  "topCast": [
+   "Yang Yang",
+   "Zhai Zilu",
+   "Xia Haoran",
+   "Zhou Jieqiong",
+   "Gong Lei"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1635792,
+    "name": "Yang Yang",
+    "gender": 2
+   },
+   {
+    "id": 2442001,
+    "name": "Zhai Zilu",
+    "gender": 2
+   },
+   {
+    "id": 3706826,
+    "name": "Xia Haoran",
+    "gender": 2
+   },
+   {
+    "id": 1875642,
+    "name": "Zhou Jieqiong",
+    "gender": 1
+   },
+   {
+    "id": 3781946,
+    "name": "Gong Lei",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "In Production",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 1,
+  "seasonEpisodeCounts": {
+   "1": 1
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": null,
+  "currentSeasonFinale": null,
+  "networks": [
+   "Tencent Video"
+  ],
+  "creatorCredits": [],
+  "title": "No Surrender of the Realm",
+  "year": null,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:129680": {
+  "genres": [
+   "Mystery",
+   "Drama"
+  ],
+  "overview": "In a sun-soaked Hawaiian town with a mysterious past, a group of friends is left with a dark secret after a tragic accident. One year later, a member of the group receives a threatening message, and the friends now know that someone intends to make them pay for last summer.",
+  "keywords": [
+   "based on novel or book",
+   "twin sister",
+   "slasher",
+   "murder mystery",
+   "horror"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt10937180",
+  "voteAverage": 6.382,
+  "voteCount": 263,
+  "popularity": 7.7844,
+  "posterPath": "/udvw5tHwEu8VI7e07qpVLZAw8o2.jpg",
+  "similarToIds": [
+   29954,
+   245703,
+   314655,
+   314644,
+   61511,
+   129682,
+   129694,
+   61585,
+   314830,
+   30110,
+   129747,
+   787,
+   790,
+   282890,
+   282892,
+   61459,
+   61465,
+   129814,
+   799,
+   129676
+  ],
+  "recommendedIds": [
+   253321,
+   110531,
+   249565,
+   80213,
+   220801,
+   241372,
+   157372,
+   246461,
+   108181,
+   31917,
+   213562,
+   218342,
+   130987,
+   157061,
+   278178,
+   253376,
+   213306,
+   228079,
+   284605,
+   244243
+  ],
+  "productionCompanies": [
+   "Amazon Studios",
+   "Sony Pictures Television",
+   "Original Film"
+  ],
+  "topCast": [
+   "Madison Iseman",
+   "Bill Heck",
+   "Brianne Tju",
+   "Zeke Goodman",
+   "Ashley Moore"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1597855,
+    "name": "Madison Iseman",
+    "gender": 1
+   },
+   {
+    "id": 963767,
+    "name": "Bill Heck",
+    "gender": 2
+   },
+   {
+    "id": 1213395,
+    "name": "Brianne Tju",
+    "gender": 1
+   },
+   {
+    "id": 3169323,
+    "name": "Zeke Goodman",
+    "gender": 2
+   },
+   {
+    "id": 1677331,
+    "name": "Ashley Moore",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2021-10-14",
+  "episodeRunTime": 49,
+  "createdBy": [
+   "Sara Goodman"
+  ],
+  "status": "Canceled",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2021-11-11",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "Your Next Life Could Be So Much Happier"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video"
+  ],
+  "creatorCredits": [
+   "Sara Goodman",
+   "Shay Hatten",
+   "James Wan"
+  ],
+  "title": "I Know What You Did Last Summer",
+  "year": 2021,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:129682": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Based on Hashim Nadeem\u2019s novel of the same name, Parizaad follows a kind but insecure young man who struggles with poverty, social rejection, and unrequited love. His journey through hardship and changing fortunes explores society\u2019s obsession with appearance, wealth, and status, while highlighting the importance of self-worth and dignity.",
+  "keywords": [
+   "based on novel or book",
+   "rags to riches",
+   "community",
+   "disability",
+   "social outcast",
+   "class conflict",
+   "inspiring",
+   "intersex",
+   "thought provoking",
+   "morals / life lessons"
+  ],
+  "originalLanguage": "ur",
+  "imdbId": "tt15218050",
+  "voteAverage": 9.2,
+  "voteCount": 10,
+  "popularity": 3.3992,
+  "posterPath": "/72U3RgNWXDzroipS91VKe7rBtss.jpg",
+  "similarToIds": [
+   29954,
+   245703,
+   314655,
+   314647,
+   61511,
+   129680,
+   129694,
+   61585,
+   314830,
+   30110,
+   129747,
+   787,
+   790,
+   282890,
+   282892,
+   799,
+   129676,
+   213306,
+   95959,
+   213321
+  ],
+  "recommendedIds": [
+   208942,
+   42518,
+   39468,
+   111141,
+   231751,
+   216089,
+   107365,
+   210239,
+   72787,
+   244447,
+   81723,
+   250988,
+   33155,
+   116761,
+   90257,
+   130464,
+   69541,
+   67265,
+   51370,
+   120317
+  ],
+  "productionCompanies": [
+   "Momina Duraid Productions",
+   "Hum tv"
+  ],
+  "topCast": [
+   "Ahmed Ali Akbar",
+   "Yumna Zaidi",
+   "Noman Ijaz",
+   "Ushna Shah",
+   "Mashal Khan"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1646049,
+    "name": "Ahmed Ali Akbar",
+    "gender": 2
+   },
+   {
+    "id": 2084087,
+    "name": "Yumna Zaidi",
+    "gender": 1
+   },
+   {
+    "id": 1041729,
+    "name": "Noman Ijaz",
+    "gender": 2
+   },
+   {
+    "id": 1721005,
+    "name": "Ushna Shah",
+    "gender": 1
+   },
+   {
+    "id": 2347194,
+    "name": "Mashal Khan",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2021-07-20",
+  "episodeRunTime": 35,
+  "createdBy": [
+   "Hashim Nadeem"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 30,
+  "seasonEpisodeCounts": {
+   "1": 30
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2022-02-01",
+   "seasonNumber": 1,
+   "episodeNumber": 30,
+   "name": "Last Episode Part 2"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Hum TV",
+   "HUM Arabia"
+  ],
+  "creatorCredits": [
+   "Hashim Nadeem"
+  ],
+  "title": "Parizaad",
+  "year": 2021,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:243380": {
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Drama"
+  ],
+  "overview": "A late night disc jockey brings us tales of suspense, psychological thrillers, and the macabre.",
+  "keywords": [
+   "anthology",
+   "horror",
+   "thriller"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt2040114",
+  "voteAverage": 5.5,
+  "voteCount": 2,
+  "popularity": 0.7333,
+  "posterPath": "/cGxur29LqqYRF7YCGIxel4T0NPo.jpg",
+  "similarToIds": [
+   245703,
+   314669,
+   30088,
+   129680,
+   61555,
+   61459,
+   810,
+   213306,
+   213322,
+   213328,
+   213344,
+   213359,
+   245927,
+   95946,
+   245773,
+   245893,
+   314916,
+   283220,
+   61746,
+   61752
+  ],
+  "recommendedIds": [
+   1386,
+   86686,
+   83135,
+   10370,
+   7143,
+   113036,
+   4340,
+   107119,
+   253372,
+   3470,
+   4346,
+   12832,
+   83659,
+   73987,
+   119279,
+   94251,
+   75191,
+   93784,
+   65784,
+   120462
+  ],
+  "productionCompanies": [
+   "Magnum Pictures"
+  ],
+  "topCast": [
+   "Melissa Holder"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4459222,
+    "name": "Melissa Holder",
+    "gender": 0
+   }
+  ],
+  "firstAirDate": "2010-10-27",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Scott Coleman",
+   "Daniel B. Iske"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2014-08-25",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "Android Bride"
+  },
+  "currentSeasonFinale": null,
+  "networks": [],
+  "creatorCredits": [
+   "Scott Coleman",
+   "Daniel B. Iske"
+  ],
+  "title": "The Dead Hour",
+  "year": 2010,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "show:660": {
+  "genres": [
+   "Documentary",
+   "Crime",
+   "Reality"
+  ],
+  "overview": "Witness the crime busting techniques and forensic science used by the FBI to break the most baffling cases. From crime scene analysis to the most up-to-date laboratories, FBI agents relentlessly comb through mountains of evidence to narrow their search, ultimately prevailing over the perpetrators and bringing them to justice.",
+  "keywords": [
+   "fbi",
+   "murder"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0309152",
+  "voteAverage": 8.0,
+  "voteCount": 15,
+  "popularity": 2.1439,
+  "posterPath": "/xY7A8Gn4L9iyLDMv2ziOo8aXItW.jpg",
+  "similarToIds": [
+   99751,
+   217180,
+   133638,
+   66006,
+   66023,
+   65824,
+   286801,
+   99566,
+   249582,
+   65712,
+   3876,
+   65784,
+   4043,
+   4057,
+   4006,
+   217448,
+   66276,
+   66238,
+   217615,
+   66390
+  ],
+  "recommendedIds": [
+   10184,
+   12258,
+   76458,
+   11105,
+   135134,
+   73320,
+   62416,
+   61956,
+   12323,
+   233722,
+   86845,
+   213193,
+   93005,
+   262955,
+   64439,
+   227384,
+   283197,
+   101359,
+   60910,
+   60381
+  ],
+  "productionCompanies": [],
+  "topCast": [],
+  "topCastDetail": [],
+  "firstAirDate": "1998-10-20",
+  "episodeRunTime": 60,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 7,
+  "numberOfEpisodes": 121,
+  "seasonEpisodeCounts": {
+   "1": 13,
+   "2": 18,
+   "3": 18,
+   "4": 18,
+   "5": 18,
+   "6": 18,
+   "7": 18
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2006-03-24",
+   "seasonNumber": 7,
+   "episodeNumber": 18,
+   "name": "Final Takedown"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Discovery"
+  ],
+  "creatorCredits": [],
+  "title": "The FBI Files",
+  "year": 1998,
+  "type": "show",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:1195803": {
+  "genres": [
+   "Romance",
+   "Fantasy",
+   "Comedy"
+  ],
+  "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+  "keywords": [
+   "jealousy",
+   "based on novel or book",
+   "village",
+   "romcom",
+   "loneliness",
+   "based on short story",
+   "ostracism",
+   "feudality",
+   "interspecies romance",
+   "satirical",
+   "single woman",
+   "social scandal",
+   "desperate woman",
+   "cautionary",
+   "seeking love"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt29611136",
+  "voteAverage": 7.557,
+  "voteCount": 167,
+  "popularity": 35.2339,
+  "posterPath": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+  "similarToIds": [
+   620,
+   621,
+   628,
+   630,
+   634,
+   637,
+   1242372,
+   770,
+   775,
+   1048771,
+   965,
+   459921,
+   930,
+   935,
+   990,
+   1252,
+   1445307,
+   270725,
+   1361,
+   1362
+  ],
+  "recommendedIds": [
+   26255,
+   1032863,
+   635012,
+   1143319,
+   1151344,
+   259694,
+   27307,
+   1433367,
+   843617,
+   718840,
+   29817,
+   635885,
+   12658,
+   19840,
+   1181678,
+   6373,
+   17198,
+   14675,
+   267800,
+   653664
+  ],
+  "productionCompanies": [
+   "Topic Studios",
+   "Tango Entertainment",
+   "South of the River Pictures"
+  ],
+  "topCast": [
+   "Olivia Colman",
+   "Alexander Skarsg\u00e5rd",
+   "Peter Dinklage",
+   "Elizabeth Debicki",
+   "Marli Siu"
+  ],
+  "topCastDetail": [
+   {
+    "id": 39187,
+    "name": "Olivia Colman",
+    "gender": 1
+   },
+   {
+    "id": 28846,
+    "name": "Alexander Skarsg\u00e5rd",
+    "gender": 2
+   },
+   {
+    "id": 22970,
+    "name": "Peter Dinklage",
+    "gender": 2
+   },
+   {
+    "id": 1133349,
+    "name": "Elizabeth Debicki",
+    "gender": 1
+   },
+   {
+    "id": 2057222,
+    "name": "Marli Siu",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-01-21",
+  "runtime": 105,
+  "director": "Alex Huston Fischer",
+  "directors": [
+   "Alex Huston Fischer",
+   "Eleanor Wilson"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Alex Huston Fischer",
+   "Eleanor Wilson",
+   "Olivia Colman"
+  ],
+  "title": "Wicker",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
+ },
+ "movie:1308767": {
+  "genres": [
+   "History",
+   "War",
+   "Drama"
+  ],
+  "overview": "Before he led a nation, George Washington was a young soldier thrown into a global conflict. With alliances crumbling and war closing in, he must choose who to trust and confront the leader he's becoming.",
+  "keywords": [
+   "based on novel or book",
+   "biography",
+   "period drama",
+   "18th century",
+   "duringcreditsstinger",
+   "historical drama",
+   "inspirational",
+   "bold",
+   "exhilarated",
+   "hopeful",
+   "george washington",
+   "biographical drama"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt32104007",
+  "voteAverage": 7.675,
+  "voteCount": 151,
+  "popularity": 5.3879,
+  "posterPath": "/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
+  "similarToIds": [
+   14112,
+   474175,
+   474177,
+   14292,
+   14302,
+   14313,
+   14320,
+   14325,
+   14326,
+   14328,
+   14626,
+   14631,
+   283434,
+   662712,
+   662726,
+   1257400,
+   1257406,
+   283596,
+   283603,
+   283587
+  ],
+  "recommendedIds": [
+   9664,
+   10733,
+   42525,
+   245700,
+   399440,
+   16072,
+   42222,
+   589612,
+   26843,
+   31890,
+   11780,
+   292011,
+   798612,
+   1144932,
+   347123,
+   423899,
+   653851,
+   719256,
+   10655,
+   1243381
+  ],
+  "productionCompanies": [
+   "Angel Studios",
+   "10 Ton Productions",
+   "Wonder Project"
+  ],
+  "topCast": [
+   "William Franklyn-Miller",
+   "Ben Kingsley",
+   "Mary-Louise Parker",
+   "Leo Hanna",
+   "Mia Rodgers"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1946699,
+    "name": "William Franklyn-Miller",
+    "gender": 2
+   },
+   {
+    "id": 2282,
+    "name": "Ben Kingsley",
+    "gender": 2
+   },
+   {
+    "id": 18248,
+    "name": "Mary-Louise Parker",
+    "gender": 1
+   },
+   {
+    "id": 3060195,
+    "name": "Leo Hanna",
+    "gender": 2
+   },
+   {
+    "id": 4666780,
+    "name": "Mia Rodgers",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-07-02",
+  "runtime": 121,
+  "director": "Jon Erwin",
+  "directors": [
+   "Jon Erwin"
+  ],
+  "belongsToCollection": {
+   "id": 1726155,
+   "name": "Young Washington Collection"
+  },
+  "creatorCredits": [
+   "Jon Erwin",
+   "Andrew Erwin",
+   "Chip Diggins"
+  ],
+  "title": "Young Washington",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-14"
  }
 }

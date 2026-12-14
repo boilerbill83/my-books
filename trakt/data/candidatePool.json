@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T12:19:50.387Z",
+    "generatedAt": "2026-12-14T01:28:08.106Z",
     "count": 494,
     "capPerType": 200
   },
@@ -2280,16 +2280,6 @@
       "titleKey": "movie:207933",
       "ids": {
         "tmdb": 207933
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 1
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:1008048",
-      "ids": {
-        "tmdb": 1008048
       },
       "title": null,
       "year": null,
@@ -5124,16 +5114,6 @@
       "discoveredVia": "book-theme:tech history"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:2360",
-      "ids": {
-        "tmdb": 2360
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 4
-    },
-    {
       "type": "show",
       "titleKey": "show:316456",
       "ids": {
@@ -5160,6 +5140,28 @@
         "tmdb": 1458300
       },
       "title": "The Mosquito Bowl",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "War"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1195803",
+      "ids": {
+        "tmdb": 1195803
+      },
+      "title": "Wicker",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Comedy"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1308767",
+      "ids": {
+        "tmdb": 1308767
+      },
+      "title": "Young Washington",
       "year": 2026,
       "source": "genre-explore",
       "discoveredVia": "War"
