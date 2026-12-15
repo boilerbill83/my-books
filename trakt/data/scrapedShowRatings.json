@@ -25115,7 +25115,7 @@
   "mcUserAttempted": true,
   "mcCountAttempted": true,
   "metacriticCount": null,
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  "movie:12094": {
   "rottenTomatoes": 66,
@@ -25472,7 +25472,7 @@
   "mcUserAttempted": true,
   "mcCountAttempted": true,
   "metacriticCount": null,
-  "checkedAt": "2026-12-01"
+  "checkedAt": "2026-12-15"
  },
  "movie:4951": {
   "rottenTomatoes": 72,
@@ -26459,5 +26459,39 @@
   "mcCountAttempted": true,
   "metacriticCount": 21,
   "checkedAt": "2026-12-08"
+ },
+ "movie:1195803": {
+  "rottenTomatoes": 95,
+  "rtAudience": null,
+  "rtUrl": "https://www.rottentomatoes.com/m/wicker",
+  "rtAttempted": "2026-12-15",
+  "rtAudienceAttempted": true,
+  "rtCountAttempted": true,
+  "rtCriticCount": 221,
+  "rtCandidatesTried": null,
+  "metacritic": 70,
+  "metacriticUser": 63,
+  "mcUrl": "https://www.metacritic.com/movie/wicker/",
+  "mcUserAttempted": true,
+  "mcCountAttempted": true,
+  "metacriticCount": 39,
+  "checkedAt": "2026-12-15"
+ },
+ "movie:1308767": {
+  "rottenTomatoes": 59,
+  "rtAudience": null,
+  "rtUrl": "https://www.rottentomatoes.com/m/young_washington",
+  "rtAttempted": "2026-12-15",
+  "rtAudienceAttempted": true,
+  "rtCountAttempted": true,
+  "rtCriticCount": 59,
+  "rtCandidatesTried": null,
+  "metacritic": 49,
+  "metacriticUser": 60,
+  "mcUrl": "https://www.metacritic.com/movie/young-washington/",
+  "mcUserAttempted": true,
+  "mcCountAttempted": true,
+  "metacriticCount": 13,
+  "checkedAt": "2026-12-15"
  }
 }
