@@ -41416,5 +41416,41 @@
   "director": "Peter Berg",
   "rated": null,
   "fetchedAt": "2026-12-07"
+ },
+ "movie:1195803": {
+  "rottenTomatoes": 94,
+  "metacritic": 70,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 1,
+   "raw": "2 wins & 1 nomination total"
+  },
+  "imdbRating": 7.4,
+  "imdbVotes": 4315,
+  "director": "Alex Huston Fischer, Eleanor Wilson",
+  "rated": "R",
+  "fetchedAt": "2026-12-15"
+ },
+ "movie:1308767": {
+  "rottenTomatoes": 59,
+  "metacritic": 49,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": 6.9,
+  "imdbVotes": 13504,
+  "director": "Jon Erwin",
+  "rated": "PG-13",
+  "fetchedAt": "2026-12-15"
  }
 }
