@@ -591177,5 +591177,148 @@
   "year": 2026,
   "type": "movie",
   "fetchedAt": "2026-12-14"
+ },
+ "show:296244": {
+  "genres": [
+   "Crime",
+   "Drama",
+   "Comedy"
+  ],
+  "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
+  "keywords": [
+   "texas",
+   "hitman",
+   "spin off",
+   "ex-con"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt37196475",
+  "voteAverage": 8.556,
+  "voteCount": 9,
+  "popularity": 73.1905,
+  "posterPath": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+  "similarToIds": [
+   897,
+   1057,
+   476,
+   61437,
+   95826,
+   61510,
+   61427,
+   61389,
+   527,
+   213375,
+   61929,
+   62034,
+   934,
+   938,
+   954,
+   1028,
+   30297,
+   30191,
+   96243,
+   96372
+  ],
+  "recommendedIds": [
+   255570,
+   76231,
+   64199,
+   64836,
+   1409,
+   60626,
+   153312,
+   101591,
+   89393,
+   253391,
+   3764,
+   201877,
+   194764,
+   226285,
+   278624,
+   273247,
+   79086,
+   69659,
+   66025,
+   130578
+  ],
+  "productionCompanies": [
+   "101 Studios",
+   "Bosque Ranch Productions",
+   "Balboa Productions"
+  ],
+  "topCast": [
+   "Samuel L. Jackson",
+   "Asa Germann",
+   "Kai Caster",
+   "Savanna Gann",
+   "Lilah Pate"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2231,
+    "name": "Samuel L. Jackson",
+    "gender": 2
+   },
+   {
+    "id": 2659895,
+    "name": "Asa Germann",
+    "gender": 2
+   },
+   {
+    "id": 79498,
+    "name": "Kai Caster",
+    "gender": 2
+   },
+   {
+    "id": 3721582,
+    "name": "Savanna Gann",
+    "gender": 1
+   },
+   {
+    "id": 3591923,
+    "name": "Lilah Pate",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2026-12-18",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Taylor Sheridan"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": {
+   "airDate": "2026-12-25",
+   "seasonNumber": 1,
+   "episodeNumber": 3
+  },
+  "lastEpisodeToAir": {
+   "airDate": "2026-12-18",
+   "seasonNumber": 1,
+   "episodeNumber": 2,
+   "name": "You Gotta Give a Little to Get a Little"
+  },
+  "currentSeasonFinale": {
+   "seasonNumber": 1,
+   "episodeCount": 8,
+   "finaleEpisodeNumber": 8,
+   "finaleDate": "2027-01-29"
+  },
+  "networks": [
+   "Paramount+"
+  ],
+  "creatorCredits": [
+   "Taylor Sheridan",
+   "Christina Alexandra Voros",
+   "David Hutkin"
+  ],
+  "title": "Frisco King",
+  "year": 2026,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
  }
 }

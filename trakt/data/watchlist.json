@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T12:19:49.289Z",
-    "count": 70
+    "generatedAt": "2026-12-20T12:19:18.231Z",
+    "count": 75
   },
   "titles": [
     {
@@ -658,25 +658,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:247718",
-      "ids": {
-        "imdb": "tt31510819",
-        "plex": {
-          "guid": "65e04d051f43644ac5a79a99",
-          "slug": "mobland"
-        },
-        "slug": "mobland",
-        "tmdb": 247718,
-        "tvdb": 446831,
-        "trakt": 228595
-      },
-      "title": "MobLand",
-      "year": 2025,
-      "watchlisted": true,
-      "watchlistedAt": "2026-09-21T01:56:01.000Z"
-    },
-    {
-      "type": "show",
       "titleKey": "show:259909",
       "ids": {
         "imdb": "tt33043892",
@@ -1140,25 +1121,6 @@
       "watchlistedAt": "2026-11-05T16:29:19.000Z"
     },
     {
-      "type": "show",
-      "titleKey": "show:225385",
-      "ids": {
-        "imdb": "tt27995113",
-        "plex": {
-          "guid": "644bcba7cdd599038e7bf263",
-          "slug": "black-doves"
-        },
-        "slug": "black-doves",
-        "tmdb": 225385,
-        "tvdb": 441315,
-        "trakt": 204762
-      },
-      "title": "Black Doves",
-      "year": 2024,
-      "watchlisted": true,
-      "watchlistedAt": "2026-11-05T16:39:39.000Z"
-    },
-    {
       "type": "movie",
       "titleKey": "movie:1757386",
       "ids": {
@@ -1308,6 +1270,138 @@
       "year": 2026,
       "watchlisted": true,
       "watchlistedAt": "2026-11-10T01:49:22.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:117488",
+      "ids": {
+        "imdb": "tt11041332",
+        "plex": {
+          "guid": "5f59a265388a680042616b11",
+          "slug": "yellowjackets"
+        },
+        "slug": "yellowjackets",
+        "tmdb": 117488,
+        "tvdb": 399731,
+        "trakt": 176276
+      },
+      "title": "Yellowjackets",
+      "year": 2021,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-17T20:21:22.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:291507",
+      "ids": {
+        "imdb": "tt8014982",
+        "plex": {
+          "guid": "6825bfc135392c101e088036",
+          "slug": null
+        },
+        "slug": "the-body-2026",
+        "tmdb": 291507,
+        "tvdb": 463695,
+        "trakt": 285725
+      },
+      "title": "The Body",
+      "year": 2026,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-17T20:22:24.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:130853",
+      "ids": {
+        "imdb": "tt15203646",
+        "plex": {
+          "guid": "6112643cfc96b7002c11dbea",
+          "slug": "bad-monkey"
+        },
+        "slug": "bad-monkey",
+        "tmdb": 130853,
+        "tvdb": 408436,
+        "trakt": 185699
+      },
+      "title": "Bad Monkey",
+      "year": 2024,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-17T20:23:08.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:296244",
+      "ids": {
+        "imdb": "tt37196475",
+        "plex": {
+          "guid": "68465eeb09de54bbf81ce0c5",
+          "slug": null
+        },
+        "slug": "frisco-king",
+        "tmdb": 296244,
+        "tvdb": 464494,
+        "trakt": 292296
+      },
+      "title": "Frisco King",
+      "year": 2026,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-17T20:23:37.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:76178",
+      "ids": {
+        "imdb": "tt7829834",
+        "plex": {
+          "guid": "5d9c08edba2e21001f193bb4",
+          "slug": "my-next-guest-needs-no-introduction-with-david-letterman"
+        },
+        "slug": "my-next-guest-needs-no-introduction-with-david-letterman",
+        "tmdb": 76178,
+        "tvdb": 340520,
+        "trakt": 126697
+      },
+      "title": "My Next Guest Needs No Introduction With David Letterman",
+      "year": 2018,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-17T20:24:27.000Z"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:116799",
+      "ids": {
+        "imdb": "tt13833978",
+        "plex": {
+          "guid": "60046295cdf6b0002b565c6f",
+          "slug": "the-lincoln-lawyer"
+        },
+        "slug": "the-lincoln-lawyer",
+        "tmdb": 116799,
+        "tvdb": 399909,
+        "trakt": 172130
+      },
+      "title": "The Lincoln Lawyer",
+      "year": 2022,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-18T01:03:59.000Z"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:22492",
+      "ids": {
+        "imdb": "tt1229360",
+        "plex": {
+          "guid": "5d7768497228e5001f1e13ed",
+          "slug": "it-might-get-loud"
+        },
+        "slug": "it-might-get-loud-2008",
+        "tmdb": 22492,
+        "trakt": 13689
+      },
+      "title": "It Might Get Loud",
+      "year": 2008,
+      "watchlisted": true,
+      "watchlistedAt": "2026-12-19T01:08:19.000Z"
     }
   ]
 }

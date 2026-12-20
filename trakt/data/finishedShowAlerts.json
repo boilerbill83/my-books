@@ -27,6 +27,33 @@
    ],
    "sentAt": "2026-11-17",
    "nextSeason": "Apple hasn't renewed or cancelled it as of late October. Crouch says it was planned as three seasons and he wants to make a third. Speculation: seasons 1 and 2 were about 27 months apart, so a renewal would likely mean a 2028 finale season."
+  },
+  {
+   "titleKey": "show:225385",
+   "title": "Black Doves",
+   "year": 2024,
+   "season": 2,
+   "detectedAt": "2026-12-20",
+   "facts": [],
+   "sentAt": null
+  },
+  {
+   "titleKey": "show:106379",
+   "title": "Fallout",
+   "year": 2024,
+   "season": 2,
+   "detectedAt": "2026-12-20",
+   "facts": [],
+   "sentAt": null
+  },
+  {
+   "titleKey": "show:247718",
+   "title": "MobLand",
+   "year": 2025,
+   "season": 2,
+   "detectedAt": "2026-12-20",
+   "facts": [],
+   "sentAt": null
   }
  ]
 }
