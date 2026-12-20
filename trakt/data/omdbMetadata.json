@@ -41452,5 +41452,41 @@
   "director": "Jon Erwin",
   "rated": "PG-13",
   "fetchedAt": "2026-12-15"
+ },
+ "show:296244": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:22492": {
+  "rottenTomatoes": 78,
+  "metacritic": 70,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 7,
+   "raw": "7 nominations"
+  },
+  "imdbRating": 7.6,
+  "imdbVotes": 13659,
+  "director": "Davis Guggenheim",
+  "rated": "PG",
+  "fetchedAt": "2026-12-20"
  }
 }
