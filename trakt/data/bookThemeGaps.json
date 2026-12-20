@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:27:02.452Z",
+  "generatedAt": "2026-12-20T15:29:01.710Z",
   "methodology": "ratio = (theme's share of Bill's real 5-star-read theme tags) / (its mapped BMTRE genre/subgenre/subject tag's share of his real loved-title rating-weighted score). ratio > 1 means the theme is proportionally bigger in his book taste than his current screen taste (and therefore the citation-graph-seeded candidate pool) already reflects. Evidence floor: bookCount >= 15. Gap floor: ratio > 1.15.",
   "gaps": [
     {
@@ -22,7 +22,7 @@
         "psychological"
       ],
       "bookCount": 35,
-      "ratio": 2.24,
+      "ratio": 2.26,
       "tags": [
         "subgenre:psychological-thriller",
         "subgenre:psychological-horror"
@@ -36,7 +36,7 @@
         "thriller"
       ],
       "bookCount": 109,
-      "ratio": 1.96,
+      "ratio": 1.95,
       "tags": [
         "genre:thriller"
       ],
@@ -79,7 +79,7 @@
         "tech history"
       ],
       "bookCount": 19,
-      "ratio": 1.18,
+      "ratio": 1.17,
       "tags": [
         "subject:technology-surveillance"
       ],

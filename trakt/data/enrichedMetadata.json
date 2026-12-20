@@ -591326,5 +591326,3458 @@
   "year": 2026,
   "type": "show",
   "fetchedAt": "2026-12-20"
+ },
+ "movie:11425": {
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family",
+   "Science Fiction"
+  ],
+  "overview": "The joke's on absent-minded scientist Wayne Szalinski when his troublesome invention shrinks him, his brother and their wives so effectively that their children think they've completely disappeared. Of course, this gives the kids free rein to do anything they want, unaware that their parents are watching every move.",
+  "keywords": [
+   "sibling relationship",
+   "inventor",
+   "museum",
+   "shrinking",
+   "sequel",
+   "celebration"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0119310",
+  "voteAverage": 5.448,
+  "voteCount": 775,
+  "popularity": 2.9883,
+  "posterPath": "/nbU3UgIjxNTrSSe2gcOSGQjf55a.jpg",
+  "similarToIds": [
+   41154,
+   1094844,
+   496704,
+   41595,
+   41474,
+   1286444,
+   1286451,
+   41582,
+   41897,
+   1286477,
+   41419,
+   39286,
+   2698,
+   2789,
+   2750,
+   2758,
+   2770,
+   2978,
+   2295,
+   2433
+  ],
+  "recommendedIds": [
+   9354,
+   20694,
+   24554,
+   1226863,
+   10054,
+   308531,
+   24556,
+   24102,
+   14444,
+   698687,
+   529203,
+   552524,
+   774825,
+   587562,
+   14317,
+   258509,
+   482321,
+   929204,
+   926670,
+   594328
+  ],
+  "productionCompanies": [
+   "Walt Disney Home Video"
+  ],
+  "topCast": [
+   "Rick Moranis",
+   "Bug Hall",
+   "Allison Mack",
+   "Robin Bartlett",
+   "Stuart Pankin"
+  ],
+  "topCastDetail": [
+   {
+    "id": 8872,
+    "name": "Rick Moranis",
+    "gender": 2
+   },
+   {
+    "id": 69395,
+    "name": "Bug Hall",
+    "gender": 2
+   },
+   {
+    "id": 60253,
+    "name": "Allison Mack",
+    "gender": 1
+   },
+   {
+    "id": 11902,
+    "name": "Robin Bartlett",
+    "gender": 1
+   },
+   {
+    "id": 52043,
+    "name": "Stuart Pankin",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1997-07-01",
+  "runtime": 74,
+  "director": "Dean Cundey",
+  "directors": [
+   "Dean Cundey"
+  ],
+  "belongsToCollection": {
+   "id": 72119,
+   "name": "Honey, I Shrunk the Kids Collection"
+  },
+  "creatorCredits": [
+   "Dean Cundey",
+   "Barry Bernardi"
+  ],
+  "title": "Honey, We Shrunk Ourselves",
+  "year": 1997,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:11568": {
+  "genres": [
+   "Comedy",
+   "Music",
+   "Action"
+  ],
+  "overview": "Finally released from prison, Elwood Blues is once again enlisted by Sister Mary Stigmata in her latest crusade to raise funds for a children's hospital. Hitting the road to re-unite the band and win the big prize at the New Orleans Battle of the Bands, Elwood is pursued cross-country by the cops.",
+  "keywords": [
+   "prison",
+   "chicago, illinois",
+   "orphanage",
+   "blues",
+   "musical",
+   "half-brother",
+   "sequel",
+   "buddy",
+   "aftercreditsstinger",
+   "duringcreditsstinger",
+   "cheerful"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0118747",
+  "voteAverage": 5.279,
+  "voteCount": 784,
+  "popularity": 3.229,
+  "posterPath": "/m8UyxXAaD3aorRKAZxed0LUvTd2.jpg",
+  "similarToIds": [
+   1643135,
+   647785,
+   1244229,
+   846542,
+   846422,
+   458464,
+   458410,
+   458489,
+   268512,
+   458423,
+   1244113,
+   416359,
+   416499,
+   416280,
+   415534,
+   415536,
+   415550,
+   415787,
+   416477,
+   415341
+  ],
+  "recommendedIds": [
+   1035259,
+   901362,
+   446893,
+   324852,
+   43158,
+   454458,
+   763568,
+   323675,
+   44244,
+   402900,
+   29877,
+   21779,
+   168530,
+   26177,
+   756187,
+   438695,
+   26182,
+   16378,
+   26180,
+   13534
+  ],
+  "productionCompanies": [
+   "Universal Pictures"
+  ],
+  "topCast": [
+   "Dan Aykroyd",
+   "John Goodman",
+   "Joe Morton",
+   "Frank Oz",
+   "J. Evan Bonifant"
+  ],
+  "topCastDetail": [
+   {
+    "id": 707,
+    "name": "Dan Aykroyd",
+    "gender": 2
+   },
+   {
+    "id": 1230,
+    "name": "John Goodman",
+    "gender": 2
+   },
+   {
+    "id": 3977,
+    "name": "Joe Morton",
+    "gender": 2
+   },
+   {
+    "id": 7908,
+    "name": "Frank Oz",
+    "gender": 2
+   },
+   {
+    "id": 69924,
+    "name": "J. Evan Bonifant",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1998-02-06",
+  "runtime": 123,
+  "director": "John Landis",
+  "directors": [
+   "John Landis"
+  ],
+  "belongsToCollection": {
+   "id": 112636,
+   "name": "The Blues Brothers Collection"
+  },
+  "creatorCredits": [
+   "John Landis",
+   "Leslie Belzberg",
+   "Dan Aykroyd"
+  ],
+  "title": "Blues Brothers 2000",
+  "year": 1998,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:11220": {
+  "genres": [
+   "Action",
+   "Romance",
+   "Crime"
+  ],
+  "overview": "An indifferent hitman, his infatuated business partner and an ex-convict search for love and meaning as their lives cross paths in Hong Kong.",
+  "keywords": [
+   "assassin",
+   "hitman",
+   "gambling",
+   "cigarette",
+   "surreal",
+   "beer",
+   "love",
+   "hong kong",
+   "drifter",
+   "bullet wound",
+   "killer",
+   "masturbation",
+   "infatuation",
+   "ice cream truck",
+   "introspective"
+  ],
+  "originalLanguage": "cn",
+  "imdbId": "tt0112913",
+  "voteAverage": 7.7,
+  "voteCount": 1450,
+  "popularity": 9.7819,
+  "posterPath": "/yyM9BPdwttK5LKZSLvHae7QPKo1.jpg",
+  "similarToIds": [
+   686420,
+   41774,
+   41782,
+   308306,
+   42086,
+   890322,
+   41252,
+   1687529,
+   41186,
+   496717,
+   41518,
+   41471,
+   41474,
+   41477,
+   41482,
+   41486,
+   41495,
+   308165,
+   1687686,
+   41283
+  ],
+  "recommendedIds": [
+   81128,
+   923667,
+   42842,
+   13807,
+   912,
+   32726,
+   2207,
+   385128,
+   13804,
+   27205,
+   37710,
+   20789,
+   26173,
+   49026,
+   9654,
+   127475,
+   8195,
+   155,
+   27277,
+   51497
+  ],
+  "productionCompanies": [
+   "Jet Tone Production"
+  ],
+  "topCast": [
+   "Leon Lai Ming",
+   "Michele Reis",
+   "Takeshi Kaneshiro",
+   "Charlie Yeung Choi-nei",
+   "Karen Mok Man-wai"
+  ],
+  "topCastDetail": [
+   {
+    "id": 66761,
+    "name": "Leon Lai Ming",
+    "gender": 2
+   },
+   {
+    "id": 56816,
+    "name": "Michele Reis",
+    "gender": 1
+   },
+   {
+    "id": 43661,
+    "name": "Takeshi Kaneshiro",
+    "gender": 2
+   },
+   {
+    "id": 66762,
+    "name": "Charlie Yeung Choi-nei",
+    "gender": 1
+   },
+   {
+    "id": 57831,
+    "name": "Karen Mok Man-wai",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1995-09-06",
+  "runtime": 98,
+  "director": "Wong Kar-wai",
+  "directors": [
+   "Wong Kar-wai"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Wong Kar-wai",
+   "Jeffrey Lau Chun-wai",
+   "Jacky Pang"
+  ],
+  "title": "Fallen Angels",
+  "year": 1995,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:11524": {
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Drama"
+  ],
+  "overview": "Frank is an expert professional safecracker, specialized in high-profile diamond heists. He plans to use his ill-gotten income to retire from crime and build a nice life for himself complete with a home, wife and kids. To accelerate the process, he signs on with a top gangster for a big score.",
+  "keywords": [
+   "chicago, illinois",
+   "based on novel or book",
+   "shadowing",
+   "loss of loved one",
+   "burglar",
+   "gangster",
+   "car dealer",
+   "rain",
+   "idealist",
+   "safe",
+   "error",
+   "thief",
+   "dirty cop",
+   "convict",
+   "diamond heist"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0083190",
+  "voteAverage": 7.255,
+  "voteCount": 960,
+  "popularity": 3.712,
+  "posterPath": "/bpjRGwfYJ71bU0hNhLIz7g3t6Oy.jpg",
+  "similarToIds": [
+   41875,
+   41827,
+   41754,
+   41780,
+   41783,
+   1688073,
+   41789,
+   41793,
+   1095903,
+   42084,
+   42086,
+   308369,
+   1687187,
+   890322,
+   496780,
+   1487798,
+   41402,
+   1687558,
+   41205,
+   890526
+  ],
+  "recommendedIds": [
+   799876,
+   11826,
+   10518,
+   14786,
+   42807,
+   1592,
+   1008409,
+   30941,
+   877,
+   11835,
+   8512,
+   117,
+   18710,
+   9573,
+   1197306,
+   12888,
+   649409,
+   835112,
+   169917,
+   629
+  ],
+  "productionCompanies": [
+   "Mann/Caan Productions",
+   "United Artists"
+  ],
+  "topCast": [
+   "James Caan",
+   "Tuesday Weld",
+   "Robert Prosky",
+   "Willie Nelson",
+   "Jim Belushi"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3085,
+    "name": "James Caan",
+    "gender": 2
+   },
+   {
+    "id": 4514,
+    "name": "Tuesday Weld",
+    "gender": 1
+   },
+   {
+    "id": 10360,
+    "name": "Robert Prosky",
+    "gender": 2
+   },
+   {
+    "id": 8261,
+    "name": "Willie Nelson",
+    "gender": 2
+   },
+   {
+    "id": 26485,
+    "name": "Jim Belushi",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1981-03-27",
+  "runtime": 123,
+  "director": "Michael Mann",
+  "directors": [
+   "Michael Mann"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Michael Mann",
+   "Jerry Bruckheimer",
+   "Ronnie Caan"
+  ],
+  "title": "Thief",
+  "year": 1981,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:1717": {
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "overview": "The story of an idealist's rise to power in the world of Louisiana politics and the corruption that leads to his ultimate downfall. Based on the 1946 Pulitzer Prize-winning novel written by Robert Penn Warren, loosely based on the story of real-life politician Huey Long.",
+  "keywords": [
+   "journalist",
+   "governor",
+   "corruption",
+   "based on novel or book",
+   "politics",
+   "blackmail",
+   "bodyguard",
+   "manipulation",
+   "louisiana",
+   "scandal",
+   "tragedy",
+   "mistress",
+   "aristocrat"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0405676",
+  "voteAverage": 5.8,
+  "voteCount": 352,
+  "popularity": 2.3774,
+  "posterPath": "/r3Yu6JdufxUSqy6PJgT887UpSMt.jpg",
+  "similarToIds": [
+   458823,
+   268978,
+   269069,
+   269036,
+   223,
+   227,
+   228,
+   235,
+   77,
+   78,
+   80,
+   86,
+   93,
+   64,
+   66,
+   70,
+   240,
+   241,
+   245,
+   246
+  ],
+  "recommendedIds": [
+   25430,
+   30949,
+   891,
+   300693,
+   16995,
+   43278,
+   1281331,
+   3112,
+   15,
+   1087891,
+   1088166,
+   820,
+   46948,
+   35006,
+   414906,
+   83686,
+   8688,
+   343611,
+   552178,
+   32620
+  ],
+  "productionCompanies": [
+   "Relativity Media",
+   "Phoenix Pictures",
+   "Rising Star Productions"
+  ],
+  "topCast": [
+   "Sean Penn",
+   "Jude Law",
+   "Anthony Hopkins",
+   "Kate Winslet",
+   "Mark Ruffalo"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2228,
+    "name": "Sean Penn",
+    "gender": 2
+   },
+   {
+    "id": 9642,
+    "name": "Jude Law",
+    "gender": 2
+   },
+   {
+    "id": 4173,
+    "name": "Anthony Hopkins",
+    "gender": 2
+   },
+   {
+    "id": 204,
+    "name": "Kate Winslet",
+    "gender": 1
+   },
+   {
+    "id": 103,
+    "name": "Mark Ruffalo",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2006-09-10",
+  "runtime": 128,
+  "director": "Steven Zaillian",
+  "directors": [
+   "Steven Zaillian"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Steven Zaillian",
+   "Ken Lemberger",
+   "Mike Medavoy"
+  ],
+  "title": "All the King's Men",
+  "year": 2006,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:455716": {
+  "genres": [
+   "Western",
+   "Action",
+   "Crime",
+   "Comedy",
+   "Romance"
+  ],
+  "overview": "Following a killing and robbery in a big city back east, gang leader Kedge Darvas and some of his henchies take a train to a small western town in Idaho, with intentions of hiding out there until things cool down back in Chi or NYC, or wherever they lammed from.They are welcomed with open arms by the citizens under the impression they are there as capital investors with money to spend. Before long, Darvas figures the town is ripe for the taking and sends word for reinforcements, and each arriving train unloads a few suits and snappy-brim hats.Then they get rough, kill Sheriff Posey Meed and rile up the citizens, led by cowhand Brad Farley, who had Darvas spotted for a wrong number just by the way he made moves on Sue Vancey.",
+  "keywords": [
+   "gangster",
+   "gang war",
+   "city country contrast",
+   "shootout",
+   "gunfight",
+   "housekeeper",
+   "cowboy",
+   "threat",
+   "pre-code",
+   "small western town",
+   "sweetheart",
+   "gold miner",
+   "landslide",
+   "cowboys and outlaws",
+   "rancher"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0021935",
+  "voteAverage": 6.7,
+  "voteCount": 3,
+  "popularity": 0.5385,
+  "posterPath": "/ijJRaWVoCnQiFqjzBMAbPYKyapv.jpg",
+  "similarToIds": [
+   41780,
+   496845,
+   41495,
+   497295,
+   497303,
+   308165,
+   497100,
+   39130,
+   2805,
+   2320,
+   2501,
+   2502,
+   553,
+   562,
+   576,
+   648878,
+   678,
+   680,
+   463102,
+   463358
+  ],
+  "recommendedIds": [
+   27277,
+   18660,
+   44896,
+   22575,
+   22356,
+   11694,
+   427564,
+   25209,
+   1676,
+   29966,
+   94533,
+   25599,
+   22328,
+   11072,
+   11574,
+   18287,
+   23194,
+   76568,
+   892153,
+   15263
+  ],
+  "productionCompanies": [
+   "Paramount Pictures"
+  ],
+  "topCast": [
+   "Richard Arlen",
+   "Mary Brian",
+   "Eugene Pallette",
+   "William 'Stage' Boyd",
+   "Louise Fazenda"
+  ],
+  "topCastDetail": [
+   {
+    "id": 29760,
+    "name": "Richard Arlen",
+    "gender": 2
+   },
+   {
+    "id": 114767,
+    "name": "Mary Brian",
+    "gender": 1
+   },
+   {
+    "id": 8728,
+    "name": "Eugene Pallette",
+    "gender": 2
+   },
+   {
+    "id": 104017,
+    "name": "William 'Stage' Boyd",
+    "gender": 2
+   },
+   {
+    "id": 97989,
+    "name": "Louise Fazenda",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1931-04-10",
+  "runtime": 65,
+  "director": "Edward Sloman",
+  "directors": [
+   "Edward Sloman"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Edward Sloman"
+  ],
+  "title": "Gun Smoke",
+  "year": 1931,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:836009": {
+  "genres": [
+   "Drama",
+   "Adventure",
+   "History"
+  ],
+  "overview": "In 1909, two explorers fight to survive after they're left behind while on a Danish expedition in ice-covered Greenland.",
+  "keywords": [
+   "based on novel or book",
+   "based on true story",
+   "survival",
+   "struggle for survival",
+   "greenland",
+   "1900s",
+   "arctic exploration",
+   "extreme weather",
+   "admiring"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt13873302",
+  "voteAverage": 6.785,
+  "voteCount": 680,
+  "popularity": 2.4126,
+  "posterPath": "/6FSGYvPEhIx3ThOikGqHmKxeyNN.jpg",
+  "similarToIds": [
+   1247458,
+   1247662,
+   272140,
+   1955,
+   2013,
+   2015,
+   2017,
+   2024,
+   2034,
+   1937,
+   1940,
+   1941,
+   1944,
+   2067,
+   461929,
+   464284,
+   4912,
+   4917,
+   653824,
+   653931
+  ],
+  "recommendedIds": [
+   320004,
+   7305,
+   1288069,
+   253412,
+   314095,
+   80027,
+   547090,
+   300673,
+   65158,
+   42703,
+   581,
+   42661,
+   9549,
+   1197619,
+   9433,
+   42759,
+   40718,
+   5915,
+   157843,
+   49009
+  ],
+  "productionCompanies": [
+   "RVK Studios",
+   "Ill Kippers"
+  ],
+  "topCast": [
+   "Nikolaj Coster-Waldau",
+   "Joe Cole",
+   "Charles Dance",
+   "Heida Reed",
+   "G\u00edsli \u00d6rn Gar\u00f0arsson"
+  ],
+  "topCastDetail": [
+   {
+    "id": 12795,
+    "name": "Nikolaj Coster-Waldau",
+    "gender": 2
+   },
+   {
+    "id": 1081875,
+    "name": "Joe Cole",
+    "gender": 2
+   },
+   {
+    "id": 4391,
+    "name": "Charles Dance",
+    "gender": 2
+   },
+   {
+    "id": 1035194,
+    "name": "Heida Reed",
+    "gender": 1
+   },
+   {
+    "id": 587354,
+    "name": "G\u00edsli \u00d6rn Gar\u00f0arsson",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2022-02-10",
+  "runtime": 101,
+  "director": "Peter Flinth",
+  "directors": [
+   "Peter Flinth"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Peter Flinth",
+   "Nikolaj Coster-Waldau",
+   "Baltasar Korm\u00e1kur"
+  ],
+  "title": "Against the Ice",
+  "year": 2022,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:2251": {
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Romance"
+  ],
+  "overview": "A New York suburban couple's marriage goes dangerously awry when the wife indulges in an adulterous fling.",
+  "keywords": [
+   "adultery",
+   "infidelity",
+   "new york city",
+   "literature",
+   "eroticism",
+   "lover",
+   "erotic thriller"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0250797",
+  "voteAverage": 6.721,
+  "voteCount": 1858,
+  "popularity": 17.1159,
+  "posterPath": "/k8qn3o8AomSJd91HPpxQrw1KYN3.jpg",
+  "similarToIds": [
+   462503,
+   462477,
+   462478,
+   3309,
+   3093,
+   3525,
+   3537,
+   3574,
+   3766,
+   3784,
+   3542,
+   3547,
+   3556,
+   3563,
+   3682,
+   273518,
+   2149,
+   2156,
+   2204,
+   2207
+  ],
+  "recommendedIds": [
+   216015,
+   337167,
+   15720,
+   370663,
+   24461,
+   12537,
+   2057,
+   69007,
+   57784,
+   341174,
+   884,
+   250225,
+   434203,
+   7515,
+   10998,
+   11845,
+   50380,
+   42634,
+   57575,
+   910571
+  ],
+  "productionCompanies": [
+   "Fox 2000 Pictures",
+   "Regency Enterprises",
+   "Epsilon Motion Pictures"
+  ],
+  "topCast": [
+   "Diane Lane",
+   "Richard Gere",
+   "Olivier Martinez",
+   "Erik Per Sullivan",
+   "\u017deljko Ivanek"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2882,
+    "name": "Diane Lane",
+    "gender": 1
+   },
+   {
+    "id": 1205,
+    "name": "Richard Gere",
+    "gender": 2
+   },
+   {
+    "id": 15533,
+    "name": "Olivier Martinez",
+    "gender": 2
+   },
+   {
+    "id": 17190,
+    "name": "Erik Per Sullivan",
+    "gender": 2
+   },
+   {
+    "id": 6752,
+    "name": "\u017deljko Ivanek",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2002-05-10",
+  "runtime": 124,
+  "director": "Adrian Lyne",
+  "directors": [
+   "Adrian Lyne"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Adrian Lyne",
+   "G. Mac Brown",
+   "Lawrence Steven Meyers"
+  ],
+  "title": "Unfaithful",
+  "year": 2002,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:2378": {
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Thriller"
+  ],
+  "overview": "The story takes place in 1917. V\u00e9ronique is a young woman of 35 years, nurse at the military hospital of Besan\u00e7on. She suddenly learns of the murder of her husband, the mysterious Count Vorski, whom she has not seen for fourteen years. Her research will also lead her to the track of her father and son whom she believed to have died in a shipwreck, already a long time ago. From clue to clue, here we are in Brittany, on this island with a name so ill-fitting... Brutal deaths, enigmatic words written... by whom? A frightening prophecy, the superstitious terror of the island's inhabitants, and suddenly, Veronica d'Hergemont can no longer leave this island. She's stuck alone. Almost alone...",
+  "keywords": [
+   "nurse",
+   "prophecy",
+   "world war i",
+   "loss of loved one",
+   "legend",
+   "insanity",
+   "shipwreck",
+   "crucifixion",
+   "druid",
+   "bigamy",
+   "radium",
+   "love",
+   "revenge",
+   "dog"
+  ],
+  "originalLanguage": "fr",
+  "imdbId": "tt0169519",
+  "voteAverage": 5.8,
+  "voteCount": 10,
+  "popularity": 0.4796,
+  "posterPath": "/yHYx4ClWbx6g7pYCMW1gb32dCEd.jpg",
+  "similarToIds": [
+   462477,
+   3134,
+   3089,
+   273187,
+   1054221,
+   3480,
+   273153,
+   273172,
+   3513,
+   3515,
+   3526,
+   3576,
+   3593,
+   3595,
+   3777,
+   3784,
+   3547,
+   3558,
+   273598,
+   1053059
+  ],
+  "recommendedIds": [
+   551,
+   799882,
+   33931,
+   843843,
+   10863,
+   87827,
+   10339,
+   62676,
+   10606,
+   246080,
+   74,
+   8619,
+   4787,
+   12311,
+   8358,
+   4999,
+   1280450,
+   961725,
+   1387382,
+   299054
+  ],
+  "productionCompanies": [
+   "Antenne 2"
+  ],
+  "topCast": [
+   "Claude Jade",
+   "Jean-Paul Zehnacker",
+   "Yves Beneyton",
+   "Georges Marchal",
+   "Pascal Sellier"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3507,
+    "name": "Claude Jade",
+    "gender": 1
+   },
+   {
+    "id": 24398,
+    "name": "Jean-Paul Zehnacker",
+    "gender": 2
+   },
+   {
+    "id": 24399,
+    "name": "Yves Beneyton",
+    "gender": 2
+   },
+   {
+    "id": 9767,
+    "name": "Georges Marchal",
+    "gender": 2
+   },
+   {
+    "id": 24400,
+    "name": "Pascal Sellier",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1979-09-21",
+  "runtime": 300,
+  "director": "Marcel Cravenne",
+  "directors": [
+   "Marcel Cravenne"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Marcel Cravenne"
+  ],
+  "title": "The Island of Thirty Coffins",
+  "year": 1979,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:1788": {
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "overview": "When teenager Ren and his family move from big-city Chicago to a small town in the West, he's in for a real case of culture shock after discovering he's living in a place where music and dancing are illegal.",
+  "keywords": [
+   "dancing",
+   "dance",
+   "dancer",
+   "dance teacher",
+   "father daughter relationship",
+   "amused"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0087277",
+  "voteAverage": 6.697,
+  "voteCount": 2338,
+  "popularity": 5.0094,
+  "posterPath": "/9JEDjBCXCx3eKTSkXwispf0UN3O.jpg",
+  "similarToIds": [
+   41795,
+   41163,
+   41592,
+   41495,
+   1095638,
+   308084,
+   1687770,
+   890980,
+   41211,
+   41233,
+   39286,
+   39210,
+   2696,
+   272839,
+   2802,
+   2762,
+   2976,
+   1248251,
+   2280,
+   2433
+  ],
+  "recommendedIds": [
+   88,
+   9762,
+   9816,
+   68817,
+   300666,
+   61280,
+   34334,
+   574151,
+   92283,
+   412519,
+   41233,
+   85446,
+   39940,
+   16346,
+   616651,
+   745376,
+   14834,
+   31005,
+   10805,
+   939
+  ],
+  "productionCompanies": [
+   "Paramount Pictures",
+   "IndieProd Company Productions"
+  ],
+  "topCast": [
+   "Kevin Bacon",
+   "Lori Singer",
+   "John Lithgow",
+   "Dianne Wiest",
+   "Chris Penn"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4724,
+    "name": "Kevin Bacon",
+    "gender": 2
+   },
+   {
+    "id": 26456,
+    "name": "Lori Singer",
+    "gender": 1
+   },
+   {
+    "id": 12074,
+    "name": "John Lithgow",
+    "gender": 2
+   },
+   {
+    "id": 1902,
+    "name": "Dianne Wiest",
+    "gender": 1
+   },
+   {
+    "id": 2969,
+    "name": "Chris Penn",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1984-02-17",
+  "runtime": 107,
+  "director": "Herbert Ross",
+  "directors": [
+   "Herbert Ross"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Herbert Ross",
+   "Lewis J. Rachmil",
+   "Craig Zadan"
+  ],
+  "title": "Footloose",
+  "year": 1984,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:60811": {
+  "genres": [
+   "Animation",
+   "Drama"
+  ],
+  "overview": "Makoto 'Smile' Tsukimoto and his friend Yutaka 'Peco' Hoshino have been playing table tennis together since they were kids, but as they enter high school, they find that the game, and how they see it, has changed. Peco, brimming with confidence and energy, wants to be the best in the world, but the reserved Smile has little fighting spirit and doesn't want to sacrifice others' happiness just to win, despite his innate talent. As the two grow, and experience the ups and downs of the sport \u2013 and life \u2013 they try to figure out exactly who they really are and what drives them to play.",
+  "keywords": [
+   "ping pong",
+   "sports",
+   "high school",
+   "rivalry",
+   "coming of age",
+   "spirituality",
+   "bromance",
+   "based on manga",
+   "seinen",
+   "anime",
+   "self reflection",
+   "prodigy",
+   "japanese high school",
+   "psychological",
+   "table tennis"
+  ],
+  "originalLanguage": "ja",
+  "imdbId": "tt3592032",
+  "voteAverage": 8.234,
+  "voteCount": 145,
+  "popularity": 13.7223,
+  "posterPath": "/frgVn3ww547TVQH8vS2bWKZnEBu.jpg",
+  "similarToIds": [
+   889,
+   890,
+   899,
+   902,
+   904,
+   130161,
+   912,
+   130237,
+   315697,
+   982,
+   30431,
+   213883,
+   246676,
+   1042,
+   1043,
+   1063,
+   61337,
+   61338,
+   61339,
+   61363
+  ],
+  "recommendedIds": [
+   78471,
+   45247,
+   204635,
+   92892,
+   82766,
+   83314,
+   300126,
+   80537,
+   309974,
+   68005,
+   61422,
+   72517,
+   70880,
+   65950,
+   113808,
+   131041,
+   60761,
+   66958,
+   63463,
+   136841
+  ],
+  "productionCompanies": [
+   "Tatsunoko Production",
+   "Aniplex",
+   "Kyoraku Industrial Holdings"
+  ],
+  "topCast": [
+   "Koki Uchiyama",
+   "Fukujuro Katayama",
+   "Yousei Bun",
+   "Shunsuke Sakuya",
+   "Subaru Kimura"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1254052,
+    "name": "Koki Uchiyama",
+    "gender": 2
+   },
+   {
+    "id": 1324600,
+    "name": "Fukujuro Katayama",
+    "gender": 2
+   },
+   {
+    "id": 1848030,
+    "name": "Yousei Bun",
+    "gender": 2
+   },
+   {
+    "id": 1222051,
+    "name": "Shunsuke Sakuya",
+    "gender": 2
+   },
+   {
+    "id": 1142780,
+    "name": "Subaru Kimura",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2014-04-11",
+  "episodeRunTime": 23,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 11,
+  "seasonEpisodeCounts": {
+   "1": 11
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2014-06-20",
+   "seasonNumber": 1,
+   "episodeNumber": 11,
+   "name": "Blood Tastes Like Iron"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Fuji TV"
+  ],
+  "creatorCredits": [
+   "Yuichi Nakao",
+   "Yutaka Ishikawa",
+   "Masuo Ueda"
+  ],
+  "title": "Ping Pong the Animation",
+  "year": 2014,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:316700": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "After growing up side by side, two childhood friends must navigate years of separation and unspoken feelings before discovering that their love has always been mutual.",
+  "keywords": [
+   "based on novel or book",
+   "romance",
+   "friends to lovers"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": null,
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 0.4243,
+  "posterPath": "/oV3LBC7gcNGawzIlI95viAS11h1.jpg",
+  "similarToIds": [
+   283654,
+   283673,
+   62017,
+   283563,
+   896,
+   899,
+   130155,
+   918,
+   130145,
+   130147,
+   30427,
+   213874,
+   213882,
+   315631,
+   213772,
+   213785,
+   246548,
+   213738,
+   213763,
+   130270
+  ],
+  "recommendedIds": [
+   316830,
+   116761,
+   202162,
+   107365,
+   80335,
+   90399,
+   15354,
+   51537,
+   199001,
+   77031,
+   262848,
+   81667,
+   67265,
+   211564,
+   87049,
+   95004,
+   130842,
+   90870,
+   94245,
+   33155
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Zhang Kangle",
+   "He Shiyu"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3503858,
+    "name": "Zhang Kangle",
+    "gender": 2
+   },
+   {
+    "id": 4916426,
+    "name": "He Shiyu",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "",
+  "episodeRunTime": null,
+  "createdBy": [],
+  "status": "In Production",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 1,
+  "seasonEpisodeCounts": {
+   "1": 1
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": null,
+  "currentSeasonFinale": null,
+  "networks": [
+   "iQiyi"
+  ],
+  "creatorCredits": [],
+  "title": "Love in Summer",
+  "year": null,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:61831": {
+  "genres": [
+   "War & Politics",
+   "Drama",
+   "Crime",
+   "Comedy"
+  ],
+  "overview": "\"The Game\" is a 1970s Cold War spy thriller set in the world of espionage. It tells the story of the invisible war fought by MI5 as it battles to protect the nation from the threats of the Cold War.",
+  "keywords": [
+   "london, england",
+   "england",
+   "spy",
+   "1970s",
+   "cold war",
+   "soviet union",
+   "kgb",
+   "miniseries",
+   "mi6",
+   "mi5"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt3159736",
+  "voteAverage": 7.3,
+  "voteCount": 44,
+  "popularity": 5.1536,
+  "posterPath": "/xhdl84crUXv0Jc5LXEQaArsRF7N.jpg",
+  "similarToIds": [
+   260,
+   407,
+   212911,
+   61245,
+   61246,
+   61251,
+   212870,
+   61290,
+   61299,
+   95637,
+   352,
+   347,
+   232,
+   235,
+   61247,
+   95620,
+   95621,
+   95555,
+   95556,
+   29341
+  ],
+  "recommendedIds": [
+   3163,
+   59643,
+   6015,
+   2072,
+   2966,
+   12026,
+   66599,
+   9855,
+   157409,
+   3828,
+   62478,
+   790,
+   21720,
+   6127,
+   3216,
+   240932,
+   99121,
+   13905,
+   1167,
+   3876
+  ],
+  "productionCompanies": [
+   "BBC Cymru Wales",
+   "BBC Drama Productions",
+   "Grammnet Productions"
+  ],
+  "topCast": [
+   "Tom Hughes",
+   "Jonathan Aris",
+   "Victoria Hamilton",
+   "Shaun Dooley",
+   "Brian Cox"
+  ],
+  "topCastDetail": [
+   {
+    "id": 116264,
+    "name": "Tom Hughes",
+    "gender": 2
+   },
+   {
+    "id": 28477,
+    "name": "Jonathan Aris",
+    "gender": 2
+   },
+   {
+    "id": 55645,
+    "name": "Victoria Hamilton",
+    "gender": 1
+   },
+   {
+    "id": 85071,
+    "name": "Shaun Dooley",
+    "gender": 2
+   },
+   {
+    "id": 1248,
+    "name": "Brian Cox",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2014-11-05",
+  "episodeRunTime": 59,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6,
+  "seasonEpisodeCounts": {
+   "1": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2014-12-10",
+   "seasonNumber": 1,
+   "episodeNumber": 6,
+   "name": "Episode 6"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC America"
+  ],
+  "creatorCredits": [
+   "Hilary Salmon",
+   "Faith Penhale",
+   "Toby Whithouse"
+  ],
+  "title": "The Game",
+  "year": 2014,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:64396": {
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "To prevent Iran from going nuclear, intelligence officer John Tavner must forgo all safety nets and assume a perilous \"non-official cover\" -- that of a mid-level employee at a Midwestern industrial piping firm.",
+  "keywords": [
+   "undercover",
+   "melancholy",
+   "dark comedy",
+   "curious",
+   "dramedy",
+   "thoughtful",
+   "somber",
+   "philosophical",
+   "spy thriller",
+   "reflective",
+   "ironic",
+   "loving",
+   "mischievous",
+   "playful",
+   "relaxed"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt4687882",
+  "voteAverage": 7.6,
+  "voteCount": 205,
+  "popularity": 8.67,
+  "posterPath": "/xq3xeWFfjb8UeNy1y9JMUhL6Ptq.jpg",
+  "similarToIds": [
+   292,
+   248,
+   253,
+   407,
+   424,
+   430,
+   326,
+   61175,
+   380,
+   384,
+   357,
+   212963,
+   61161,
+   346,
+   400,
+   283079,
+   282892,
+   61244,
+   95631,
+   95555
+  ],
+  "recommendedIds": [
+   10283,
+   236235,
+   81358,
+   33922,
+   39525,
+   71199,
+   1407,
+   114922,
+   4483,
+   4040,
+   64199,
+   206829,
+   73552,
+   46533,
+   294607,
+   113962,
+   262657,
+   219971,
+   849,
+   95670
+  ],
+  "productionCompanies": [
+   "Amazon Studios",
+   "Zaftig Films",
+   "Elephant Pictures"
+  ],
+  "topCast": [
+   "Michael Dorman",
+   "Terry O'Quinn",
+   "Kurtwood Smith",
+   "Michael Chernus",
+   "Kathleen Munroe"
+  ],
+  "topCastDetail": [
+   {
+    "id": 76068,
+    "name": "Michael Dorman",
+    "gender": 2
+   },
+   {
+    "id": 12646,
+    "name": "Terry O'Quinn",
+    "gender": 2
+   },
+   {
+    "id": 2115,
+    "name": "Kurtwood Smith",
+    "gender": 2
+   },
+   {
+    "id": 87070,
+    "name": "Michael Chernus",
+    "gender": 2
+   },
+   {
+    "id": 168610,
+    "name": "Kathleen Munroe",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2015-11-03",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Steven Conrad"
+  ],
+  "status": "Canceled",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 18,
+  "seasonEpisodeCounts": {
+   "1": 10,
+   "2": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2018-11-08",
+   "seasonNumber": 2,
+   "episodeNumber": 8,
+   "name": "Escape From Paris"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video"
+  ],
+  "creatorCredits": [
+   "Steven Conrad",
+   "Glenn Ficarra",
+   "James D. Parriott"
+  ],
+  "title": "Patriot",
+  "year": 2015,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:243343": {
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "overview": "Maria works a mundane and monotonous job in an Asian goods warehouse until one day she sees several boxes of some product that will change her life forever.",
+  "keywords": [
+   "drug dealer",
+   "drugs",
+   "latvia"
+  ],
+  "originalLanguage": "lv",
+  "imdbId": null,
+  "voteAverage": 9.0,
+  "voteCount": 1,
+  "popularity": 0.9972,
+  "posterPath": "/uz9J34cB7G0qWWy2lSXZADQRgmQ.jpg",
+  "similarToIds": [
+   186,
+   95467,
+   130161,
+   130330,
+   900,
+   130209,
+   61068,
+   96231,
+   610,
+   248764,
+   133290,
+   3322,
+   3796,
+   65836,
+   65953,
+   34307,
+   100157,
+   1396,
+   62687,
+   1467
+  ],
+  "recommendedIds": [
+   67773,
+   9867,
+   6005,
+   543,
+   88367,
+   61854,
+   4314,
+   1615,
+   93260,
+   106454,
+   2617,
+   62508,
+   2543,
+   36994,
+   202224,
+   291506,
+   1072,
+   96231,
+   72705,
+   2530
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Toms Harjo",
+   "Telma Izabella Balode",
+   "Di\u0101na Krista Stafecka",
+   "Henrijs Ar\u0101js",
+   "Intars Re\u0161etins"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2893216,
+    "name": "Toms Harjo",
+    "gender": 0
+   },
+   {
+    "id": 2893206,
+    "name": "Telma Izabella Balode",
+    "gender": 1
+   },
+   {
+    "id": 3495678,
+    "name": "Di\u0101na Krista Stafecka",
+    "gender": 0
+   },
+   {
+    "id": 2189224,
+    "name": "Henrijs Ar\u0101js",
+    "gender": 0
+   },
+   {
+    "id": 1719386,
+    "name": "Intars Re\u0161etins",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2024-01-04",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Alberts Viegli\u0146\u0161",
+   "Kristians Alhimionoks"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 10,
+  "seasonEpisodeCounts": {
+   "1": 10
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2024-02-08",
+   "seasonNumber": 1,
+   "episodeNumber": 10,
+   "name": "Episode 10"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Tet TV+"
+  ],
+  "creatorCredits": [
+   "Alberts Viegli\u0146\u0161",
+   "Kristians Alhimionoks"
+  ],
+  "title": "The Product",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:284558": {
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "overview": "Jackie Price has been living a wealthy, luxurious life for the past 20 years after escaping a dangerous past as an international cocaine dealer. But just as life begins to feel a little boring, she discovers that The Seven Demons, a group of the world\u2019s most terrifying hitmen, have been hired to kill her.",
+  "keywords": [
+   "based on novel or book"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt35726020",
+  "voteAverage": 7.023,
+  "voteCount": 43,
+  "popularity": 9.6308,
+  "posterPath": "/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
+  "similarToIds": [
+   289,
+   29574,
+   61158,
+   212818,
+   314924,
+   61245,
+   61246,
+   61290,
+   129576,
+   283073,
+   314830,
+   282890,
+   282892,
+   95624,
+   245528,
+   95555,
+   95556,
+   95558,
+   95486,
+   95487
+  ],
+  "recommendedIds": [
+   225265,
+   95839,
+   228079,
+   239946,
+   130464,
+   156473,
+   138108,
+   10370,
+   241372,
+   308007,
+   249565,
+   64836,
+   155534,
+   217211,
+   86588,
+   197242,
+   292742,
+   71715,
+   219760,
+   70485
+  ],
+  "productionCompanies": [
+   "Steel Springs Pictures",
+   "Fremantle"
+  ],
+  "topCast": [
+   "Catherine Zeta-Jones",
+   "Daniel Ings",
+   "Sidse Babett Knudsen",
+   "Julian Rhind-Tutt",
+   "Raff Law"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1922,
+    "name": "Catherine Zeta-Jones",
+    "gender": 1
+   },
+   {
+    "id": 1131724,
+    "name": "Daniel Ings",
+    "gender": 2
+   },
+   {
+    "id": 32683,
+    "name": "Sidse Babett Knudsen",
+    "gender": 1
+   },
+   {
+    "id": 7031,
+    "name": "Julian Rhind-Tutt",
+    "gender": 2
+   },
+   {
+    "id": 2445313,
+    "name": "Raff Law",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2026-10-02",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Conor Keane"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2026-10-02",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "Wind of Change"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video",
+   "Stan"
+  ],
+  "creatorCredits": [
+   "Conor Keane",
+   "Catherine Zeta-Jones",
+   "Peter Lawson"
+  ],
+  "title": "Kill Jackie",
+  "year": 2026,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:127973": {
+  "genres": [
+   "Drama",
+   "Sci-Fi & Fantasy"
+  ],
+  "overview": "Originally a celestial being guarding the myriad demons of Wangchuan, Chun Yao was mistakenly demoted and became the King of All Demons at Bailing Lake. He is reluctantly joined by the unfortunate Princess Hansheng of the Northern Kingdom, as they embark on a mythical journey to search for the \"Destiny Book\" and evade a \"millennial catastrophe.\"",
+  "keywords": [
+   "time travel",
+   "reincarnation",
+   "royalty",
+   "fate",
+   "historical",
+   "death",
+   "costume drama",
+   "interspecies romance",
+   "xianxia",
+   "web series",
+   "monsters",
+   "romantic fantasy"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": "tt32133627",
+  "voteAverage": 6.1,
+  "voteCount": 7,
+  "popularity": 3.848,
+  "posterPath": "/1xJ2aZHRhns6NgrOqKsqL7jxY8s.jpg",
+  "similarToIds": [
+   131037,
+   214649,
+   214657,
+   247590,
+   1733,
+   247453,
+   284563,
+   284581,
+   284494,
+   1457,
+   284201,
+   316113,
+   214406,
+   97072,
+   97087,
+   62643,
+   97267,
+   214309,
+   214312,
+   97126
+  ],
+  "recommendedIds": [
+   207668,
+   137206,
+   239389,
+   243224,
+   130147,
+   102777,
+   130368,
+   69316,
+   83612,
+   136973,
+   120199,
+   3824,
+   135934,
+   146393,
+   90761,
+   71914,
+   80732,
+   18165,
+   240442,
+   232230
+  ],
+  "productionCompanies": [
+   "MangoTV"
+  ],
+  "topCast": [
+   "Guo Junchen",
+   "Kang Ning",
+   "Wei Tianhao",
+   "Qu Tianrui",
+   "He Meixuan"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1599859,
+    "name": "Guo Junchen",
+    "gender": 2
+   },
+   {
+    "id": 2371441,
+    "name": "Kang Ning",
+    "gender": 1
+   },
+   {
+    "id": 1929156,
+    "name": "Wei Tianhao",
+    "gender": 2
+   },
+   {
+    "id": 3212791,
+    "name": "Qu Tianrui",
+    "gender": 2
+   },
+   {
+    "id": 2349724,
+    "name": "He Meixuan",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2021-08-22",
+  "episodeRunTime": 35,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 32,
+  "seasonEpisodeCounts": {
+   "1": 32
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2021-09-14",
+   "seasonNumber": 1,
+   "episodeNumber": 32,
+   "name": "Episode 32"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Mango TV"
+  ],
+  "creatorCredits": [],
+  "title": "Good and Evil",
+  "year": 2021,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:94536": {
+  "genres": [
+   "Drama",
+   "Action & Adventure"
+  ],
+  "overview": "The Spanish conquistador Hern\u00e1n Cort\u00e9s arrives in the shores of what today is Mexico and faces both local demons and those who have sailed with him.",
+  "keywords": [
+   "historical",
+   "mexica (aztec)",
+   "new world",
+   "historical drama",
+   "16th century",
+   "age of discovery",
+   "based on real person",
+   "cultural transition"
+  ],
+  "originalLanguage": "es",
+  "imdbId": "tt9645942",
+  "voteAverage": 7.9,
+  "voteCount": 197,
+  "popularity": 2.5555,
+  "posterPath": "/opLNC8yfeSWe4Gzt0oGMLCYvLGr.jpg",
+  "similarToIds": [
+   95385,
+   60930,
+   282893,
+   95329,
+   129127,
+   129202,
+   212745,
+   29341,
+   61102,
+   130147,
+   130167,
+   130265,
+   283487,
+   130206,
+   62157,
+   96738,
+   62130,
+   62430,
+   62444,
+   96390
+  ],
+  "recommendedIds": [
+   94154,
+   128032,
+   95439,
+   247174,
+   207333,
+   77341,
+   93716,
+   47665,
+   63333,
+   7458,
+   240459,
+   1401,
+   99799,
+   107085,
+   81146,
+   73117,
+   26777,
+   90795,
+   67335,
+   60699
+  ],
+  "productionCompanies": [
+   "Dopamine",
+   "Studios Azteca",
+   "Onza Entertainment"
+  ],
+  "topCast": [
+   "\u00d3scar Jaenada",
+   "Ishbel Bautista",
+   "Almagro San Miguel",
+   "Jorge Antonio Guerrero",
+   "V\u00edctor Clavijo"
+  ],
+  "topCastDetail": [
+   {
+    "id": 59129,
+    "name": "\u00d3scar Jaenada",
+    "gender": 2
+   },
+   {
+    "id": 2503171,
+    "name": "Ishbel Bautista",
+    "gender": 1
+   },
+   {
+    "id": 2085172,
+    "name": "Almagro San Miguel",
+    "gender": 2
+   },
+   {
+    "id": 2108836,
+    "name": "Jorge Antonio Guerrero",
+    "gender": 2
+   },
+   {
+    "id": 932050,
+    "name": "V\u00edctor Clavijo",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2019-11-21",
+  "episodeRunTime": 48,
+  "createdBy": [
+   "Amaya Muruzabal"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2019-11-21",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "Hernan"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video",
+   "Azteca Uno"
+  ],
+  "creatorCredits": [
+   "Amaya Muruzabal"
+  ],
+  "title": "Hern\u00e1n",
+  "year": 2019,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:211065": {
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "overview": "After 10 years in the US, Hu-young returns to Korea and meets his first love, Hong-ju, at a caf\u00e9 by chance. Just as the window into which Peter Pan flew happened to be Wendy's room. Just as the prince happened to find Cinderella's glass shoes. As if nothing had changed in the past 10 years, Hu-young becomes clumsier only in front of Hong-ju. It\u2019s like going back to the age of 19 when he met his first love, Hong-ju. Hu-young and Hong-ju\u2019s days, which have faded a little, begin to turn into vivid rainbow colors again.",
+  "keywords": [
+   "friendship",
+   "romance",
+   "miniseries",
+   "first love",
+   "office worker",
+   "based on webcomic or webtoon",
+   "youth",
+   "return from abroad"
+  ],
+  "originalLanguage": "ko",
+  "imdbId": "tt32914942",
+  "voteAverage": 8.2,
+  "voteCount": 49,
+  "popularity": 4.468,
+  "posterPath": "/oOitjGRuMycmgMK7QdaHgt82fyF.jpg",
+  "similarToIds": [
+   63951,
+   64124,
+   64127,
+   64061,
+   64072,
+   132753,
+   64000,
+   64012,
+   215962,
+   215967,
+   216003,
+   216012,
+   98793,
+   286069,
+   285872,
+   285965,
+   285981,
+   98971,
+   2619,
+   2634
+  ],
+  "recommendedIds": [
+   259015,
+   154824,
+   108290,
+   66560,
+   289763,
+   61678,
+   93541,
+   93657,
+   233347,
+   197084,
+   314784,
+   199001,
+   296140,
+   200709,
+   105,
+   303745,
+   100883,
+   243316,
+   96162,
+   281005
+  ],
+  "productionCompanies": [
+   "Base Story",
+   "IOK Company",
+   "CJ ENM"
+  ],
+  "topCast": [
+   "Kim So-hyun",
+   "Chae Jong-hyeop",
+   "Yun Ji-on",
+   "Kim Da-som",
+   "Lee Won-jeong"
+  ],
+  "topCastDetail": [
+   {
+    "id": 235731,
+    "name": "Kim So-hyun",
+    "gender": 1
+   },
+   {
+    "id": 2934419,
+    "name": "Chae Jong-hyeop",
+    "gender": 2
+   },
+   {
+    "id": 2169916,
+    "name": "Yun Ji-on",
+    "gender": 2
+   },
+   {
+    "id": 1496599,
+    "name": "Kim Da-som",
+    "gender": 1
+   },
+   {
+    "id": 2870995,
+    "name": "Lee Won-jeong",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2024-07-22",
+  "episodeRunTime": 60,
+  "createdBy": [
+   "Nam Ji-eun",
+   "Song Hyun-wook"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2024-08-13",
+   "seasonNumber": 1,
+   "episodeNumber": 8,
+   "name": "Coincidences and Fate"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "tvN"
+  ],
+  "creatorCredits": [
+   "Nam Ji-eun",
+   "Song Hyun-wook"
+  ],
+  "title": "Serendipity's Embrace",
+  "year": 2024,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "show:1006": {
+  "genres": [
+   "Comedy"
+  ],
+  "overview": "Man About the House is a British sitcom created and written by Brian Cooke and Johnnie Mortimer, and starring Paula Wilcox, Sally Thomsett, Richard O'Sullivan, Brian Murphy, and Yootha Joyce. Six series were broadcast on ITV from 15 August 1973 to 7 April 1976. It was considered daring at the time because it featured a man sharing a London flat with two single women.\n\nSingle roommates Chrissy and Jo search for a third tenant to help pay the rent, they intend on finding another female. But then they encounter Robin Tripp... who's looking for a place to stay.\n\nTwo spin-offs were produced: George and Mildred (1976\u201379) and Robin's Nest (1977\u201381). A film adaptation was released in 1974 and, in 1977, the series was remade for American audiences as Three's Company.",
+  "keywords": [
+   "chef",
+   "sitcom",
+   "flatmates"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0069607",
+  "voteAverage": 7.1,
+  "voteCount": 21,
+  "popularity": 8.284,
+  "posterPath": "/t8xmkAPqC1KbGTXT219dKpsGMRP.jpg",
+  "similarToIds": [
+   61871,
+   61876,
+   246480,
+   981,
+   30527,
+   246394,
+   30482,
+   30488,
+   96570,
+   1100,
+   1108,
+   1115,
+   848,
+   867,
+   868,
+   869,
+   61828,
+   892,
+   903,
+   1020
+  ],
+  "recommendedIds": [
+   2686,
+   1964,
+   5352,
+   2132,
+   40505,
+   1420,
+   634,
+   75,
+   2586,
+   61725,
+   2685,
+   3346,
+   3033,
+   4238,
+   60888,
+   981,
+   2191,
+   1530,
+   62819,
+   31841
+  ],
+  "productionCompanies": [
+   "Thames Television"
+  ],
+  "topCast": [
+   "Paula Wilcox",
+   "Richard O'Sullivan",
+   "Brian Murphy",
+   "Yootha Joyce"
+  ],
+  "topCastDetail": [
+   {
+    "id": 178748,
+    "name": "Paula Wilcox",
+    "gender": 1
+   },
+   {
+    "id": 173020,
+    "name": "Richard O'Sullivan",
+    "gender": 2
+   },
+   {
+    "id": 124513,
+    "name": "Brian Murphy",
+    "gender": 2
+   },
+   {
+    "id": 25641,
+    "name": "Yootha Joyce",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "1973-08-15",
+  "episodeRunTime": 30,
+  "createdBy": [
+   "Brian Cooke",
+   "Johnnie Mortimer"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 6,
+  "numberOfEpisodes": 39,
+  "seasonEpisodeCounts": {
+   "1": 7,
+   "2": 6,
+   "3": 7,
+   "4": 6,
+   "5": 6,
+   "6": 7
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1976-04-07",
+   "seasonNumber": 6,
+   "episodeNumber": 7,
+   "name": "Another Bride, Another Groom"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "ITV1"
+  ],
+  "creatorCredits": [
+   "Brian Cooke",
+   "Johnnie Mortimer",
+   "Philip Jones"
+  ],
+  "title": "Man About the House",
+  "year": 1973,
+  "type": "show",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:1286656": {
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+  "keywords": [
+   "philadelphia, pennsylvania",
+   "sports",
+   "boxer",
+   "biography",
+   "rags to riches",
+   "based on true story",
+   "hollywood",
+   "docudrama",
+   "filmmaking",
+   "based on movie",
+   "inspiring",
+   "determination",
+   "acting",
+   "boxing",
+   "meta cinema"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt11995650",
+  "voteAverage": 8.117,
+  "voteCount": 235,
+  "popularity": 96.2025,
+  "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+  "similarToIds": [
+   462477,
+   3133,
+   3291,
+   3293,
+   3083,
+   3084,
+   3087,
+   1054215,
+   1054224,
+   3478,
+   651907,
+   273284,
+   462824,
+   3525,
+   3526,
+   3580,
+   1054466,
+   3558,
+   652097,
+   463158
+  ],
+  "recommendedIds": [
+   1078581,
+   10400,
+   878361,
+   610219,
+   677179,
+   10423,
+   25918,
+   13074,
+   59440,
+   798612,
+   18684,
+   1246,
+   649394,
+   589612,
+   614560,
+   262958,
+   753336,
+   408266,
+   44691,
+   16993
+  ],
+  "productionCompanies": [
+   "Eden Rock Media",
+   "Baha Productions",
+   "Fireside Films"
+  ],
+  "topCast": [
+   "Anthony Ippolito",
+   "AnnaSophia Robb",
+   "P.J. Byrne",
+   "Toby Kebbell",
+   "Jay Duplass"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1496755,
+    "name": "Anthony Ippolito",
+    "gender": 2
+   },
+   {
+    "id": 1285,
+    "name": "AnnaSophia Robb",
+    "gender": 1
+   },
+   {
+    "id": 1211946,
+    "name": "P.J. Byrne",
+    "gender": 2
+   },
+   {
+    "id": 20286,
+    "name": "Toby Kebbell",
+    "gender": 2
+   },
+   {
+    "id": 45405,
+    "name": "Jay Duplass",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2026-11-06",
+  "runtime": 128,
+  "director": "Peter Farrelly",
+  "directors": [
+   "Peter Farrelly"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Peter Farrelly",
+   "Toby Emmerich",
+   "Christian Baha"
+  ],
+  "title": "I Play Rocky",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:1170608": {
+  "genres": [
+   "Science Fiction",
+   "Adventure"
+  ],
+  "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+  "keywords": [
+   "based on novel or book",
+   "religious war",
+   "sequel",
+   "space",
+   "planet",
+   "desert",
+   "space opera",
+   "space adventure",
+   "messianic",
+   "political conspiracy"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt31378509",
+  "voteAverage": 7.4,
+  "voteCount": 391,
+  "popularity": 414.7741,
+  "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+  "similarToIds": [
+   3124,
+   3127,
+   3145,
+   3146,
+   3166,
+   3074,
+   3076,
+   3077,
+   3090,
+   3509,
+   3513,
+   3590,
+   3598,
+   3786,
+   3684,
+   3687,
+   3688,
+   1451142,
+   2154,
+   2265
+  ],
+  "recommendedIds": [
+   693134,
+   188927,
+   934632,
+   348350,
+   181812,
+   438631,
+   330459,
+   80274,
+   848326,
+   339964,
+   54138,
+   262504,
+   1895,
+   559581,
+   13475,
+   1300968,
+   101299,
+   1892,
+   412656,
+   131634
+  ],
+  "productionCompanies": [
+   "Legendary Pictures",
+   "Image Nation Studios"
+  ],
+  "topCast": [
+   "Timoth\u00e9e Chalamet",
+   "Zendaya",
+   "Jason Momoa",
+   "Florence Pugh",
+   "Rebecca Ferguson"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1190668,
+    "name": "Timoth\u00e9e Chalamet",
+    "gender": 2
+   },
+   {
+    "id": 505710,
+    "name": "Zendaya",
+    "gender": 1
+   },
+   {
+    "id": 117642,
+    "name": "Jason Momoa",
+    "gender": 2
+   },
+   {
+    "id": 1373737,
+    "name": "Florence Pugh",
+    "gender": 1
+   },
+   {
+    "id": 933238,
+    "name": "Rebecca Ferguson",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-12-15",
+  "runtime": 151,
+  "director": "Denis Villeneuve",
+  "directors": [
+   "Denis Villeneuve"
+  ],
+  "belongsToCollection": {
+   "id": 726871,
+   "name": "Dune Collection"
+  },
+  "creatorCredits": [
+   "Denis Villeneuve",
+   "Richard P. Rubinstein",
+   "Tanya Lapointe"
+  ],
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:1496696": {
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there\u2019s a catch.",
+  "keywords": [
+   "sperm",
+   "rape",
+   "manipulation",
+   "survival",
+   "infertility",
+   "psychological thriller",
+   "dog",
+   "held captive",
+   "captive",
+   "survival horror",
+   "trapped in a house",
+   "psychological",
+   "independent film",
+   "body horror",
+   "pregnant"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt9213874",
+  "voteAverage": 7.069,
+  "voteCount": 160,
+  "popularity": 16.8239,
+  "posterPath": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+  "similarToIds": [
+   1244244,
+   1642985,
+   1446820,
+   1446879,
+   334394,
+   1314809,
+   1315303,
+   1314122,
+   1314233,
+   1314225,
+   1314377,
+   1315739,
+   334999,
+   1519748,
+   338293,
+   335866,
+   1316408,
+   1315992,
+   1315946,
+   336288
+  ],
+  "recommendedIds": [
+   70199,
+   1426297,
+   1339713,
+   930600,
+   1251717,
+   18775,
+   1317088,
+   840705,
+   1130276,
+   1212742,
+   23629,
+   1162858,
+   1083968,
+   807356,
+   411143,
+   37707,
+   571384,
+   1104771,
+   24740,
+   14397
+  ],
+  "productionCompanies": [
+   "Rabbits Black",
+   "Hadron Films",
+   "Mitchell & Start Films"
+  ],
+  "topCast": [
+   "Daniel Doheny",
+   "Dot-Marie Jones",
+   "Maddie Phillips",
+   "Tanaya Beatty",
+   "Lillian Doucet-Roche"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1885228,
+    "name": "Daniel Doheny",
+    "gender": 2
+   },
+   {
+    "id": 1219312,
+    "name": "Dot-Marie Jones",
+    "gender": 1
+   },
+   {
+    "id": 1475808,
+    "name": "Maddie Phillips",
+    "gender": 1
+   },
+   {
+    "id": 1301092,
+    "name": "Tanaya Beatty",
+    "gender": 1
+   },
+   {
+    "id": 1988801,
+    "name": "Lillian Doucet-Roche",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-10-28",
+  "runtime": 97,
+  "director": "Alex Goyette",
+  "directors": [
+   "Alex Goyette"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Alex Goyette",
+   "Chris Wilkinson",
+   "Dylan Playfair"
+  ],
+  "title": "Breeder",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:13222": {
+  "genres": [
+   "Documentary",
+   "Music"
+  ],
+  "overview": "This 2005 documentary film chronicles the life of Daniel Johnston, a manic-depressive genius singer/songwriter/artist, from childhood up to the present, with an emphasis on his mental illness and how it manifested itself in demonic self-obsession.",
+  "keywords": [
+   "west virginia",
+   "infatuation",
+   "character study",
+   "music documentary"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0436231",
+  "voteAverage": 7.679,
+  "voteCount": 151,
+  "popularity": 1.0968,
+  "posterPath": "/7c5FUlodgZl52tMlpw2G64kqttt.jpg",
+  "similarToIds": [
+   41856,
+   41363,
+   41617,
+   1286929,
+   1488207,
+   890228,
+   41219,
+   1053434,
+   1249230,
+   1647200,
+   1055378,
+   16018,
+   1068035,
+   663807,
+   1658465,
+   1658728,
+   1447389,
+   1245590,
+   459210,
+   1643232
+  ],
+  "recommendedIds": [
+   1642859,
+   1171861,
+   1076708,
+   1031774,
+   412924,
+   193524,
+   653567,
+   13963,
+   957457,
+   137285,
+   79201,
+   22984,
+   1400784,
+   42482,
+   97610,
+   1226841,
+   668800,
+   15675,
+   53344,
+   240629
+  ],
+  "productionCompanies": [
+   "Complex Corporation",
+   "This is that"
+  ],
+  "topCast": [
+   "Daniel Johnston",
+   "Bill Johnston",
+   "Margie Johnston",
+   "Mabel Johnston",
+   "Jeff Tartakov"
+  ],
+  "topCastDetail": [
+   {
+    "id": 74294,
+    "name": "Daniel Johnston",
+    "gender": 2
+   },
+   {
+    "id": 2484317,
+    "name": "Bill Johnston",
+    "gender": 0
+   },
+   {
+    "id": 2484319,
+    "name": "Margie Johnston",
+    "gender": 0
+   },
+   {
+    "id": 2484318,
+    "name": "Mabel Johnston",
+    "gender": 0
+   },
+   {
+    "id": 2484326,
+    "name": "Jeff Tartakov",
+    "gender": 0
+   }
+  ],
+  "releaseDate": "2006-03-31",
+  "runtime": 110,
+  "director": "Jeff Feuerzeig",
+  "directors": [
+   "Jeff Feuerzeig"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Jeff Feuerzeig",
+   "Henry S. Rosenthal",
+   "Ted Hope"
+  ],
+  "title": "The Devil and Daniel Johnston",
+  "year": 2006,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:597208": {
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller",
+   "Horror"
+  ],
+  "overview": "An ambitious carnival man with a talent for manipulating people with a few well-chosen words hooks up with a female psychologist who is even more dangerous than he is.",
+  "keywords": [
+   "infidelity",
+   "based on novel or book",
+   "love triangle",
+   "tarot cards",
+   "mentor",
+   "hustler",
+   "lie",
+   "supernatural",
+   "carnival",
+   "con artist",
+   "murder",
+   "fugitive",
+   "alcoholic",
+   "grifter",
+   "s\u00e9ance"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt7740496",
+  "voteAverage": 6.937,
+  "voteCount": 3605,
+  "popularity": 5.8725,
+  "posterPath": "/vfn1feL0V9HNSXuLLpaxAW8O6LO.jpg",
+  "similarToIds": [
+   272140,
+   1955,
+   1962,
+   1964,
+   1646710,
+   2013,
+   2015,
+   2017,
+   2030,
+   2034,
+   1933,
+   1937,
+   1938,
+   1939,
+   1941,
+   1942,
+   1944,
+   1949,
+   2043,
+   2045
+  ],
+  "recommendedIds": [
+   345,
+   1215918,
+   11033,
+   884,
+   805,
+   26719,
+   524,
+   16083,
+   317744,
+   235271,
+   18129,
+   451964,
+   33408,
+   10337,
+   20637,
+   31583,
+   12994,
+   619979,
+   16056,
+   3594
+  ],
+  "productionCompanies": [
+   "Searchlight Pictures",
+   "Double Dare You"
+  ],
+  "topCast": [
+   "Bradley Cooper",
+   "Cate Blanchett",
+   "Toni Collette",
+   "Willem Dafoe",
+   "Richard Jenkins"
+  ],
+  "topCastDetail": [
+   {
+    "id": 51329,
+    "name": "Bradley Cooper",
+    "gender": 2
+   },
+   {
+    "id": 112,
+    "name": "Cate Blanchett",
+    "gender": 1
+   },
+   {
+    "id": 3051,
+    "name": "Toni Collette",
+    "gender": 1
+   },
+   {
+    "id": 5293,
+    "name": "Willem Dafoe",
+    "gender": 2
+   },
+   {
+    "id": 28633,
+    "name": "Richard Jenkins",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2021-12-02",
+  "runtime": 151,
+  "director": "Guillermo del Toro",
+  "directors": [
+   "Guillermo del Toro"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Guillermo del Toro",
+   "Bradley Cooper",
+   "J. Miles Dale"
+  ],
+  "title": "Nightmare Alley",
+  "year": 2021,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:5708": {
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "overview": "The story of Joy Division\u2019s lead singer Ian Curtis, from his schoolboy days in 1973 to his suicide on the eve of the band's first American tour in 1980.",
+  "keywords": [
+   "suicide",
+   "new love",
+   "rock 'n' roll",
+   "wife",
+   "epilepsy",
+   "medicine",
+   "punk rock",
+   "recording contract",
+   "record producer",
+   "record label",
+   "black and white",
+   "extramarital affair",
+   "joy division",
+   "tragic"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0421082",
+  "voteAverage": 7.496,
+  "voteCount": 1004,
+  "popularity": 2.0425,
+  "posterPath": "/jOJiaOhwrDdwqTRZvZOhbndqHGp.jpg",
+  "similarToIds": [
+   1861,
+   1862,
+   461720,
+   1955,
+   1962,
+   1965,
+   2014,
+   1939,
+   1940,
+   2054,
+   2060,
+   4928,
+   653748,
+   464301,
+   5001,
+   274722,
+   274747,
+   464355,
+   464376,
+   653909
+  ],
+  "recommendedIds": [
+   799766,
+   547017,
+   844547,
+   241,
+   28054,
+   39269,
+   36950,
+   24679,
+   25005,
+   75861,
+   14299,
+   15392,
+   18190,
+   12271,
+   22473,
+   10537,
+   14882,
+   176241,
+   130593,
+   339405
+  ],
+  "productionCompanies": [
+   "NorthSee",
+   "EM Media",
+   "3 Dogs & a Pony"
+  ],
+  "topCast": [
+   "Sam Riley",
+   "Samantha Morton",
+   "Alexandra Maria Lara",
+   "Joe Anderson",
+   "Toby Kebbell"
+  ],
+  "topCastDetail": [
+   {
+    "id": 32987,
+    "name": "Sam Riley",
+    "gender": 2
+   },
+   {
+    "id": 2206,
+    "name": "Samantha Morton",
+    "gender": 1
+   },
+   {
+    "id": 5644,
+    "name": "Alexandra Maria Lara",
+    "gender": 1
+   },
+   {
+    "id": 29234,
+    "name": "Joe Anderson",
+    "gender": 2
+   },
+   {
+    "id": 20286,
+    "name": "Toby Kebbell",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2007-09-12",
+  "runtime": 122,
+  "director": "Anton Corbijn",
+  "directors": [
+   "Anton Corbijn"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Anton Corbijn",
+   "Orian Williams",
+   "Iain Canning"
+  ],
+  "title": "Control",
+  "year": 2007,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
+ },
+ "movie:214756": {
+  "genres": [
+   "Comedy",
+   "Fantasy"
+  ],
+  "overview": "Newlywed couple Ted and Tami-Lynn want to have a baby, but in order to qualify to be a parent, Ted will have to prove he's a person in a court of law.",
+  "keywords": [
+   "sperm bank",
+   "sequel",
+   "lawyer",
+   "buddy",
+   "courthouse",
+   "teddy bear",
+   "aftercreditsstinger",
+   "toy comes to life",
+   "hilarious",
+   "high concept comedy"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt2637276",
+  "voteAverage": 6.327,
+  "voteCount": 8345,
+  "popularity": 11.1875,
+  "posterPath": "/38C91I7Xft0gyY7BITm8i4yvuRb.jpg",
+  "similarToIds": [
+   850920,
+   3073,
+   3082,
+   3688,
+   4247,
+   4248,
+   4256,
+   4257,
+   4258,
+   1451567,
+   3933,
+   273477,
+   1452090,
+   14444,
+   14628,
+   1260678,
+   662234,
+   14128,
+   14293,
+   14367
+  ],
+  "recommendedIds": [
+   72105,
+   187017,
+   71552,
+   862551,
+   24109,
+   573435,
+   9932,
+   89492,
+   9285,
+   13612,
+   28339,
+   50022,
+   343668,
+   828900,
+   1013860,
+   13158,
+   188161,
+   208134,
+   522931,
+   1449400
+  ],
+  "productionCompanies": [
+   "Smart Entertainment",
+   "Universal Pictures",
+   "Fuzzy Door Productions"
+  ],
+  "topCast": [
+   "Mark Wahlberg",
+   "Seth MacFarlane",
+   "Amanda Seyfried",
+   "Jessica Barth",
+   "Giovanni Ribisi"
+  ],
+  "topCastDetail": [
+   {
+    "id": 13240,
+    "name": "Mark Wahlberg",
+    "gender": 2
+   },
+   {
+    "id": 52139,
+    "name": "Seth MacFarlane",
+    "gender": 2
+   },
+   {
+    "id": 71070,
+    "name": "Amanda Seyfried",
+    "gender": 1
+   },
+   {
+    "id": 207150,
+    "name": "Jessica Barth",
+    "gender": 1
+   },
+   {
+    "id": 1771,
+    "name": "Giovanni Ribisi",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2015-06-25",
+  "runtime": 115,
+  "director": "Seth MacFarlane",
+  "directors": [
+   "Seth MacFarlane"
+  ],
+  "belongsToCollection": {
+   "id": 266672,
+   "name": "Ted Collection"
+  },
+  "creatorCredits": [
+   "Seth MacFarlane",
+   "Jason Clark",
+   "John Jacobs"
+  ],
+  "title": "Ted 2",
+  "year": 2015,
+  "type": "movie",
+  "fetchedAt": "2026-12-20"
  }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T12:19:20.129Z",
-    "count": 493,
+    "generatedAt": "2026-12-20T15:30:08.342Z",
+    "count": 494,
     "capPerType": 200
   },
   "titles": [
@@ -4291,16 +4291,6 @@
       "source": "family-watch-list"
     },
     {
-      "type": "show",
-      "titleKey": "show:253321",
-      "ids": {
-        "tmdb": 253321
-      },
-      "title": null,
-      "year": null,
-      "source": "bill-manual"
-    },
-    {
       "type": "movie",
       "titleKey": "movie:387426",
       "ids": {
@@ -4320,17 +4310,6 @@
       "year": 2024,
       "source": "genre-explore",
       "discoveredVia": "Crime"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:51876",
-      "ids": {
-        "tmdb": 51876
-      },
-      "title": "Limitless",
-      "year": 2011,
-      "source": "genre-explore",
-      "discoveredVia": "Mystery"
     },
     {
       "type": "movie",
@@ -4608,17 +4587,6 @@
       "year": 2024,
       "source": "genre-explore",
       "discoveredVia": "War"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:843527",
-      "ids": {
-        "tmdb": 843527
-      },
-      "title": "The Idea of You",
-      "year": 2024,
-      "source": "genre-explore",
-      "discoveredVia": "Music"
     },
     {
       "type": "show",
@@ -4931,16 +4899,6 @@
       "source": "streaming-top10"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:941019",
-      "ids": {
-        "tmdb": 941019
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 5
-    },
-    {
       "type": "show",
       "titleKey": "show:116174",
       "ids": {
@@ -5004,17 +4962,6 @@
       "year": 2017,
       "source": "book-theme-explore",
       "discoveredVia": "book-theme:legal"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:938150",
-      "ids": {
-        "tmdb": 938150
-      },
-      "title": "Wardriver",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Thriller"
     },
     {
       "type": "show",
@@ -5146,14 +5093,76 @@
     },
     {
       "type": "movie",
-      "titleKey": "movie:1308767",
+      "titleKey": "movie:1717",
       "ids": {
-        "tmdb": 1308767
+        "tmdb": 1717
       },
-      "title": "Young Washington",
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:836009",
+      "ids": {
+        "tmdb": 836009
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "show",
+      "titleKey": "show:64396",
+      "ids": {
+        "tmdb": 64396
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "show",
+      "titleKey": "show:284558",
+      "ids": {
+        "tmdb": 284558
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1286656",
+      "ids": {
+        "tmdb": 1286656
+      },
+      "title": "I Play Rocky",
       "year": 2026,
       "source": "genre-explore",
-      "discoveredVia": "War"
+      "discoveredVia": "Drama"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1170608",
+      "ids": {
+        "tmdb": 1170608
+      },
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Science Fiction"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:214756",
+      "ids": {
+        "tmdb": 214756
+      },
+      "title": "Ted 2",
+      "year": 2015,
+      "source": "book-theme-explore",
+      "discoveredVia": "book-theme:legal"
     }
   ]
 }
