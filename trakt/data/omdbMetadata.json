@@ -41488,5 +41488,131 @@
   "director": "Davis Guggenheim",
   "rated": "PG",
   "fetchedAt": "2026-12-20"
+ },
+ "movie:1717": {
+  "rottenTomatoes": null,
+  "metacritic": 37,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 4,
+   "raw": "2 wins & 4 nominations total"
+  },
+  "imdbRating": 6.1,
+  "imdbVotes": 26812,
+  "director": "Steven Zaillian",
+  "rated": "PG-13",
+  "fetchedAt": "2026-12-21"
+ },
+ "movie:836009": {
+  "rottenTomatoes": 57,
+  "metacritic": 49,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 4,
+   "raw": "1 win & 4 nominations total"
+  },
+  "imdbRating": 6.5,
+  "imdbVotes": 32335,
+  "director": "Peter Flinth",
+  "rated": "TV-MA",
+  "fetchedAt": "2026-12-21"
+ },
+ "show:64396": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 1,
+   "raw": "1 nomination total"
+  },
+  "imdbRating": 8.2,
+  "imdbVotes": 21997,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-12-21"
+ },
+ "show:284558": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-12-21"
+ },
+ "movie:1286656": {
+  "rottenTomatoes": 88,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": "Peter Farrelly",
+  "rated": null,
+  "fetchedAt": "2026-12-21"
+ },
+ "movie:1170608": {
+  "rottenTomatoes": null,
+  "metacritic": 67,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 6,
+   "totalNominations": 65,
+   "raw": "6 wins & 65 nominations total"
+  },
+  "imdbRating": 7.9,
+  "imdbVotes": 38662,
+  "director": "Denis Villeneuve",
+  "rated": "PG-13",
+  "fetchedAt": "2026-12-21"
+ },
+ "movie:214756": {
+  "rottenTomatoes": 44,
+  "metacritic": 48,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 4,
+   "totalNominations": 4,
+   "raw": "4 wins & 4 nominations total"
+  },
+  "imdbRating": 6.3,
+  "imdbVotes": 266537,
+  "director": "Seth MacFarlane",
+  "rated": "R",
+  "fetchedAt": "2026-12-21"
  }
 }
