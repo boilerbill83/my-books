@@ -79,7 +79,8 @@
   "lastPremiereSent": "2026-11-12"
  },
  "show:254630": {
-  "lastPremiereSent": "2026-11-12"
+  "lastPremiereSent": "2026-11-12",
+  "lastFinaleWarnSent": "2026-12-22"
  },
  "show:336199": {
   "lastPremiereSent": "2026-11-16",
@@ -101,5 +102,8 @@
  },
  "show:153312": {
   "lastFinaleWarnSent": "2026-12-16"
+ },
+ "show:292741": {
+  "lastFinaleWarnSent": "2026-12-22"
  }
 }
