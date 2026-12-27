@@ -594748,5 +594748,3641 @@
   "year": 2015,
   "type": "movie",
   "fetchedAt": "2026-12-20"
+ },
+ "movie:1694": {
+  "genres": [
+   "Science Fiction",
+   "Comedy",
+   "Horror"
+  ],
+  "overview": "Conducting clandestine experiments within the morgue at Miskatonic University, scientist Herbert West reveals to a fellow graduate student his groundbreaking work concerning the re-animation of fresh corpses.",
+  "keywords": [
+   "experiment",
+   "insanity",
+   "overdose",
+   "halloween",
+   "black humor",
+   "mad scientist",
+   "decapitation",
+   "reanimation",
+   "laboratory",
+   "severed head",
+   "hospital",
+   "zombie",
+   "intestines",
+   "death",
+   "black cat"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0089885",
+  "voteAverage": 7.073,
+  "voteCount": 1795,
+  "popularity": 2.5415,
+  "posterPath": "/7FYhY70LTumoFfQgTI8TK0UDdsF.jpg",
+  "similarToIds": [
+   4923,
+   4944,
+   4951,
+   4952,
+   4961,
+   4965,
+   4970,
+   4972,
+   4977,
+   4987,
+   5172,
+   5336,
+   464876,
+   464880,
+   464903,
+   1252989,
+   274748,
+   4543,
+   1652009,
+   4798
+  ],
+  "recommendedIds": [
+   15762,
+   18111,
+   48660,
+   763,
+   17212,
+   66489,
+   30694,
+   8843,
+   13190,
+   11347,
+   435615,
+   895744,
+   23202,
+   923,
+   323373,
+   576004,
+   608654,
+   10331,
+   604578,
+   10070
+  ],
+  "productionCompanies": [
+   "Empire Pictures"
+  ],
+  "topCast": [
+   "Jeffrey Combs",
+   "Bruce Abbott",
+   "Barbara Crampton",
+   "David Gale",
+   "Robert Sampson"
+  ],
+  "topCastDetail": [
+   {
+    "id": 27993,
+    "name": "Jeffrey Combs",
+    "gender": 2
+   },
+   {
+    "id": 27994,
+    "name": "Bruce Abbott",
+    "gender": 2
+   },
+   {
+    "id": 27995,
+    "name": "Barbara Crampton",
+    "gender": 1
+   },
+   {
+    "id": 27996,
+    "name": "David Gale",
+    "gender": 2
+   },
+   {
+    "id": 22048,
+    "name": "Robert Sampson",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1985-10-18",
+  "runtime": 86,
+  "director": "Stuart Gordon",
+  "directors": [
+   "Stuart Gordon"
+  ],
+  "belongsToCollection": {
+   "id": 98036,
+   "name": "Re-Animator Collection"
+  },
+  "creatorCredits": [
+   "Stuart Gordon",
+   "Brian Yuzna",
+   "Michael Avery"
+  ],
+  "title": "Re-Animator",
+  "year": 1985,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:1624767": {
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Drama"
+  ],
+  "overview": "In 2087, Ayla escapes reality by living inside cyberspace. When a government AI summons her to Istanbul to identify a dead man, her journey turns into a confrontation with memory, reality, and the truth of her own existence.  Set in 2087, in a future where a lifetime can be compressed into seconds through technology, Once Upon a Time in Cyberspace tells the story of a woman trying to escape reality and a task that forces her to travel from Izmir to Istanbul. The film explores the pain of being the one left behind\u2014losing people, places, and moments, and continuing to live within memories.",
+  "keywords": [
+   "dystopia",
+   "female protagonist",
+   "cyberpunk",
+   "cyberspace",
+   "istanbul"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt39214981",
+  "voteAverage": 0.0,
+  "voteCount": 0,
+  "popularity": 0.2223,
+  "posterPath": "/4aIb9dpyIzUSbB02YDbqtH3nW1y.jpg",
+  "similarToIds": [
+   4923,
+   853911,
+   1252682,
+   1456058,
+   5491,
+   1057871,
+   5546,
+   5548,
+   5549,
+   5550,
+   1253101,
+   654074,
+   4917,
+   464768,
+   12607,
+   472920,
+   12088,
+   472707,
+   1464377,
+   282659
+  ],
+  "recommendedIds": [
+   157834,
+   475946,
+   976720,
+   472027,
+   152795,
+   123025,
+   16225,
+   9081,
+   55931,
+   1121575,
+   487242,
+   3509,
+   13856,
+   491854,
+   78,
+   83542,
+   11827,
+   335984,
+   308457,
+   637663
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Autumn Holley",
+   "\u015eebnem \u00c7akalo\u011fullar\u0131",
+   "Erhan Atasoy",
+   "Serhat Sancaktar",
+   "Ferhat Biricik"
+  ],
+  "topCastDetail": [
+   {
+    "id": 5969575,
+    "name": "Autumn Holley",
+    "gender": 0
+   },
+   {
+    "id": 5969576,
+    "name": "\u015eebnem \u00c7akalo\u011fullar\u0131",
+    "gender": 0
+   },
+   {
+    "id": 5969577,
+    "name": "Erhan Atasoy",
+    "gender": 2
+   },
+   {
+    "id": 5969578,
+    "name": "Serhat Sancaktar",
+    "gender": 0
+   },
+   {
+    "id": 5969568,
+    "name": "Ferhat Biricik",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2026-01-05",
+  "runtime": 14,
+  "director": "Ferhat Biricik",
+  "directors": [
+   "Ferhat Biricik"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Ferhat Biricik"
+  ],
+  "title": "Once Upon a Time in Cyberspace",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:11665": {
+  "genres": [
+   "Action",
+   "Comedy",
+   "Thriller"
+  ],
+  "overview": "When members of the nefarious crime syndicate KAOS attack the U.S. spy agency Control and the identities of secret agents are compromised, the Chief has to promote hapless but eager analyst Maxwell Smart to field agent. He is partnered with veteran and capable Agent 99, the only spy whose cover remains intact. Can they work together to thwart the evil world-domination plans of KAOS and its crafty operative?",
+  "keywords": [
+   "dancing",
+   "mission",
+   "usa president",
+   "washington dc, usa",
+   "airplane",
+   "undercover agent",
+   "spy",
+   "sarcasm",
+   "bakery",
+   "los angeles, california",
+   "terrorism",
+   "secret service",
+   "government agent",
+   "weight loss",
+   "secret headquarters"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0425061",
+  "voteAverage": 6.217,
+  "voteCount": 4132,
+  "popularity": 6.9268,
+  "posterPath": "/sZUjbtUS8qxXp4mj90evnqPJqX7.jpg",
+  "similarToIds": [
+   6968,
+   6845,
+   6883,
+   1254413,
+   7290,
+   7299,
+   7304,
+   7327,
+   8224,
+   8387,
+   8393,
+   467952,
+   8337,
+   8656,
+   276846,
+   8051,
+   1254803,
+   8202,
+   8512,
+   8546
+  ],
+  "recommendedIds": [
+   203801,
+   592834,
+   4327,
+   12277,
+   39514,
+   21779,
+   9486,
+   23172,
+   954,
+   27590,
+   1148365,
+   993710,
+   37834,
+   1647,
+   956,
+   47354,
+   9595,
+   257088,
+   56292,
+   97020
+  ],
+  "productionCompanies": [
+   "Mosaic Media Group",
+   "Mad Chance",
+   "Callahan Filmworks"
+  ],
+  "topCast": [
+   "Steve Carell",
+   "Anne Hathaway",
+   "Dwayne Johnson",
+   "Alan Arkin",
+   "Terence Stamp"
+  ],
+  "topCastDetail": [
+   {
+    "id": 4495,
+    "name": "Steve Carell",
+    "gender": 2
+   },
+   {
+    "id": 1813,
+    "name": "Anne Hathaway",
+    "gender": 1
+   },
+   {
+    "id": 18918,
+    "name": "Dwayne Johnson",
+    "gender": 2
+   },
+   {
+    "id": 1903,
+    "name": "Alan Arkin",
+    "gender": 2
+   },
+   {
+    "id": 28641,
+    "name": "Terence Stamp",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2008-06-19",
+  "runtime": 110,
+  "director": "Peter Segal",
+  "directors": [
+   "Peter Segal"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Peter Segal",
+   "Michael Ewing",
+   "Alex Gartner"
+  ],
+  "title": "Get Smart",
+  "year": 2008,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:834404": {
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy",
+   "Science Fiction"
+  ],
+  "overview": "The Teen Titans are visited by the Nerdlucks, the Space Jam villains who tried to capture Michael Jordan and the Looney Tunes. Astonished to discover his fellow Titans have never seen Space Jam, Cyborg organizes an exclusive watch party.",
+  "keywords": [
+   "based on comic",
+   "sequel",
+   "based on movie",
+   "based on tv series"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt14851194",
+  "voteAverage": 6.147,
+  "voteCount": 259,
+  "popularity": 1.7094,
+  "posterPath": "/xBOipwFIZS2uLk0FwmKpysCx4HD.jpg",
+  "similarToIds": [
+   7737,
+   1653362,
+   7341,
+   8069,
+   8077,
+   8078,
+   1254621,
+   1059776,
+   467537,
+   467248,
+   276683,
+   6499,
+   1059377,
+   467169,
+   18086,
+   18095,
+   18111,
+   18269,
+   18360,
+   1073813
+  ],
+  "recommendedIds": [
+   556901,
+   284019,
+   284274,
+   913205,
+   439058,
+   484862,
+   1506560,
+   1359227,
+   581997,
+   151535,
+   324849,
+   400160,
+   65215,
+   765172,
+   230896,
+   897192,
+   287757,
+   20694,
+   21316,
+   308531
+  ],
+  "productionCompanies": [
+   "Warner Bros. Animation",
+   "DC"
+  ],
+  "topCast": [
+   "Greg Cipes",
+   "Scott Menville",
+   "Khary Payton",
+   "Tara Strong",
+   "Hynden Walch"
+  ],
+  "topCastDetail": [
+   {
+    "id": 60227,
+    "name": "Greg Cipes",
+    "gender": 2
+   },
+   {
+    "id": 113916,
+    "name": "Scott Menville",
+    "gender": 2
+   },
+   {
+    "id": 65640,
+    "name": "Khary Payton",
+    "gender": 2
+   },
+   {
+    "id": 15762,
+    "name": "Tara Strong",
+    "gender": 1
+   },
+   {
+    "id": 113919,
+    "name": "Hynden Walch",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2021-06-20",
+  "runtime": 83,
+  "director": "Peter Rida Michail",
+  "directors": [
+   "Peter Rida Michail"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Peter Rida Michail",
+   "Peggy Regan"
+  ],
+  "title": "Teen Titans Go! See Space Jam",
+  "year": 2021,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:458423": {
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "overview": "Five years after meeting her three fathers, Sophie Sheridan prepares to open her mother\u2019s hotel. In 1979, young Donna Sheridan meets the men who each could be Sophie\u2019s biological father.",
+  "keywords": [
+   "greece",
+   "musical",
+   "romcom",
+   "sequel",
+   "greek island",
+   "aftercreditsstinger",
+   "estranged mother",
+   "long lost love",
+   "jukebox musical",
+   "estranged grandparent",
+   "abba",
+   "celebratory",
+   "joyful",
+   "vibrant"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt6911608",
+  "voteAverage": 7.059,
+  "voteCount": 3696,
+  "popularity": 5.7686,
+  "posterPath": "/aWicerX4Y7n7tUwRAVHsVcBBpj2.jpg",
+  "similarToIds": [
+   863,
+   1648133,
+   928,
+   933,
+   950,
+   461928,
+   1544,
+   1548,
+   1560,
+   906,
+   909,
+   920,
+   927,
+   870,
+   872,
+   461891,
+   1423,
+   1267,
+   1268,
+   1269
+  ],
+  "recommendedIds": [
+   11631,
+   1001811,
+   302688,
+   13649,
+   11247,
+   12530,
+   23049,
+   18228,
+   1291335,
+   1241982,
+   12242,
+   325189,
+   419680,
+   184098,
+   446893,
+   1400336,
+   425001,
+   11424,
+   16119,
+   454458
+  ],
+  "productionCompanies": [
+   "Littlestar",
+   "Playtone",
+   "Universal Pictures"
+  ],
+  "topCast": [
+   "Amanda Seyfried",
+   "Lily James",
+   "Pierce Brosnan",
+   "Colin Firth",
+   "Stellan Skarsg\u00e5rd"
+  ],
+  "topCastDetail": [
+   {
+    "id": 71070,
+    "name": "Amanda Seyfried",
+    "gender": 1
+   },
+   {
+    "id": 1016168,
+    "name": "Lily James",
+    "gender": 1
+   },
+   {
+    "id": 517,
+    "name": "Pierce Brosnan",
+    "gender": 2
+   },
+   {
+    "id": 5472,
+    "name": "Colin Firth",
+    "gender": 2
+   },
+   {
+    "id": 1640,
+    "name": "Stellan Skarsg\u00e5rd",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2018-07-18",
+  "runtime": 114,
+  "director": "Ol Parker",
+  "directors": [
+   "Ol Parker"
+  ],
+  "belongsToCollection": {
+   "id": 458558,
+   "name": "Mamma Mia! Collection"
+  },
+  "creatorCredits": [
+   "Ol Parker",
+   "Gary Goetzman",
+   "Bj\u00f6rn Ulvaeus"
+  ],
+  "title": "Mamma Mia! Here We Go Again",
+  "year": 2018,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:595813": {
+  "genres": [
+   "Comedy"
+  ],
+  "overview": "The story of best friends Barb and Star, who leave their small midwestern town for the first time to go on vacation in Vista Del Mar, Florida, where they soon find themselves tangled up in adventure, love, and a villain\u2019s evil plot to kill everyone in town.",
+  "keywords": [
+   "florida",
+   "vacation",
+   "friends",
+   "duringcreditsstinger"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt3797512",
+  "voteAverage": 6.073,
+  "voteCount": 302,
+  "popularity": 3.2372,
+  "posterPath": "/m0kQFuMSe6ImokuyG9xfRPtWLQ4.jpg",
+  "similarToIds": [
+   7211,
+   276731,
+   276743,
+   8366,
+   1255130,
+   276843,
+   8193,
+   1457215,
+   8584,
+   8355,
+   14923,
+   14655,
+   15017,
+   15037,
+   15177,
+   14843,
+   14778,
+   920,
+   693,
+   530
+  ],
+  "recommendedIds": [
+   208134,
+   69778,
+   89492,
+   445466,
+   2321,
+   573435,
+   2295,
+   342521,
+   134374,
+   20860,
+   51540,
+   296099,
+   503619,
+   869641,
+   2123,
+   2171,
+   13335,
+   9352,
+   9965,
+   323676
+  ],
+  "productionCompanies": [
+   "Gloria Sanchez Productions",
+   "Lionsgate",
+   "Stellie"
+  ],
+  "topCast": [
+   "Kristen Wiig",
+   "Annie Mumolo",
+   "Jamie Dornan",
+   "Damon Wayans Jr.",
+   "Vanessa Bayer"
+  ],
+  "topCastDetail": [
+   {
+    "id": 41091,
+    "name": "Kristen Wiig",
+    "gender": 1
+   },
+   {
+    "id": 174514,
+    "name": "Annie Mumolo",
+    "gender": 1
+   },
+   {
+    "id": 1254583,
+    "name": "Jamie Dornan",
+    "gender": 2
+   },
+   {
+    "id": 87822,
+    "name": "Damon Wayans Jr.",
+    "gender": 2
+   },
+   {
+    "id": 503103,
+    "name": "Vanessa Bayer",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2021-03-29",
+  "runtime": 107,
+  "director": "Josh Greenbaum",
+  "directors": [
+   "Josh Greenbaum"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Josh Greenbaum",
+   "Margot Hand",
+   "Jonathan McCoy"
+  ],
+  "title": "Barb & Star Go to Vista Del Mar",
+  "year": 2021,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:25918": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "An unscrupulous boxer fights his way to the top, but eventually alienates all of the people who helped him on the way up.",
+  "keywords": [
+   "sibling relationship",
+   "sports",
+   "brother",
+   "boxer",
+   "training",
+   "woman between two men",
+   "film noir",
+   "black and white",
+   "rise to fame",
+   "boxing",
+   "boxing champion",
+   "boxing ring",
+   "prizefighter",
+   "impulsive drifter",
+   "cerebral hemorrhage"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0041239",
+  "voteAverage": 6.676,
+  "voteCount": 108,
+  "popularity": 1.712,
+  "posterPath": "/luBAS7aD9Iu6RwEumfXbQewjO1g.jpg",
+  "similarToIds": [
+   905,
+   921,
+   922,
+   864,
+   828,
+   832,
+   833,
+   842,
+   845,
+   982,
+   934,
+   939,
+   990,
+   1093,
+   1116,
+   1254,
+   1265,
+   851036,
+   1539,
+   1554
+  ],
+  "recommendedIds": [
+   1374,
+   13074,
+   677179,
+   878361,
+   1078581,
+   480530,
+   16993,
+   10400,
+   18684,
+   312221,
+   160588,
+   429194,
+   127373,
+   610219,
+   221,
+   220,
+   14291,
+   19119,
+   408266,
+   10423
+  ],
+  "productionCompanies": [
+   "Stanley Kramer Productions",
+   "Screen Plays"
+  ],
+  "topCast": [
+   "Kirk Douglas",
+   "Marilyn Maxwell",
+   "Arthur Kennedy",
+   "Paul Stewart",
+   "Ruth Roman"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2090,
+    "name": "Kirk Douglas",
+    "gender": 2
+   },
+   {
+    "id": 94343,
+    "name": "Marilyn Maxwell",
+    "gender": 1
+   },
+   {
+    "id": 11128,
+    "name": "Arthur Kennedy",
+    "gender": 2
+   },
+   {
+    "id": 11033,
+    "name": "Paul Stewart",
+    "gender": 2
+   },
+   {
+    "id": 12498,
+    "name": "Ruth Roman",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1949-04-09",
+  "runtime": 99,
+  "director": "Mark Robson",
+  "directors": [
+   "Mark Robson"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Mark Robson",
+   "Stanley Kramer"
+  ],
+  "title": "Champion",
+  "year": 1949,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:5549": {
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "overview": "After a successful deployment of the RoboCop Law Enforcement unit, OCP sees its goal of urban pacification come closer and closer, but as this develops, a new narcotic known as \"Nuke\" invades the streets led by God-delirious leader Cane. As this menace grows, it may prove to be too much for Murphy to handle. OCP tries to replicate the success of the first unit, but ends up with failed prototypes with suicidal issues... until Dr. Faxx, a scientist straying away from OCP's path, uses Cane as the new subject for the RoboCop 2 project, a living God.",
+  "keywords": [
+   "police",
+   "cyborg",
+   "sequel",
+   "cyberpunk",
+   "transhumanism",
+   "robot",
+   "drugs",
+   "police officer",
+   "absurd",
+   "complicated"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0100502",
+  "voteAverage": 6.04,
+  "voteCount": 2297,
+  "popularity": 6.0757,
+  "posterPath": "/nhqBxhOJXUJeFsyLxTFkctH9H5F.jpg",
+  "similarToIds": [
+   7090,
+   7217,
+   7227,
+   7453,
+   7457,
+   7459,
+   7735,
+   7737,
+   7516,
+   1254803,
+   8202,
+   6637,
+   6687,
+   6589,
+   6933,
+   7555,
+   1457104,
+   7341,
+   656663,
+   8077
+  ],
+  "recommendedIds": [
+   19384,
+   31867,
+   401478,
+   1702,
+   156717,
+   218,
+   7737,
+   14172,
+   1307118,
+   399894,
+   51620,
+   808396,
+   20762,
+   24873,
+   36884,
+   9383,
+   14362,
+   6723,
+   180894,
+   13460
+  ],
+  "productionCompanies": [
+   "Orion Pictures"
+  ],
+  "topCast": [
+   "Peter Weller",
+   "Nancy Allen",
+   "Tom Noonan",
+   "Belinda Bauer",
+   "Willard E. Pugh"
+  ],
+  "topCastDetail": [
+   {
+    "id": 27811,
+    "name": "Peter Weller",
+    "gender": 2
+   },
+   {
+    "id": 44038,
+    "name": "Nancy Allen",
+    "gender": 1
+   },
+   {
+    "id": 119232,
+    "name": "Tom Noonan",
+    "gender": 2
+   },
+   {
+    "id": 44049,
+    "name": "Belinda Bauer",
+    "gender": 1
+   },
+   {
+    "id": 13310,
+    "name": "Willard E. Pugh",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "1990-06-22",
+  "runtime": 117,
+  "director": "Irvin Kershner",
+  "directors": [
+   "Irvin Kershner"
+  ],
+  "belongsToCollection": {
+   "id": 5547,
+   "name": "RoboCop Collection"
+  },
+  "creatorCredits": [
+   "Irvin Kershner",
+   "Jon Davison",
+   "Patrick Crowley"
+  ],
+  "title": "RoboCop 2",
+  "year": 1990,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:652": {
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "overview": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy.",
+  "keywords": [
+   "adultery",
+   "sibling relationship",
+   "hostility",
+   "bravery",
+   "mythology",
+   "beauty",
+   "trojan war",
+   "wall",
+   "fraud",
+   "sword fight",
+   "battlefield",
+   "historical fiction",
+   "ancient world",
+   "based on song, poem or rhyme",
+   "pyre"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0332452",
+  "voteAverage": 7.2,
+  "voteCount": 11884,
+  "popularity": 21.269,
+  "posterPath": "/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
+  "similarToIds": [
+   70412,
+   70811,
+   71066,
+   1728244,
+   80856,
+   355383,
+   547720,
+   84092,
+   83889,
+   84658,
+   360192,
+   84967,
+   359549,
+   60072,
+   59440,
+   59709,
+   1315558,
+   527990,
+   62177,
+   1515729
+  ],
+  "recommendedIds": [
+   1368337,
+   42658,
+   9610,
+   98,
+   12775,
+   558449,
+   9387,
+   759175,
+   639933,
+   37958,
+   184315,
+   1495,
+   975511,
+   666750,
+   12500,
+   11527,
+   8009,
+   898704,
+   71282,
+   10908
+  ],
+  "productionCompanies": [
+   "Warner Bros. Pictures",
+   "Plan B Entertainment",
+   "Radiant Productions"
+  ],
+  "topCast": [
+   "Brad Pitt",
+   "Orlando Bloom",
+   "Eric Bana",
+   "Brian Cox",
+   "Sean Bean"
+  ],
+  "topCastDetail": [
+   {
+    "id": 287,
+    "name": "Brad Pitt",
+    "gender": 2
+   },
+   {
+    "id": 114,
+    "name": "Orlando Bloom",
+    "gender": 2
+   },
+   {
+    "id": 8783,
+    "name": "Eric Bana",
+    "gender": 2
+   },
+   {
+    "id": 1248,
+    "name": "Brian Cox",
+    "gender": 2
+   },
+   {
+    "id": 48,
+    "name": "Sean Bean",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2004-05-13",
+  "runtime": 163,
+  "director": "Wolfgang Petersen",
+  "directors": [
+   "Wolfgang Petersen"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Wolfgang Petersen",
+   "Diana Rathbun",
+   "Colin Wilson"
+  ],
+  "title": "Troy",
+  "year": 2004,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:664": {
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "overview": "An unprecedented series of violent tornadoes is sweeping across Oklahoma. Tornado chasers, headed by Dr. Jo Harding, attempt to release a groundbreaking device that will allow them to track them and create a more advanced warning system. They are joined by Jo's soon to be ex-husband Bill, a former tornado chaser himself, and his girlfriend Melissa.",
+  "keywords": [
+   "husband wife relationship",
+   "climate",
+   "tornado",
+   "twister",
+   "natural disaster",
+   "oklahoma",
+   "metereologist",
+   "invention",
+   "storm chaser",
+   "barn",
+   "truck",
+   "divorce",
+   "disaster movie",
+   "weather chasers",
+   "motley crew"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0117998",
+  "voteAverage": 6.582,
+  "voteCount": 4127,
+  "popularity": 9.3349,
+  "posterPath": "/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
+  "similarToIds": [
+   4929,
+   4944,
+   4946,
+   4960,
+   4973,
+   4974,
+   5599,
+   1652976,
+   4832,
+   1057823,
+   5729,
+   274855,
+   5463,
+   4507,
+   4597,
+   4995,
+   5047,
+   5252,
+   5062
+  ],
+  "recommendedIds": [
+   787723,
+   254128,
+   42759,
+   900409,
+   52615,
+   35144,
+   1656,
+   9433,
+   8987,
+   16651,
+   552095,
+   10671,
+   551,
+   11866,
+   27985,
+   272878,
+   245703,
+   15397,
+   290595,
+   8358
+  ],
+  "productionCompanies": [
+   "Warner Bros. Pictures",
+   "Universal Pictures",
+   "Amblin Entertainment"
+  ],
+  "topCast": [
+   "Helen Hunt",
+   "Bill Paxton",
+   "Jami Gertz",
+   "Cary Elwes",
+   "Lois Smith"
+  ],
+  "topCastDetail": [
+   {
+    "id": 9994,
+    "name": "Helen Hunt",
+    "gender": 1
+   },
+   {
+    "id": 2053,
+    "name": "Bill Paxton",
+    "gender": 2
+   },
+   {
+    "id": 9995,
+    "name": "Jami Gertz",
+    "gender": 1
+   },
+   {
+    "id": 2130,
+    "name": "Cary Elwes",
+    "gender": 2
+   },
+   {
+    "id": 2207,
+    "name": "Lois Smith",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "1996-05-10",
+  "runtime": 113,
+  "director": "Jan de Bont",
+  "directors": [
+   "Jan de Bont"
+  ],
+  "belongsToCollection": {
+   "id": 1062948,
+   "name": "Twister Collection"
+  },
+  "creatorCredits": [
+   "Jan de Bont",
+   "Kathleen Kennedy",
+   "Michael Crichton"
+  ],
+  "title": "Twister",
+  "year": 1996,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:29452": {
+  "genres": [
+   "Animation",
+   "Drama",
+   "Family"
+  ],
+  "overview": "After becoming an orphan, Heidi is forced to live with her grandfather, who lives in the Alps. She learns he's a very bitter man who only accepted by force to take her in. But Heidi's kindness may be able to open his heart. Together with her friends Peter and Clara, she goes on lots of adventures.",
+  "keywords": [
+   "based on novel or book",
+   "shepherd",
+   "swiss alps",
+   "anime",
+   "kodomo",
+   "mountain life",
+   "grandfather granddaughter relationship",
+   "return to nature",
+   "simple life",
+   "frankfurt, germany"
+  ],
+  "originalLanguage": "ja",
+  "imdbId": "tt0070968",
+  "voteAverage": 7.468,
+  "voteCount": 235,
+  "popularity": 27.9351,
+  "posterPath": "/nAKSRtyLnjV3bcpyaxlhyFtMVQJ.jpg",
+  "similarToIds": [
+   96237,
+   96261,
+   96117,
+   96120,
+   96128,
+   283905,
+   283935,
+   283938,
+   315880,
+   213830,
+   912,
+   213738,
+   213763,
+   932,
+   246519,
+   1024,
+   1041,
+   213785,
+   1042,
+   1043
+  ],
+  "recommendedIds": [
+   62475,
+   16047,
+   35832,
+   288659,
+   277665,
+   35579,
+   74902,
+   9160,
+   2720,
+   9834,
+   10860,
+   21269,
+   1931,
+   44931,
+   293489,
+   156935,
+   31729,
+   8872,
+   271576,
+   1781
+  ],
+  "productionCompanies": [
+   "Zuiyo"
+  ],
+  "topCast": [
+   "Kazuko Sugiyama",
+   "Kohei Miyauchi",
+   "Noriko Ohara",
+   "Rihoko Yoshida",
+   "Miyoko Aso"
+  ],
+  "topCastDetail": [
+   {
+    "id": 114913,
+    "name": "Kazuko Sugiyama",
+    "gender": 1
+   },
+   {
+    "id": 618,
+    "name": "Kohei Miyauchi",
+    "gender": 2
+   },
+   {
+    "id": 1018899,
+    "name": "Noriko Ohara",
+    "gender": 1
+   },
+   {
+    "id": 621,
+    "name": "Rihoko Yoshida",
+    "gender": 1
+   },
+   {
+    "id": 1066413,
+    "name": "Miyoko Aso",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "1974-01-06",
+  "episodeRunTime": 25,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 52,
+  "seasonEpisodeCounts": {
+   "1": 52
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1974-12-29",
+   "seasonNumber": 1,
+   "episodeNumber": 52,
+   "name": "Until We Meet Again"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Fuji TV"
+  ],
+  "creatorCredits": [],
+  "title": "Heidi: Girl of the Alps",
+  "year": 1974,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:1101": {
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "overview": "The life of a 15 year-old high school student, whose angst-ridden journey through adolescence, friendship, parents, and life teaches her what it means to grow up.",
+  "keywords": [
+   "friendship",
+   "high school",
+   "romance",
+   "family relationships",
+   "coming of age",
+   "teenage girl",
+   "school",
+   "first love",
+   "nostalgic",
+   "teen drama",
+   "thoughtful",
+   "teen social issues",
+   "lighthearted"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0108872",
+  "voteAverage": 7.661,
+  "voteCount": 165,
+  "popularity": 8.8135,
+  "posterPath": "/kuyxEBpuAYdfHqfzip2Y6UYRI2C.jpg",
+  "similarToIds": [
+   4308,
+   4313,
+   4319,
+   65589,
+   65548,
+   65648,
+   4442,
+   99863,
+   99875,
+   99772,
+   65661,
+   65676,
+   250005,
+   250008,
+   4345,
+   4347,
+   65494,
+   4457,
+   218165,
+   218167
+  ],
+  "recommendedIds": [
+   1948,
+   39859,
+   3151,
+   46028,
+   1777,
+   2382,
+   3497,
+   4345,
+   2025,
+   2327,
+   65152,
+   1803,
+   63038,
+   2398,
+   531,
+   195670,
+   70540,
+   3089,
+   4575,
+   89572
+  ],
+  "productionCompanies": [
+   "Bedford Falls Productions"
+  ],
+  "topCast": [
+   "Claire Danes",
+   "Bess Armstrong",
+   "Tom Irwin",
+   "Wilson Cruz",
+   "Devon Gummersall"
+  ],
+  "topCastDetail": [
+   {
+    "id": 6194,
+    "name": "Claire Danes",
+    "gender": 1
+   },
+   {
+    "id": 29710,
+    "name": "Bess Armstrong",
+    "gender": 1
+   },
+   {
+    "id": 27544,
+    "name": "Tom Irwin",
+    "gender": 2
+   },
+   {
+    "id": 54453,
+    "name": "Wilson Cruz",
+    "gender": 2
+   },
+   {
+    "id": 54455,
+    "name": "Devon Gummersall",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1994-08-25",
+  "episodeRunTime": 48,
+  "createdBy": [
+   "Winnie Holzman"
+  ],
+  "status": "Canceled",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 19,
+  "seasonEpisodeCounts": {
+   "1": 19
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1995-01-26",
+   "seasonNumber": 1,
+   "episodeNumber": 19,
+   "name": "In Dreams Begin Responsibilities"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "ABC"
+  ],
+  "creatorCredits": [
+   "Winnie Holzman",
+   "Marshall Herskovitz",
+   "Edward Zwick"
+  ],
+  "title": "My So-Called Life",
+  "year": 1994,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:133908": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Life, death and drama at 20,000 feet. The series weaves together intense character journeys and high-stakes medical rescues, as we follow the triumphs, heartbreaks and tribulations of budding nurses and pilots flying air ambulances in remote Northern Canada. They\u2019re all in over their heads, and on their own, with no one to rely on but each other.",
+  "keywords": [
+   "medical drama"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt15437862",
+  "voteAverage": 6.7,
+  "voteCount": 100,
+  "popularity": 15.3263,
+  "posterPath": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+  "similarToIds": [
+   65539,
+   65448,
+   4324,
+   4328,
+   4465,
+   287409,
+   4504,
+   4588,
+   34029,
+   4544,
+   250307,
+   5080,
+   218559,
+   100611,
+   5292,
+   5308,
+   65938,
+   66329,
+   5375,
+   66649
+  ],
+  "recommendedIds": [
+   18856,
+   74016,
+   1021,
+   95386,
+   21762,
+   1948,
+   33155,
+   6467,
+   211564,
+   341,
+   881,
+   120835,
+   18415,
+   247784,
+   1054,
+   241549,
+   256585,
+   3828,
+   6127,
+   5325
+  ],
+  "productionCompanies": [
+   "Piazza Entertainment",
+   "Eagle Vision",
+   "CBS Studios"
+  ],
+  "topCast": [
+   "Natasha Calis",
+   "Morgan Holmstrom",
+   "Aaron Ashmore",
+   "Mercedes Morris",
+   "Alexander Eling"
+  ],
+  "topCastDetail": [
+   {
+    "id": 94482,
+    "name": "Natasha Calis",
+    "gender": 1
+   },
+   {
+    "id": 2090228,
+    "name": "Morgan Holmstrom",
+    "gender": 1
+   },
+   {
+    "id": 90130,
+    "name": "Aaron Ashmore",
+    "gender": 2
+   },
+   {
+    "id": 2115911,
+    "name": "Mercedes Morris",
+    "gender": 1
+   },
+   {
+    "id": 2371246,
+    "name": "Alexander Eling",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2022-07-10",
+  "episodeRunTime": 44,
+  "createdBy": [
+   "Julie Puckrin"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 4,
+  "numberOfEpisodes": 35,
+  "seasonEpisodeCounts": {
+   "1": 9,
+   "2": 9,
+   "3": 9,
+   "4": 8
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2026-05-21",
+   "seasonNumber": 4,
+   "episodeNumber": 8,
+   "name": "Stick the Landing"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "CBC Television",
+   "Paramount+"
+  ],
+  "creatorCredits": [
+   "Julie Puckrin",
+   "Lisa Meeches",
+   "Gillian Hormel"
+  ],
+  "title": "SkyMed",
+  "year": 2022,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:1149": {
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Comedy"
+  ],
+  "overview": "Gifted with special powers, fighting skills and slick hair, the rowdy KO One navigates tough friendships and high school romance.",
+  "keywords": [
+   "martial arts",
+   "secret organization",
+   "surreal",
+   "delinquent",
+   "friendship",
+   "supernatural",
+   "high school",
+   "romance",
+   "school",
+   "juvenile delinquent",
+   "fighting",
+   "super power",
+   "superhuman strength",
+   "wuxia",
+   "street fight"
+  ],
+  "originalLanguage": "zh",
+  "imdbId": "tt1841171",
+  "voteAverage": 6.8,
+  "voteCount": 10,
+  "popularity": 16.4927,
+  "posterPath": "/tnrWCtRdYUiVMTTnAWvGLYXUj6I.jpg",
+  "similarToIds": [
+   293699,
+   106424,
+   71938,
+   106329,
+   10543,
+   10545,
+   71890,
+   71907,
+   71910,
+   154098,
+   154127,
+   154129,
+   256071,
+   256072,
+   256084,
+   71728,
+   293627,
+   293629,
+   39711,
+   225011
+  ],
+  "recommendedIds": [
+   79141,
+   81500,
+   146339,
+   68135,
+   2328,
+   5283,
+   34391,
+   33217,
+   125928,
+   76479,
+   2345,
+   4602,
+   604,
+   67063,
+   2287,
+   87133,
+   98123,
+   4455,
+   2309,
+   47907
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Jiro Wang Dong-cheng",
+   "Aaron Yan",
+   "Danson Tang",
+   "Pets Tseng",
+   "Melody Yin"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1222313,
+    "name": "Jiro Wang Dong-cheng",
+    "gender": 2
+   },
+   {
+    "id": 1245710,
+    "name": "Aaron Yan",
+    "gender": 2
+   },
+   {
+    "id": 1258479,
+    "name": "Danson Tang",
+    "gender": 2
+   },
+   {
+    "id": 1260872,
+    "name": "Pets Tseng",
+    "gender": 1
+   },
+   {
+    "id": 2816785,
+    "name": "Melody Yin",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2005-11-26",
+  "episodeRunTime": 60,
+  "createdBy": [],
+  "status": "Ended",
+  "numberOfSeasons": 5,
+  "numberOfEpisodes": 211,
+  "seasonEpisodeCounts": {
+   "1": 21,
+   "2": 30,
+   "3": 40,
+   "4": 60,
+   "5": 60
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2018-04-13",
+   "seasonNumber": 5,
+   "episodeNumber": 60,
+   "name": "Episode 60"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "GTV"
+  ],
+  "creatorCredits": [],
+  "title": "KO One",
+  "year": 2005,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:61158": {
+  "genres": [
+   "Action & Adventure",
+   "Drama",
+   "Comedy"
+  ],
+  "overview": "Set in the Joseon Dynasty period, this drama series follows the Crown Prince Sohyeon, his warriors Heo Seung-Po and An Min-Seo, and a Park Dal-Hyang who is preparing for his military examination.",
+  "keywords": [
+   "based on novel or book",
+   "17th century",
+   "joseon dynasty (1392\u20131910)",
+   "three musketeers"
+  ],
+  "originalLanguage": "ko",
+  "imdbId": "tt4135176",
+  "voteAverage": 4.25,
+  "voteCount": 8,
+  "popularity": 9.039,
+  "posterPath": "/mfSBi3cRaddM4o2WWnyZRfhbMIN.jpg",
+  "similarToIds": [
+   39255,
+   39302,
+   8577,
+   223265,
+   105292,
+   8510,
+   324660,
+   293736,
+   39172,
+   324834,
+   39214,
+   223313,
+   293795,
+   105321,
+   71347,
+   105260,
+   105263,
+   71131,
+   71146,
+   71150
+  ],
+  "recommendedIds": [
+   38852,
+   57736,
+   9855,
+   758,
+   39346,
+   10360,
+   13862,
+   108261,
+   1532,
+   1465,
+   230024,
+   600,
+   99121,
+   11174,
+   11129,
+   43152,
+   4414,
+   39497,
+   39255,
+   42307
+  ],
+  "productionCompanies": [
+   "JS Pictures",
+   "Chorokbaem Media"
+  ],
+  "topCast": [
+   "Jung Yong-hwa",
+   "Lee Jin-uk",
+   "Yang Dong-geun",
+   "Jung Hae-in",
+   "Seo Hyun-jin"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1251234,
+    "name": "Jung Yong-hwa",
+    "gender": 2
+   },
+   {
+    "id": 1299479,
+    "name": "Lee Jin-uk",
+    "gender": 2
+   },
+   {
+    "id": 1297749,
+    "name": "Yang Dong-geun",
+    "gender": 2
+   },
+   {
+    "id": 1470763,
+    "name": "Jung Hae-in",
+    "gender": 2
+   },
+   {
+    "id": 1333419,
+    "name": "Seo Hyun-jin",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2014-08-17",
+  "episodeRunTime": 70,
+  "createdBy": [
+   "Kim Byung-soo"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2014-11-02",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "A letter from the mainland"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "tvN"
+  ],
+  "creatorCredits": [
+   "Kim Byung-soo"
+  ],
+  "title": "The Three Musketeers",
+  "year": 2014,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:4311": {
+  "genres": [
+   "Comedy"
+  ],
+  "overview": "Skyler Dayton trades the beach for a family-run independent bookstore where work rivalries and comic foibles revolve around her bombshell arrival.",
+  "keywords": [
+   "blonde",
+   "book store",
+   "sitcom",
+   "workplace comedy"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0448303",
+  "voteAverage": 6.92,
+  "voteCount": 25,
+  "popularity": 8.3174,
+  "posterPath": "/2I8vnE3HzjpEf93pS54C2yvPOYf.jpg",
+  "similarToIds": [
+   30666,
+   30667,
+   892,
+   62117,
+   30562,
+   30567,
+   30571,
+   964,
+   971,
+   977,
+   981,
+   62090,
+   1050,
+   1062,
+   1066,
+   1320,
+   30964,
+   31124,
+   1067,
+   1073
+  ],
+  "recommendedIds": [
+   271,
+   62649,
+   110,
+   4608,
+   4277,
+   634,
+   31500,
+   97,
+   260471,
+   1558,
+   981,
+   2586,
+   2316,
+   712,
+   69555,
+   2490,
+   245,
+   75,
+   2191,
+   2962
+  ],
+  "productionCompanies": [
+   "20th Century Fox Television"
+  ],
+  "topCast": [
+   "Elon Gold",
+   "Marissa Jaret Winokur",
+   "Pamela Anderson",
+   "Christopher Lloyd",
+   "Brian Scolaro"
+  ],
+  "topCastDetail": [
+   {
+    "id": 144227,
+    "name": "Elon Gold",
+    "gender": 2
+   },
+   {
+    "id": 76742,
+    "name": "Marissa Jaret Winokur",
+    "gender": 1
+   },
+   {
+    "id": 6736,
+    "name": "Pamela Anderson",
+    "gender": 1
+   },
+   {
+    "id": 1062,
+    "name": "Christopher Lloyd",
+    "gender": 2
+   },
+   {
+    "id": 62840,
+    "name": "Brian Scolaro",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2005-04-13",
+  "episodeRunTime": 30,
+  "createdBy": [
+   "Steven Levitan"
+  ],
+  "status": "Canceled",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 14,
+  "seasonEpisodeCounts": {
+   "1": 5,
+   "2": 9
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2006-01-11",
+   "seasonNumber": 2,
+   "episodeNumber": 9,
+   "name": "Romancing the Stones"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "FOX"
+  ],
+  "creatorCredits": [
+   "Steven Levitan"
+  ],
+  "title": "Stacked",
+  "year": 2005,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:4474": {
+  "genres": [
+   "Comedy"
+  ],
+  "overview": "Out of Practice is an American situation comedy.",
+  "keywords": [
+   "doctor",
+   "family",
+   "sitcom"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0460666",
+  "voteAverage": 7.4,
+  "voteCount": 14,
+  "popularity": 6.2362,
+  "posterPath": "/jB6tMfbCmSN2Cl57XtOtlrXbufj.jpg",
+  "similarToIds": [
+   61596,
+   61671,
+   96102,
+   909,
+   917,
+   918,
+   1020,
+   1033,
+   1034,
+   1050,
+   892,
+   903,
+   130244,
+   246480,
+   30383,
+   30295,
+   30296,
+   30297,
+   61871,
+   61876
+  ],
+  "recommendedIds": [
+   4477,
+   643,
+   1964,
+   1530,
+   10118,
+   2455,
+   2823,
+   4453,
+   67117,
+   32815,
+   2299,
+   61381,
+   1759,
+   4556,
+   10649,
+   54,
+   4366,
+   4239,
+   3781,
+   44857
+  ],
+  "productionCompanies": [
+   "Paramount Television",
+   "Knotty Entertainment",
+   "Picador Productions"
+  ],
+  "topCast": [
+   "Christopher Gorham",
+   "Paula Marshall",
+   "Ty Burrell",
+   "Henry Winkler",
+   "Stockard Channing"
+  ],
+  "topCastDetail": [
+   {
+    "id": 53761,
+    "name": "Christopher Gorham",
+    "gender": 2
+   },
+   {
+    "id": 59449,
+    "name": "Paula Marshall",
+    "gender": 1
+   },
+   {
+    "id": 15232,
+    "name": "Ty Burrell",
+    "gender": 2
+   },
+   {
+    "id": 31903,
+    "name": "Henry Winkler",
+    "gender": 2
+   },
+   {
+    "id": 8893,
+    "name": "Stockard Channing",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2005-09-19",
+  "episodeRunTime": 30,
+  "createdBy": [
+   "Joe Keenan",
+   "Christopher Lloyd"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 22,
+  "seasonEpisodeCounts": {
+   "1": 22
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2006-03-29",
+   "seasonNumber": 1,
+   "episodeNumber": 14,
+   "name": "Hot Water"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "CBS"
+  ],
+  "creatorCredits": [
+   "Joe Keenan",
+   "Christopher Lloyd"
+  ],
+  "title": "Out of Practice",
+  "year": 2005,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:1160": {
+  "genres": [
+   "Drama"
+  ],
+  "overview": "Beach Girls was a six-part 2005 American mini-series produced by Fox and Robert Greenwald Productions and broadcast by Lifetime. The teleplay by Edithe Swensen, Elle Triedman, and Eric Tuchman was based on the bestselling novel by Luanne Rice.\n\nThe Beach Girls were three teenagers who spent their summers in the small, quiet beach town of Hubbard's Point. The trio grew apart and eventually went their separate ways, but the death of one of them reunites the surviving two, Stevie and Maddie, when her widower Jack and daughter Nell arrive in town.\n\nPaul Shapiro, Sandy Smolan, and Jeff Woolnough shared directing credits. The cast included Rob Lowe as Jack, Chelsea Hobbs as Nell, Julia Ormond as Stevie, and Katherine Ashby as Maddie, with Chris Carmack and Cloris Leachman in featured roles.\n\nThe opening credits theme song was \"Dreams,\" written by Dolores O'Riordan and Noel Hogan and performed by The Cranberries.\n\nThe series was filmed in Chester, Crystal Crescent Beach, and Halifax, all located in Nova Scotia, Canada. It aired in France and Sweden in 2006, Australia in 2007 and New Zealand in 2010. It has been released on DVD by Warner Home Video.",
+  "keywords": [
+   "female friendship",
+   "miniseries",
+   "single father",
+   "hometown"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0461071",
+  "voteAverage": 7.0,
+  "voteCount": 2,
+  "popularity": 2.2726,
+  "posterPath": null,
+  "similarToIds": [
+   71749,
+   106388,
+   256248,
+   39644,
+   39650,
+   154205,
+   40202,
+   40204,
+   40182,
+   40186,
+   40191,
+   40198,
+   72316,
+   40158,
+   40161,
+   40163,
+   40165,
+   40238,
+   106840,
+   225505
+  ],
+  "recommendedIds": [
+   80006,
+   67265,
+   2327,
+   240667,
+   288672,
+   31917,
+   61816,
+   81131,
+   95556,
+   199001,
+   102904,
+   88324,
+   116761,
+   638,
+   2595,
+   3475,
+   87049,
+   123192,
+   2081,
+   133908
+  ],
+  "productionCompanies": [],
+  "topCast": [
+   "Rob Lowe",
+   "Chelsea Hobbs",
+   "Meredith Henderson",
+   "Nigel Bennett",
+   "Julia Ormond"
+  ],
+  "topCastDetail": [
+   {
+    "id": 2879,
+    "name": "Rob Lowe",
+    "gender": 2
+   },
+   {
+    "id": 184816,
+    "name": "Chelsea Hobbs",
+    "gender": 1
+   },
+   {
+    "id": 43264,
+    "name": "Meredith Henderson",
+    "gender": 1
+   },
+   {
+    "id": 44208,
+    "name": "Nigel Bennett",
+    "gender": 2
+   },
+   {
+    "id": 15887,
+    "name": "Julia Ormond",
+    "gender": 1
+   }
+  ],
+  "firstAirDate": "2005-07-31",
+  "episodeRunTime": 60,
+  "createdBy": [
+   "Luanne Rice"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6,
+  "seasonEpisodeCounts": {
+   "1": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2005-09-05",
+   "seasonNumber": 1,
+   "episodeNumber": 6,
+   "name": "Episode 6"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Lifetime"
+  ],
+  "creatorCredits": [
+   "Luanne Rice"
+  ],
+  "title": "Beach Girls",
+  "year": 2005,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:97001": {
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Documentary",
+   "Family"
+  ],
+  "overview": "Moli\u00e8re pour rire et pour pleurer recounts the life of Jean\u2011Baptiste Poquelin, from his childhood in an artisan family to his rise as Moli\u00e8re, a central figure of French theatre. The series shows his difficult decision to abandon the family trade and join Madeleine B\u00e9jart to found L\u2019Illustre Th\u00e9\u00e2tre, marked by debts and repeated setbacks.\n\nWhile touring the provinces, he shapes his style and discovers the power of comedy. Back in Paris, he makes a name for himself with Les Pr\u00e9cieuses ridicules, but his sharp satires provoke fierce opposition, especially during the Tartuffe scandal. Supported by Louis XIV, he continues despite attacks, literary rivalries, and tensions within his troupe, particularly with Armande B\u00e9jart.\n\nThe miniseries also follows his growing exhaustion, his determination to perform at any cost, and his final breath after Le Malade imaginaire, the ultimate symbol of an artist who lived \u2014 and died \u2014 for the stage.",
+  "keywords": [
+   "biography",
+   "moli\u00e8re",
+   "inspirational",
+   "intimate",
+   "dramatic",
+   "th\u00e9\u00e2tre",
+   "poquelin"
+  ],
+  "originalLanguage": "fr",
+  "imdbId": "tt0276704",
+  "voteAverage": 9.5,
+  "voteCount": 2,
+  "popularity": 3.3166,
+  "posterPath": "/toAInQ4A3qdUWfUuPaZ7kUwP6U0.jpg",
+  "similarToIds": [
+   886,
+   62208,
+   1042,
+   96587,
+   96610,
+   1144,
+   246828,
+   316527,
+   316544,
+   1181,
+   62258,
+   1018,
+   1274,
+   30986,
+   96407,
+   284196,
+   96237,
+   62502,
+   61932,
+   96376
+  ],
+  "recommendedIds": [
+   10029,
+   335981,
+   62247,
+   49920,
+   9290,
+   34014,
+   5146,
+   243,
+   70260,
+   4381,
+   65368,
+   115497,
+   15826,
+   68595,
+   64537,
+   717,
+   14951,
+   204284,
+   14188,
+   110971
+  ],
+  "productionCompanies": [
+   "ORTF",
+   "T\u00e9l\u00e9cip"
+  ],
+  "topCast": [
+   "Jean-Pierre Darras",
+   "Caroline Cellier",
+   "Marianne Comtell",
+   "Roger Miremont"
+  ],
+  "topCastDetail": [
+   {
+    "id": 70173,
+    "name": "Jean-Pierre Darras",
+    "gender": 2
+   },
+   {
+    "id": 25838,
+    "name": "Caroline Cellier",
+    "gender": 1
+   },
+   {
+    "id": 545824,
+    "name": "Marianne Comtell",
+    "gender": 1
+   },
+   {
+    "id": 25045,
+    "name": "Roger Miremont",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1973-11-08",
+  "episodeRunTime": 55,
+  "createdBy": [
+   "Marcel Camus"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6,
+  "seasonEpisodeCounts": {
+   "1": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1973-12-13",
+   "seasonNumber": 1,
+   "episodeNumber": 6,
+   "name": "Episode 6"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "ORTF T\u00e9l\u00e9vision",
+   "ORTF T\u00e9l\u00e9vision 2"
+  ],
+  "creatorCredits": [
+   "Marcel Camus"
+  ],
+  "title": "Moli\u00e8re pour rire et pour pleurer",
+  "year": 1973,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:130987": {
+  "genres": [
+   "Mystery",
+   "Drama"
+  ],
+  "overview": "Elliot and Beverly Mantle are twins who share everything: drugs, lovers, and an unapologetic desire to do whatever it takes \u2014 including pushing the boundaries on medical ethics \u2014 in an effort to challenge antiquated practices and bring women\u2019s healthcare to the forefront.",
+  "keywords": [
+   "based on novel or book",
+   "melancholy",
+   "remake",
+   "twins",
+   "based on movie",
+   "gynecologist",
+   "disturbed",
+   "provocative",
+   "critical",
+   "horror",
+   "bold",
+   "informative"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt12923632",
+  "voteAverage": 6.2,
+  "voteCount": 120,
+  "popularity": 7.4078,
+  "posterPath": "/3GZB7pnyAw6QV053TwxiqvRyOw3.jpg",
+  "similarToIds": [
+   96237,
+   96128,
+   213738,
+   213763,
+   246519,
+   1024,
+   213785,
+   1042,
+   890,
+   896,
+   246485,
+   30286,
+   30301,
+   61859,
+   61863,
+   61865,
+   130368,
+   30427,
+   284080,
+   61784
+  ],
+  "recommendedIds": [
+   129680,
+   253372,
+   241372,
+   253321,
+   109958,
+   129612,
+   130464,
+   80213,
+   240740,
+   253376,
+   219760,
+   123192,
+   10545,
+   223313,
+   18165,
+   211288,
+   244244,
+   39388,
+   308007,
+   249565
+  ],
+  "productionCompanies": [
+   "Amazon Studios",
+   "Annapurna Television",
+   "Morgan Creek Entertainment"
+  ],
+  "topCast": [
+   "Rachel Weisz",
+   "Britne Oldford",
+   "Poppy Liu",
+   "Jennifer Ehle",
+   "Michael Chernus"
+  ],
+  "topCastDetail": [
+   {
+    "id": 3293,
+    "name": "Rachel Weisz",
+    "gender": 1
+   },
+   {
+    "id": 543523,
+    "name": "Britne Oldford",
+    "gender": 1
+   },
+   {
+    "id": 2392602,
+    "name": "Poppy Liu",
+    "gender": 3
+   },
+   {
+    "id": 49971,
+    "name": "Jennifer Ehle",
+    "gender": 1
+   },
+   {
+    "id": 87070,
+    "name": "Michael Chernus",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2023-04-20",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Alice Birch"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6,
+  "seasonEpisodeCounts": {
+   "1": 6
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "2023-04-20",
+   "seasonNumber": 1,
+   "episodeNumber": 6,
+   "name": "Six"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "Prime Video"
+  ],
+  "creatorCredits": [
+   "Alice Birch",
+   "Ali Krug",
+   "Anne Carey"
+  ],
+  "title": "Dead Ringers",
+  "year": 2023,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:1585239": {
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+  "keywords": [
+   "new york city",
+   "london, england",
+   "drug addiction",
+   "drug dealing",
+   "brooklyn, new york city",
+   "death of mother",
+   "lgbt",
+   "fatherhood",
+   "dj",
+   "anger issues",
+   "late coming of age",
+   "father son relationship",
+   "2010s",
+   "gay theme",
+   "millennial"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt38058097",
+  "voteAverage": 7.824,
+  "voteCount": 156,
+  "popularity": 59.2724,
+  "posterPath": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+  "similarToIds": [
+   656276,
+   656474,
+   656483,
+   7859,
+   7515,
+   7520,
+   7548,
+   276905,
+   276800,
+   1254642,
+   656704,
+   1254780,
+   467864,
+   8141,
+   1457429,
+   277154,
+   466883,
+   1059128,
+   6585,
+   6641
+  ],
+  "recommendedIds": [
+   396398,
+   11129,
+   539617,
+   451915,
+   9344,
+   26606,
+   32446,
+   303991,
+   9430,
+   253406,
+   9685,
+   1214469,
+   10634,
+   855263,
+   10843,
+   22414,
+   194662,
+   664300,
+   52105,
+   394117
+  ],
+  "productionCompanies": [
+   "Topic Studios",
+   "Stay Gold Features",
+   "Rapt Films"
+  ],
+  "topCast": [
+   "Jordan Firstman",
+   "Reggie Absolom",
+   "Cara Delevingne",
+   "Diego Calva",
+   "Kirby Howell-Baptiste"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1760947,
+    "name": "Jordan Firstman",
+    "gender": 2
+   },
+   {
+    "id": 5171095,
+    "name": "Reggie Absolom",
+    "gender": 2
+   },
+   {
+    "id": 1289968,
+    "name": "Cara Delevingne",
+    "gender": 1
+   },
+   {
+    "id": 1413390,
+    "name": "Diego Calva",
+    "gender": 2
+   },
+   {
+    "id": 1532312,
+    "name": "Kirby Howell-Baptiste",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-11-04",
+  "runtime": 122,
+  "director": "Jordan Firstman",
+  "directors": [
+   "Jordan Firstman"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Jordan Firstman",
+   "Alex Coco",
+   "Galen Core"
+  ],
+  "title": "Club Kid",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:367215": {
+  "genres": [
+   "Documentary",
+   "Crime"
+  ],
+  "overview": "After 23 years on Death Row a convicted murderer petitions the court asking to be executed, but as his story unfolds, it becomes clear that nothing is what it seems.",
+  "keywords": [
+   "prison",
+   "prisoner",
+   "death row",
+   "biography",
+   "reenactment",
+   "legal system"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt5083702",
+  "voteAverage": 7.444,
+  "voteCount": 151,
+  "popularity": 0.5315,
+  "posterPath": "/n87Rk9b3DeOMvYAHZPGnsRZCK0R.jpg",
+  "similarToIds": [
+   463712,
+   463690,
+   463395,
+   280763,
+   11391,
+   11392,
+   11322,
+   11327,
+   11328,
+   660603,
+   1259373,
+   1654003,
+   855521,
+   1259742,
+   11898,
+   472404,
+   472608,
+   661818,
+   1065942,
+   281290
+  ],
+  "recommendedIds": [
+   77365,
+   477331,
+   1461714,
+   1096228,
+   1492608,
+   176238,
+   961722,
+   377462,
+   13364,
+   446663,
+   130612,
+   240629,
+   507256,
+   869250,
+   14285,
+   352197,
+   193645,
+   465871,
+   1058699,
+   53344
+  ],
+  "productionCompanies": [
+   "Dogwoof",
+   "BBC Storyville"
+  ],
+  "topCast": [
+   "Sammy Silverwatch"
+  ],
+  "topCastDetail": [
+   {
+    "id": 1574967,
+    "name": "Sammy Silverwatch",
+    "gender": 0
+   }
+  ],
+  "releaseDate": "2015-10-15",
+  "runtime": 92,
+  "director": "David Sington",
+  "directors": [
+   "David Sington"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "David Sington"
+  ],
+  "title": "The Fear of 13",
+  "year": 2015,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:463257": {
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "overview": "A down-on-his-luck crab fisherman embarks on a journey to get a young man with Down syndrome to a professional wrestling school in rural North Carolina and away from the retirement home where he\u2019s lived for the past two and a half years.",
+  "keywords": [
+   "escape",
+   "runaway",
+   "wrestling",
+   "down syndrome",
+   "on the run",
+   "wrestling coach",
+   "raft",
+   "nursing home",
+   "disability",
+   "dream come true",
+   "escape plan",
+   "southern gothic"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt4364194",
+  "voteAverage": 7.393,
+  "voteCount": 1744,
+  "popularity": 7.1052,
+  "posterPath": "/qyQcRGvdW3VtxHR4fSDgPOePEip.jpg",
+  "similarToIds": [
+   1254231,
+   6915,
+   657095,
+   1653391,
+   1653423,
+   1653672,
+   1254268,
+   1456936,
+   1653476,
+   8546,
+   8336,
+   1653484,
+   1653433,
+   8059,
+   467698,
+   7485,
+   8272,
+   866105,
+   14904,
+   866144
+  ],
+  "recommendedIds": [
+   547090,
+   371645,
+   403068,
+   5915,
+   15397,
+   590223,
+   616747,
+   17585,
+   33821,
+   19209,
+   13064,
+   42759,
+   25330,
+   785398,
+   977262,
+   300654,
+   646453,
+   9952,
+   43609,
+   31943
+  ],
+  "productionCompanies": [
+   "Bona Fide Productions",
+   "Armory Films",
+   "1993"
+  ],
+  "topCast": [
+   "Shia LaBeouf",
+   "Zack Gottsagen",
+   "Dakota Johnson",
+   "Thomas Haden Church",
+   "John Hawkes"
+  ],
+  "topCastDetail": [
+   {
+    "id": 10959,
+    "name": "Shia LaBeouf",
+    "gender": 2
+   },
+   {
+    "id": 1633770,
+    "name": "Zack Gottsagen",
+    "gender": 2
+   },
+   {
+    "id": 118545,
+    "name": "Dakota Johnson",
+    "gender": 1
+   },
+   {
+    "id": 19159,
+    "name": "Thomas Haden Church",
+    "gender": 2
+   },
+   {
+    "id": 16861,
+    "name": "John Hawkes",
+    "gender": 2
+   }
+  ],
+  "releaseDate": "2019-08-09",
+  "runtime": 97,
+  "director": "Tyler Nilson",
+  "directors": [
+   "Tyler Nilson",
+   "Michael Schwartz"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Tyler Nilson",
+   "Michael Schwartz",
+   "Tim Zajaros"
+  ],
+  "title": "The Peanut Butter Falcon",
+  "year": 2019,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:1255833": {
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Horror"
+  ],
+  "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+  "keywords": [
+   "race against time",
+   "california",
+   "based on novel or book",
+   "escape",
+   "ocean",
+   "whale",
+   "oxygen",
+   "search",
+   "death of father",
+   "survival",
+   "fear",
+   "eaten alive",
+   "curious",
+   "coast",
+   "scuba diver"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt28535715",
+  "voteAverage": 7.165,
+  "voteCount": 571,
+  "popularity": 26.8621,
+  "posterPath": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+  "similarToIds": [
+   6966,
+   6915,
+   7181,
+   7182,
+   467244,
+   276698,
+   1254425,
+   1653214,
+   1653357,
+   7305,
+   7340,
+   7342,
+   7345,
+   8417,
+   468021,
+   467952,
+   8326,
+   8337,
+   8649,
+   8680
+  ],
+  "recommendedIds": [
+   12707,
+   972533,
+   31948,
+   4858,
+   254128,
+   10514,
+   423087,
+   616651,
+   2133,
+   552178,
+   890771,
+   335866,
+   80278,
+   1994,
+   61791,
+   1023915,
+   119450,
+   559581,
+   1086260,
+   16759
+  ],
+  "productionCompanies": [
+   "Imagine Entertainment",
+   "20th Century Studios",
+   "Jurassic Party"
+  ],
+  "topCast": [
+   "Austin Abrams",
+   "Josh Brolin",
+   "Elisabeth Shue",
+   "John Ortiz",
+   "Jane Levy"
+  ],
+  "topCastDetail": [
+   {
+    "id": 148992,
+    "name": "Austin Abrams",
+    "gender": 2
+   },
+   {
+    "id": 16851,
+    "name": "Josh Brolin",
+    "gender": 2
+   },
+   {
+    "id": 1951,
+    "name": "Elisabeth Shue",
+    "gender": 1
+   },
+   {
+    "id": 40543,
+    "name": "John Ortiz",
+    "gender": 2
+   },
+   {
+    "id": 530618,
+    "name": "Jane Levy",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-10-14",
+  "runtime": 106,
+  "director": "Brian Duffield",
+  "directors": [
+   "Brian Duffield"
+  ],
+  "belongsToCollection": null,
+  "creatorCredits": [
+   "Brian Duffield",
+   "Allan Mandelbaum",
+   "Ron Howard"
+  ],
+  "title": "Whalefall",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "movie:1457866": {
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+  "keywords": [
+   "1970s",
+   "dark comedy",
+   "sequel",
+   "film noir",
+   "hollywood",
+   "los angeles, california",
+   "period drama",
+   "dramedy",
+   "fixer",
+   "irreverent",
+   "offbeat",
+   "witty",
+   "crime",
+   "arrogant"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt36408401",
+  "voteAverage": 7.346,
+  "voteCount": 351,
+  "popularity": 221.3184,
+  "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+  "similarToIds": [
+   464504,
+   4925,
+   4926,
+   4944,
+   5174,
+   5175,
+   5506,
+   274738,
+   4551,
+   1651973,
+   274165,
+   4772,
+   1455523,
+   654028,
+   1253059,
+   5591,
+   5725,
+   5677,
+   5683,
+   654727
+  ],
+  "recommendedIds": [
+   280180,
+   680,
+   290250,
+   877817,
+   2321,
+   50022,
+   573435,
+   187017,
+   90,
+   109439,
+   943,
+   33152,
+   2144,
+   9932,
+   486131,
+   724665,
+   9846,
+   1151334,
+   13612,
+   675871
+  ],
+  "productionCompanies": [
+   "Netflix",
+   "Plan B Entertainment",
+   "Columbia Pictures"
+  ],
+  "topCast": [
+   "Brad Pitt",
+   "Elizabeth Debicki",
+   "Scott Caan",
+   "Yahya Abdul-Mateen II",
+   "Carla Gugino"
+  ],
+  "topCastDetail": [
+   {
+    "id": 287,
+    "name": "Brad Pitt",
+    "gender": 2
+   },
+   {
+    "id": 1133349,
+    "name": "Elizabeth Debicki",
+    "gender": 1
+   },
+   {
+    "id": 1894,
+    "name": "Scott Caan",
+    "gender": 2
+   },
+   {
+    "id": 1639847,
+    "name": "Yahya Abdul-Mateen II",
+    "gender": 2
+   },
+   {
+    "id": 17832,
+    "name": "Carla Gugino",
+    "gender": 1
+   }
+  ],
+  "releaseDate": "2026-11-24",
+  "runtime": 143,
+  "director": "David Fincher",
+  "directors": [
+   "David Fincher"
+  ],
+  "belongsToCollection": {
+   "id": 1458846,
+   "name": "Once Upon a Time in... Hollywood Collection"
+  },
+  "creatorCredits": [
+   "David Fincher",
+   "Brad Pitt",
+   "Ce\u00e1n Chaffin"
+  ],
+  "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+  "year": 2026,
+  "type": "movie",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:224377": {
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Action & Adventure"
+  ],
+  "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+  "keywords": [
+   "scotland",
+   "based on novel or book",
+   "magic",
+   "castle",
+   "friendship",
+   "coming of age",
+   "school",
+   "orphan",
+   "based on children's book",
+   "witchcraft",
+   "group of friends",
+   "wizard",
+   "preparatory school",
+   "magic world"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt13918446",
+  "voteAverage": 7.8,
+  "voteCount": 257,
+  "popularity": 598.3824,
+  "posterPath": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+  "similarToIds": [
+   61599,
+   96120,
+   96128,
+   283935,
+   213830,
+   912,
+   926,
+   931,
+   1026,
+   1042,
+   889,
+   896,
+   902,
+   130257,
+   30301,
+   130368,
+   30428,
+   61970,
+   284029,
+   61445
+  ],
+  "recommendedIds": [
+   157004,
+   51370,
+   333101,
+   13418,
+   98178,
+   114461,
+   39796,
+   4624,
+   77236,
+   71725,
+   78036,
+   84773,
+   311858,
+   89571,
+   64432,
+   202879,
+   255661,
+   106159,
+   111837,
+   241388
+  ],
+  "productionCompanies": [
+   "Bront\u00eb Film & TV",
+   "Warner Bros. Television",
+   "HBO"
+  ],
+  "topCast": [
+   "Dominic McLaughlin",
+   "Arabella Stanton",
+   "Alastair Stout",
+   "Paapa Essiedu",
+   "Nick Frost"
+  ],
+  "topCastDetail": [
+   {
+    "id": 5101646,
+    "name": "Dominic McLaughlin",
+    "gender": 2
+   },
+   {
+    "id": 5465965,
+    "name": "Arabella Stanton",
+    "gender": 1
+   },
+   {
+    "id": 5465967,
+    "name": "Alastair Stout",
+    "gender": 2
+   },
+   {
+    "id": 1611824,
+    "name": "Paapa Essiedu",
+    "gender": 2
+   },
+   {
+    "id": 11109,
+    "name": "Nick Frost",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2026-12-25",
+  "episodeRunTime": null,
+  "createdBy": [
+   "Francesca Gardiner"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8,
+  "seasonEpisodeCounts": {
+   "1": 8
+  },
+  "nextEpisodeToAir": {
+   "airDate": "2027-01-03",
+   "seasonNumber": 1,
+   "episodeNumber": 3
+  },
+  "lastEpisodeToAir": {
+   "airDate": "2026-12-25",
+   "seasonNumber": 1,
+   "episodeNumber": 2,
+   "name": "The Sorting Hat"
+  },
+  "currentSeasonFinale": {
+   "seasonNumber": 1,
+   "episodeCount": 8,
+   "finaleEpisodeNumber": 8,
+   "finaleDate": "2027-02-07"
+  },
+  "networks": [
+   "HBO"
+  ],
+  "creatorCredits": [
+   "Francesca Gardiner",
+   "J.K. Rowling",
+   "Jon Brown"
+  ],
+  "title": "Harry Potter",
+  "year": 2026,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:5487": {
+  "genres": [
+   "Drama",
+   "War & Politics"
+  ],
+  "overview": "Acclaimed blackly comic historical drama series. Set amidst a web of power, corruption and lies, it chronicles the reigns of the Roman emperors - Augustus, Tiberius, Caligula and finally Claudius.",
+  "keywords": [
+   "rome, italy",
+   "based on novel or book",
+   "roman empire",
+   "emperor",
+   "manipulation",
+   "ambition",
+   "ancient rome",
+   "biography",
+   "murder",
+   "betrayal",
+   "dark comedy",
+   "miniseries",
+   "period drama",
+   "historical",
+   "political intrigue\u00a0"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt0074006",
+  "voteAverage": 7.818,
+  "voteCount": 151,
+  "popularity": 12.0574,
+  "posterPath": "/oztxNqan7wKvFuCDS55WyUmKNMU.jpg",
+  "similarToIds": [
+   71854,
+   71920,
+   71953,
+   10545,
+   10555,
+   71892,
+   71914,
+   71915,
+   293598,
+   71749,
+   71752,
+   106384,
+   106388,
+   154053,
+   293606,
+   293609,
+   256201,
+   256248,
+   225014,
+   225193
+  ],
+  "recommendedIds": [
+   85950,
+   44037,
+   114461,
+   33234,
+   92875,
+   256711,
+   46331,
+   92830,
+   7389,
+   36737,
+   95004,
+   83867,
+   42240,
+   6015,
+   69129,
+   99121,
+   881,
+   33907,
+   59643,
+   13862
+  ],
+  "productionCompanies": [
+   "London Films Productions",
+   "BBC"
+  ],
+  "topCast": [
+   "Derek Jacobi"
+  ],
+  "topCastDetail": [
+   {
+    "id": 937,
+    "name": "Derek Jacobi",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "1976-09-20",
+  "episodeRunTime": 55,
+  "createdBy": [
+   "Martin Lisemore",
+   "Herbert Wise",
+   "Jack Pulman"
+  ],
+  "status": "Ended",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12,
+  "seasonEpisodeCounts": {
+   "1": 12
+  },
+  "nextEpisodeToAir": null,
+  "lastEpisodeToAir": {
+   "airDate": "1976-12-06",
+   "seasonNumber": 1,
+   "episodeNumber": 12,
+   "name": "Old King Log"
+  },
+  "currentSeasonFinale": null,
+  "networks": [
+   "BBC Two"
+  ],
+  "creatorCredits": [
+   "Martin Lisemore",
+   "Herbert Wise",
+   "Jack Pulman"
+  ],
+  "title": "I, Claudius",
+  "year": 1976,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
+ },
+ "show:30703": {
+  "genres": [
+   "Reality"
+  ],
+  "overview": "Aspiring entrepreneurs pitch various business ideas to \"The Sharks\" -- tough, self-made, multi-millionaire and billionaire tycoons -- in hopes of landing an investment.",
+  "keywords": [
+   "invention",
+   "tycoon",
+   "money",
+   "business",
+   "investor",
+   "entrepreneur",
+   "business deal",
+   "innovation",
+   "business tycoon",
+   "negotiation",
+   "investment",
+   "product pitch"
+  ],
+  "originalLanguage": "en",
+  "imdbId": "tt1442550",
+  "voteAverage": 6.77,
+  "voteCount": 150,
+  "popularity": 27.8282,
+  "posterPath": "/wztqq3SWfdzcuxvl9oA2HwOXasO.jpg",
+  "similarToIds": [
+   225308,
+   330805,
+   299093,
+   195023,
+   83289,
+   79140,
+   16859,
+   332477,
+   225760,
+   13678,
+   228739,
+   203645,
+   234211,
+   18680,
+   114850,
+   114852,
+   114997,
+   50133,
+   303650,
+   273179
+  ],
+  "recommendedIds": [
+   13678,
+   62674,
+   44470,
+   249522,
+   62959,
+   29173,
+   2778,
+   204082,
+   61329,
+   62481,
+   30957,
+   17404,
+   62,
+   61581,
+   37678,
+   30810,
+   2912,
+   21755,
+   62705,
+   34996
+  ],
+  "productionCompanies": [
+   "Sony Pictures Television",
+   "Mark Burnett Productions",
+   "One Three Media"
+  ],
+  "topCast": [
+   "Daymond John",
+   "Barbara Corcoran",
+   "Robert Herjavec",
+   "Kevin O'Leary",
+   "Phil Crowley"
+  ],
+  "topCastDetail": [
+   {
+    "id": 470172,
+    "name": "Daymond John",
+    "gender": 2
+   },
+   {
+    "id": 2283540,
+    "name": "Barbara Corcoran",
+    "gender": 1
+   },
+   {
+    "id": 1880745,
+    "name": "Robert Herjavec",
+    "gender": 2
+   },
+   {
+    "id": 1240877,
+    "name": "Kevin O'Leary",
+    "gender": 2
+   },
+   {
+    "id": 220546,
+    "name": "Phil Crowley",
+    "gender": 2
+   }
+  ],
+  "firstAirDate": "2009-08-09",
+  "episodeRunTime": 44,
+  "createdBy": [
+   "Mark Burnett"
+  ],
+  "status": "Returning Series",
+  "numberOfSeasons": 18,
+  "numberOfEpisodes": 393,
+  "seasonEpisodeCounts": {
+   "1": 14,
+   "2": 9,
+   "3": 15,
+   "4": 26,
+   "5": 29,
+   "6": 29,
+   "7": 29,
+   "8": 24,
+   "9": 24,
+   "10": 23,
+   "11": 24,
+   "12": 25,
+   "13": 24,
+   "14": 22,
+   "15": 22,
+   "16": 20,
+   "17": 18,
+   "18": 16
+  },
+  "nextEpisodeToAir": {
+   "airDate": "2027-02-08",
+   "seasonNumber": 18,
+   "episodeNumber": 8
+  },
+  "lastEpisodeToAir": {
+   "airDate": "2026-11-11",
+   "seasonNumber": 18,
+   "episodeNumber": 7,
+   "name": "Hoop Dreams"
+  },
+  "currentSeasonFinale": {
+   "seasonNumber": 18,
+   "episodeCount": 16,
+   "finaleEpisodeNumber": 16,
+   "finaleDate": null
+  },
+  "networks": [
+   "ABC"
+  ],
+  "creatorCredits": [
+   "Mark Burnett",
+   "Clay Newbill",
+   "Philip Gurin"
+  ],
+  "title": "Shark Tank",
+  "year": 2009,
+  "type": "show",
+  "fetchedAt": "2026-12-27"
  }
 }
