@@ -41614,5 +41614,149 @@
   "director": "Seth MacFarlane",
   "rated": "R",
   "fetchedAt": "2026-12-21"
+ },
+ "movie:458423": {
+  "rottenTomatoes": 80,
+  "metacritic": 60,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 13,
+   "raw": "1 win & 13 nominations total"
+  },
+  "imdbRating": 6.6,
+  "imdbVotes": 123211,
+  "director": "Ol Parker",
+  "rated": "PG-13",
+  "fetchedAt": "2026-12-28"
+ },
+ "movie:595813": {
+  "rottenTomatoes": 81,
+  "metacritic": 64,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 4,
+   "totalNominations": 18,
+   "raw": "4 wins & 18 nominations total"
+  },
+  "imdbRating": 6.4,
+  "imdbVotes": 22371,
+  "director": "Josh Greenbaum",
+  "rated": "PG-13",
+  "fetchedAt": "2026-12-28"
+ },
+ "movie:652": {
+  "rottenTomatoes": 52,
+  "metacritic": 56,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 1,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 5,
+   "totalNominations": 23,
+   "raw": "Nominated for 1 Oscar. 5 wins & 23 nominations total"
+  },
+  "imdbRating": 7.3,
+  "imdbVotes": 651232,
+  "director": "Wolfgang Petersen",
+  "rated": "R",
+  "fetchedAt": "2026-12-28"
+ },
+ "show:130987": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 1,
+   "totalWins": 7,
+   "totalNominations": 10,
+   "raw": "Nominated for 1 Primetime Emmy. 7 wins & 10 nominations total"
+  },
+  "imdbRating": 6.4,
+  "imdbVotes": 9516,
+  "director": null,
+  "rated": "TV-MA",
+  "fetchedAt": "2026-12-28"
+ },
+ "movie:1585239": {
+  "rottenTomatoes": 98,
+  "metacritic": 84,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 6,
+   "raw": "2 wins & 6 nominations total"
+  },
+  "imdbRating": 8.1,
+  "imdbVotes": 427,
+  "director": "Jordan Firstman",
+  "rated": "R",
+  "fetchedAt": "2026-12-28"
+ },
+ "movie:367215": {
+  "rottenTomatoes": 94,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 1,
+   "totalNominations": 4,
+   "raw": "1 win & 4 nominations total"
+  },
+  "imdbRating": 7.6,
+  "imdbVotes": 7832,
+  "director": "David Sington",
+  "rated": null,
+  "fetchedAt": "2026-12-28"
+ },
+ "movie:1457866": {
+  "rottenTomatoes": 77,
+  "metacritic": 68,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 2,
+   "totalNominations": 5,
+   "raw": "2 wins & 5 nominations total"
+  },
+  "imdbRating": 7.7,
+  "imdbVotes": 8527,
+  "director": "David Fincher",
+  "rated": "R",
+  "fetchedAt": "2026-12-28"
+ },
+ "show:224377": {
+  "rottenTomatoes": null,
+  "metacritic": null,
+  "awards": {
+   "oscarWins": 0,
+   "oscarNominations": 0,
+   "emmyWins": 0,
+   "emmyNominations": 0,
+   "totalWins": 0,
+   "totalNominations": 0,
+   "raw": "N/A"
+  },
+  "imdbRating": null,
+  "imdbVotes": null,
+  "director": null,
+  "rated": null,
+  "fetchedAt": "2026-12-28"
  }
 }
