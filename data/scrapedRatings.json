@@ -4576,5 +4576,25 @@
     "coverUrl": "https://m.media-amazon.com/images/I/81HnqtxUfSL._SX300_.jpg",
     "source": "cover_only",
     "checkedAt": "2026-12-21"
+  },
+  "pineapple street|||jenny jackson": {
+    "storyGraph": null,
+    "amazon": {
+      "rating": 4.0,
+      "count": 31932
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/91E3dIqL6-L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-31"
+  },
+  "the friend zone|||abby jimenez": {
+    "storyGraph": null,
+    "amazon": {
+      "rating": 4.3,
+      "count": 79048
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71NFFDpptaL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-31"
   }
 }
