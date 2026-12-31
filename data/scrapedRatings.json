@@ -4596,5 +4596,35 @@
     "coverUrl": "https://m.media-amazon.com/images/I/71NFFDpptaL._SX300_.jpg",
     "source": "amazon",
     "checkedAt": "2026-12-31"
+  },
+  "the nest|||cynthia d'aprix sweeney": {
+    "storyGraph": null,
+    "amazon": {
+      "rating": 3.8,
+      "count": 32261
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81jYcDN1z9L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-31"
+  },
+  "just for the summer|||abby jimenez": {
+    "storyGraph": null,
+    "amazon": {
+      "rating": 4.5,
+      "count": 163925
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81tVBUv75vL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-31"
+  },
+  "part of your world|||abby jimenez": {
+    "storyGraph": null,
+    "amazon": {
+      "rating": 4.4,
+      "count": 102393
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71JEGrUeNuL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-31"
   }
 }
