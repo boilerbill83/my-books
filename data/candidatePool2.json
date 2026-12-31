@@ -774,6 +774,63 @@
       ],
       "ratingsCount": 460000,
       "tones": ["funny", "heartwarming", "poignant"], "themeToneReviewed": true
+    },
+    {
+      "bookKey": "the-nest|cynthia-daprix-sweeney",
+      "title": "The Nest",
+      "author": "Cynthia D'Aprix Sweeney",
+      "bookId": "25781157",
+      "year": 2016,
+      "pages": 353,
+      "avgRating": 3.41,
+      "isbn13": "9780062414212",
+      "themes": [
+        "contemporary",
+        "humor",
+        "social commentary"
+      ],
+      "similarToAuthors": [
+        "Taylor Jenkins Reid",
+        "Jenny Jackson",
+        "Curtis Sittenfeld"
+      ],
+      "type": "fiction",
+      "publisher": "Ecco",
+      "similarToTitles": [
+        "Malibu Rising",
+        "The Shampoo Effect",
+        "Lake Success"
+      ],
+      "ratingsCount": 186000,
+      "tones": ["funny", "ensemble", "character-driven"], "themeToneReviewed": true
+    },
+    {
+      "bookKey": "just-for-the-summer|abby-jimenez",
+      "title": "Just for the Summer",
+      "author": "Abby Jimenez",
+      "bookId": "195834342",
+      "year": 2024,
+      "pages": 432,
+      "avgRating": 4.34,
+      "isbn13": "9781538704431",
+      "themes": [
+        "romance",
+        "contemporary"
+      ],
+      "similarToAuthors": [
+        "Taylor Jenkins Reid",
+        "David Nicholls",
+        "Curtis Sittenfeld"
+      ],
+      "type": "fiction",
+      "publisher": "Forever",
+      "similarToTitles": [
+        "Say You'll Remember Me (Say You'll Remember Me, #1)",
+        "The Night We Met (Say You'll Remember Me, #2)",
+        "One Day"
+      ],
+      "ratingsCount": 1150000,
+      "tones": ["funny", "heartwarming", "character-driven"], "themeToneReviewed": true
     }
   ]
 }
