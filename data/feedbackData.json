@@ -1408,6 +1408,26 @@
    "note": "Bill: was on his to-read list but removed it, not interested in the topic",
    "timestamp": "2026-08-13T13:50:00.000Z",
    "excludeFromRecommendations": true
+  },
+  {
+   "bookKey": "the-midnight-feast|lucy-foley",
+   "title": "The Midnight Feast",
+   "author": "Lucy Foley",
+   "type": "fiction",
+   "themes": [
+    "thriller",
+    "psychological"
+   ],
+   "tones": [
+    "tense",
+    "atmospheric"
+   ],
+   "interactionType": "dismiss",
+   "reasonCode": "not_my_vibe",
+   "reasonLabel": "Not my vibe",
+   "note": "Bill: recommended as a Lucy Foley/domestic-suspense pick, didn't like it",
+   "timestamp": "2026-12-31T00:00:00.000Z",
+   "excludeFromRecommendations": true
   }
  ]
 }
