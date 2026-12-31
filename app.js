@@ -529,6 +529,9 @@ function renderMyNextRead() {
           ${metaRow}
           <div class="score-row">
             <span class="score-pill" title="BBRE score: Bayesian taste model + citation network + diversity re-ranking">BBRE ${book.matchScore}</span>
+            ${Number.isFinite(book.bbreDetails?.predicted)
+              ? `<span class="score-pill" title="Bayesian taste-model prediction, ${Math.round((book.bbreDetails.confidence || 0) * 100)}% confident">Predicted ${book.bbreDetails.predicted.toFixed(1)}★</span>`
+              : ''}
           </div>
           <div class="card-actions">
             <a class="link-button primary" href="${esc(goodreadsUrl)}" target="_blank" rel="noreferrer">Goodreads</a>
