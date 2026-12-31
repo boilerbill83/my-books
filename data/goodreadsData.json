@@ -40386,6 +40386,7 @@
       "dnf": false
     },
     {
+      "bookKey": "say-you-ll-remember-me|abby-jimenez",
       "title": "Say You'll Remember Me (Say You'll Remember Me, #1)",
       "author": "Abby Jimenez",
       "isbn13": "9781538759202",
@@ -40405,6 +40406,7 @@
       "dnf": false
     },
     {
+      "bookKey": "the-night-we-met|abby-jimenez",
       "title": "The Night We Met (Say You'll Remember Me, #2)",
       "author": "Abby Jimenez",
       "isbn13": "9780349442853",
@@ -40628,6 +40630,7 @@
       "dnf": false
     },
     {
+      "bookKey": "feels-like-falling|abby-jimenez",
       "title": "Feels Like Falling (Say You'll Remember Me, #3)",
       "author": "Abby Jimenez",
       "isbn13": "9781538788660",
@@ -40647,6 +40650,7 @@
       "dnf": false
     },
     {
+      "bookKey": "the-red-dress|frank-huyler",
       "title": "The Red Dress",
       "author": "Frank Huyler",
       "isbn13": "9781954276628",
@@ -40667,6 +40671,7 @@
       "dnf": false
     },
     {
+      "bookKey": "the-shampoo-effect|jenny-jackson",
       "title": "The Shampoo Effect",
       "author": "Jenny Jackson",
       "isbn13": "9798217059959",
