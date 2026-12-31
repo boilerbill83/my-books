@@ -251,6 +251,24 @@ function buildSeriesMap(readBooks) {
   return map;
 }
 
+// Bill's explicit standing rule (restated firmly, Dec 2026): "never
+// recommend a book in a series unless I have read the first book." The soft
+// -0.06 penalty below was not enough on its own — it still let an unread
+// series #2+ book surface as a top candidate (caught live: "Just for the
+// Summer," Part of Your World #3, was recommended despite 0 earlier books
+// read). Hard-exclude instead. Narrow exemption set for past, explicitly
+// Bill-approved exceptions only (Th1rt3en kept in the Session 12 review
+// despite being #4 of an unread series) — never add to this silently.
+const UNREAD_SERIES_EXEMPT = new Set(['th1rt3en|steve-cavanagh']);
+
+function isUnreadSeriesEntry(book, seriesMap) {
+  if (UNREAD_SERIES_EXEMPT.has(book.bookKey)) return false;
+  const s = parseSeries(book.title);
+  if (!s || s.num <= 1) return false;
+  const entry = seriesMap.get(s.name);
+  return !entry || entry.mean === null;
+}
+
 // Returns a score delta in roughly [-0.08, +0.07] applied before diversity.
 function seriesSignal(book, seriesMap) {
   const s = parseSeries(book.title);
@@ -803,8 +821,13 @@ export function rankBBRE(goodreads, feedback, candidatePool, history, enrichedMe
     ? ratedBooks.reduce((s, b) => s + b.myRating, 0) / ratedBooks.length
     : 3.5;
 
+  // Hard-exclude unread-series #2+ entries per Bill's standing rule (see
+  // isUnreadSeriesEntry's own comment above) — before Step 3 so excluded
+  // books never reach prediction/scoring/diversity at all.
+  const seriesEligible = engineResult.selected.filter(b => !isUnreadSeriesEntry(b, seriesMap));
+
   // ── Step 3: attach rateEngine predictions ───────────────────────────────
-  const withPred = engineResult.selected.map(eb => {
+  const withPred = seriesEligible.map(eb => {
     const rr = predictRating(eb, model);
     return { ...eb, _pred: rr.predicted, _conf: rr.confidence, _bayesBD: rr.breakdown };
   });
