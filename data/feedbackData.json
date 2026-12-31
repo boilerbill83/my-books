@@ -1428,6 +1428,27 @@
    "note": "Bill: recommended as a Lucy Foley/domestic-suspense pick, didn't like it",
    "timestamp": "2026-12-31T00:00:00.000Z",
    "excludeFromRecommendations": true
+  },
+  {
+   "bookKey": "a-violent-masterpiece|jordan-harper",
+   "title": "A Violent Masterpiece",
+   "author": "Jordan Harper",
+   "type": "fiction",
+   "themes": [
+    "thriller",
+    "mystery",
+    "crime"
+   ],
+   "tones": [
+    "dark",
+    "gritty",
+    "procedural"
+   ],
+   "interactionType": "dismiss",
+   "reasonCode": "not_interesting",
+   "reasonLabel": "Doesn't look interesting",
+   "timestamp": "2026-12-31T00:00:00.000Z",
+   "excludeFromRecommendations": true
   }
  ]
 }
