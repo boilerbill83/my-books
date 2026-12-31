@@ -389,7 +389,14 @@ function renderAllTitlesTable(allRows) {
   yearFilter.addEventListener('change', render);
   airingFilter.addEventListener('change', render);
   showAllBtn.addEventListener('click', () => { showAll = !showAll; render(); });
-  document.getElementById('titleCsvBtn').addEventListener('click', () => downloadCSV(table, 'trakt-all-titles.csv'));
+  // Export every row matching the current filters/sort, not just the
+  // visible top-N page: briefly render the full set, export, then restore.
+  document.getElementById('titleCsvBtn').addEventListener('click', () => {
+    const was = showAll;
+    showAll = true; render();
+    downloadCSV(table, 'trakt-all-titles.csv');
+    showAll = was; render();
+  });
 }
 
 // ── Recommendations preview ─────────────────────────────────────────────

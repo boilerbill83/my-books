@@ -214,7 +214,14 @@ function renderResultsTable(allRows, enrichedMeta) {
   statusFilter.addEventListener('change', render);
   includeWatchedCheck.addEventListener('change', render);
   showAllBtn.addEventListener('click', () => { showAll = !showAll; render(); });
-  document.getElementById('resultsCsvBtn').addEventListener('click', () => downloadCSV(table, 'trakt-similar-titles.csv'));
+  // Export every row matching the current filters/sort, not just the
+  // visible top-N page: briefly render the full set, export, then restore.
+  document.getElementById('resultsCsvBtn').addEventListener('click', () => {
+    const was = showAll;
+    showAll = true; render();
+    downloadCSV(table, 'trakt-similar-titles.csv');
+    showAll = was; render();
+  });
 }
 
 async function load() {

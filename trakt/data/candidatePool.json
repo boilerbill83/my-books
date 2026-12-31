@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T14:49:34.586Z",
+    "generatedAt": "2026-12-27T16:44:45.200Z",
     "count": 494,
     "capPerType": 200
   },
@@ -1377,16 +1377,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:71885",
-      "ids": {
-        "tmdb": 71885
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 1
-    },
-    {
-      "type": "show",
       "titleKey": "show:275724",
       "ids": {
         "tmdb": 275724
@@ -2290,16 +2280,6 @@
       "titleKey": "movie:207933",
       "ids": {
         "tmdb": 207933
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 1
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:1008048",
-      "ids": {
-        "tmdb": 1008048
       },
       "title": null,
       "year": null,
@@ -4311,26 +4291,6 @@
       "source": "family-watch-list"
     },
     {
-      "type": "show",
-      "titleKey": "show:253321",
-      "ids": {
-        "tmdb": 253321
-      },
-      "title": null,
-      "year": null,
-      "source": "bill-manual"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:387426",
-      "ids": {
-        "tmdb": 387426
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 12
-    },
-    {
       "type": "movie",
       "titleKey": "movie:573435",
       "ids": {
@@ -4340,17 +4300,6 @@
       "year": 2024,
       "source": "genre-explore",
       "discoveredVia": "Crime"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:51876",
-      "ids": {
-        "tmdb": 51876
-      },
-      "title": "Limitless",
-      "year": 2011,
-      "source": "genre-explore",
-      "discoveredVia": "Mystery"
     },
     {
       "type": "movie",
@@ -4630,17 +4579,6 @@
       "discoveredVia": "War"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:843527",
-      "ids": {
-        "tmdb": 843527
-      },
-      "title": "The Idea of You",
-      "year": 2024,
-      "source": "genre-explore",
-      "discoveredVia": "Music"
-    },
-    {
       "type": "show",
       "titleKey": "show:38922",
       "ids": {
@@ -4686,27 +4624,6 @@
     },
     {
       "type": "movie",
-      "titleKey": "movie:400650",
-      "ids": {
-        "tmdb": 400650
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 7
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:977942",
-      "ids": {
-        "tmdb": 977942
-      },
-      "title": "The Uprising",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Drama"
-    },
-    {
-      "type": "movie",
       "titleKey": "movie:1026880",
       "ids": {
         "tmdb": 1026880
@@ -4726,28 +4643,6 @@
       "year": 2021,
       "source": "genre-explore",
       "discoveredVia": "Music"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:9952",
-      "ids": {
-        "tmdb": 9952
-      },
-      "title": "Rescue Dawn",
-      "year": 2007,
-      "source": "genre-explore",
-      "discoveredVia": "War"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:369885",
-      "ids": {
-        "tmdb": 369885
-      },
-      "title": "Allied",
-      "year": 2016,
-      "source": "genre-explore",
-      "discoveredVia": "War"
     },
     {
       "type": "show",
@@ -4825,17 +4720,6 @@
       "year": 2026,
       "source": "genre-explore",
       "discoveredVia": "Thriller"
-    },
-    {
-      "type": "movie",
-      "titleKey": "movie:1248832",
-      "ids": {
-        "tmdb": 1248832
-      },
-      "title": "Digger",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Comedy"
     },
     {
       "type": "movie",
@@ -4972,16 +4856,6 @@
       "source": "streaming-top10"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:941019",
-      "ids": {
-        "tmdb": 941019
-      },
-      "title": null,
-      "year": null,
-      "citedBy": 5
-    },
-    {
       "type": "show",
       "titleKey": "show:116174",
       "ids": {
@@ -5047,27 +4921,6 @@
       "discoveredVia": "book-theme:legal"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:938150",
-      "ids": {
-        "tmdb": 938150
-      },
-      "title": "Wardriver",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Thriller"
-    },
-    {
-      "type": "show",
-      "titleKey": "show:284605",
-      "ids": {
-        "tmdb": 284605
-      },
-      "title": null,
-      "year": null,
-      "source": "bill-manual"
-    },
-    {
       "type": "show",
       "titleKey": "show:211178",
       "ids": {
@@ -5100,17 +4953,6 @@
       "discoveredVia": "Thriller"
     },
     {
-      "type": "movie",
-      "titleKey": "movie:472674",
-      "ids": {
-        "tmdb": 472674
-      },
-      "title": "The Goldfinch",
-      "year": 2019,
-      "source": "genre-explore",
-      "discoveredVia": "Mystery"
-    },
-    {
       "type": "show",
       "titleKey": "show:131651",
       "ids": {
@@ -5133,17 +4975,6 @@
     },
     {
       "type": "show",
-      "titleKey": "show:291507",
-      "ids": {
-        "tmdb": 291507
-      },
-      "title": "The Body",
-      "year": 2026,
-      "source": "genre-explore",
-      "discoveredVia": "Mystery"
-    },
-    {
-      "type": "show",
       "titleKey": "show:242845",
       "ids": {
         "tmdb": 242845
@@ -5163,6 +4994,175 @@
       "year": 2026,
       "source": "book-theme-explore",
       "discoveredVia": "book-theme:tech history"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:316456",
+      "ids": {
+        "tmdb": 316456
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1458300",
+      "ids": {
+        "tmdb": 1458300
+      },
+      "title": "The Mosquito Bowl",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "War"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1195803",
+      "ids": {
+        "tmdb": 1195803
+      },
+      "title": "Wicker",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Comedy"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:836009",
+      "ids": {
+        "tmdb": 836009
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "show",
+      "titleKey": "show:64396",
+      "ids": {
+        "tmdb": 64396
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 4
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1286656",
+      "ids": {
+        "tmdb": 1286656
+      },
+      "title": "I Play Rocky",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Drama"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1170608",
+      "ids": {
+        "tmdb": 1170608
+      },
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Science Fiction"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:214756",
+      "ids": {
+        "tmdb": 214756
+      },
+      "title": "Ted 2",
+      "year": 2015,
+      "source": "book-theme-explore",
+      "discoveredVia": "book-theme:legal"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:458423",
+      "ids": {
+        "tmdb": 458423
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:595813",
+      "ids": {
+        "tmdb": 595813
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:652",
+      "ids": {
+        "tmdb": 652
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "show",
+      "titleKey": "show:130987",
+      "ids": {
+        "tmdb": 130987
+      },
+      "title": null,
+      "year": null,
+      "citedBy": 3
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1585239",
+      "ids": {
+        "tmdb": 1585239
+      },
+      "title": "Club Kid",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Comedy"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:367215",
+      "ids": {
+        "tmdb": 367215
+      },
+      "title": "The Fear of 13",
+      "year": 2015,
+      "source": "genre-explore",
+      "discoveredVia": "Crime"
+    },
+    {
+      "type": "movie",
+      "titleKey": "movie:1457866",
+      "ids": {
+        "tmdb": 1457866
+      },
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Crime"
+    },
+    {
+      "type": "show",
+      "titleKey": "show:224377",
+      "ids": {
+        "tmdb": 224377
+      },
+      "title": "Harry Potter",
+      "year": 2026,
+      "source": "genre-explore",
+      "discoveredVia": "Action & Adventure"
     }
   ]
 }

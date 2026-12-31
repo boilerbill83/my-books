@@ -3652,17 +3652,23 @@
   },
   "anxious people|||fredrik backman": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 5.0,
+      "count": 3
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/61B192StGvL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "everywhere that mary went|||lisa scottoline": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.7,
+      "count": 33162
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/91945Nw9H8L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "culpability|||bruce holsinger": {
     "storyGraph": null,
@@ -3676,17 +3682,23 @@
   },
   "the gone world|||tom sweterlitsch": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.7,
+      "count": 43124
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71Bg39CmhoL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "a simple favor|||darcey bell": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.4,
+      "count": 22358
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81Khh+3QoTL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "don't let him in|||lisa jewell": {
     "storyGraph": null,
@@ -3700,52 +3712,73 @@
   },
   "open and shut|||david rosenfelt": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.6,
+      "count": 1122
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/91HGhul0RXL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "catch and kill|||ronan farrow": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.6,
+      "count": 122
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/813N4AiFr+L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "outliers|||malcolm gladwell": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.7,
+      "count": 33162
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/91945Nw9H8L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "what the dog saw|||malcolm gladwell": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.4,
+      "count": 11
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81KNzsRQ3tL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "the long way to a small, angry planet|||becky chambers": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.6,
+      "count": 28
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/816jGHkH0+L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "people we meet on vacation|||emily henry": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.8,
+      "count": 604
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71wXcV3-eUL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "spare|||prince harry": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.8,
+      "count": 6
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/61CUn4Nq8qL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "come undone|||eddie huang": {
     "storyGraph": null,
@@ -3769,10 +3802,13 @@
   },
   "famesick|||lena dunham": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.5,
+      "count": 124
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/51PckExW+IL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "peck & peck|||bonnie garmus": {
     "storyGraph": null,
@@ -3813,24 +3849,33 @@
   },
   "how i killed pluto and why it had it coming|||mike brown": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.5,
+      "count": 26098
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71S1cIK05XL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "atonement|||ian mcewan": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.3,
+      "count": 11581
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71Lpo7nMswL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "the family experiment|||john marrs": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.7,
+      "count": 8
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71b5VYxWSdL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "refund|||karen e. bender": {
     "storyGraph": null,
@@ -3864,10 +3909,13 @@
   },
   "influence empire|||lulu yilun chen": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.4,
+      "count": 31
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/01RmK+J4pJL._SX300_.gif",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "on earth as it is on television|||emily jane": {
     "storyGraph": null,
@@ -3921,48 +3969,63 @@
   },
   "yellowface|||r.f. kuang": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 5.0,
+      "count": 1
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/51oSrqW7zML._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "truly madly guilty|||liane moriarty": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.3,
+      "count": 4685
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71TEMOknJLL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "twas the nightshift before christmas|||adam kay": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 5.0,
+      "count": 7
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/61YTmWJx9DL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "partners|||john grisham": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.4,
+      "count": 38
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71StREpUU3L._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "i'll be gone in the dark|||michelle mcnamara": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-02"
+    "amazon": {
+      "rating": 4.7,
+      "count": 28931
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/71CCsU8HiTL._SX300_.jpg",
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "juror #3|||james patterson": {
     "storyGraph": null,
     "amazon": {
-      "rating": null,
-      "count": null
+      "rating": 5.0,
+      "count": 1
     },
     "coverUrl": "https://m.media-amazon.com/images/I/81gDGi4E8JL._SX300_.jpg",
-    "source": "cover_only",
-    "checkedAt": "2026-12-02"
+    "source": "amazon",
+    "checkedAt": "2026-12-30"
   },
   "the body|||stephen king": {
     "storyGraph": null,
@@ -4216,10 +4279,13 @@
   },
   "galleria|||chuck palahniuk": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-12-01"
+    "amazon": {
+      "rating": null,
+      "count": null
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81p7R35ji8L._SX300_.jpg",
+    "source": "cover_only",
+    "checkedAt": "2026-12-29"
   },
   "hollywood, ending|||john  green": {
     "storyGraph": null,
@@ -4487,9 +4553,9 @@
       "rating": null,
       "count": null
     },
-    "coverUrl": "https://m.media-amazon.com/images/I/91FGm4xNHmL._SX300_.jpg",
+    "coverUrl": "https://m.media-amazon.com/images/I/81hGPWQMYHL._SX300_.jpg",
     "source": "cover_only",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-18"
   },
   "the most dangerous games|||mr.  beast": {
     "storyGraph": null,
@@ -4503,9 +4569,12 @@
   },
   "feels like falling|||abby jimenez": {
     "storyGraph": null,
-    "amazon": null,
-    "coverUrl": null,
-    "source": "not_found",
-    "checkedAt": "2026-11-23"
+    "amazon": {
+      "rating": null,
+      "count": null
+    },
+    "coverUrl": "https://m.media-amazon.com/images/I/81HnqtxUfSL._SX300_.jpg",
+    "source": "cover_only",
+    "checkedAt": "2026-12-21"
   }
 }
