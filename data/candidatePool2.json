@@ -716,6 +716,64 @@
       ],
       "ratingsCount": 10000,
       "tones": ["dark", "revelatory"], "themeToneReviewed": true
+    },
+    {
+      "bookKey": "pineapple-street|jenny-jackson",
+      "title": "Pineapple Street",
+      "author": "Jenny Jackson",
+      "bookId": "61246258",
+      "year": 2023,
+      "pages": 304,
+      "avgRating": 3.55,
+      "isbn13": "9780593490693",
+      "themes": [
+        "contemporary",
+        "humor",
+        "social commentary"
+      ],
+      "similarToAuthors": [
+        "Taylor Jenkins Reid",
+        "Curtis Sittenfeld",
+        "Gary Shteyngart"
+      ],
+      "type": "fiction",
+      "publisher": "Pamela Dorman Books",
+      "similarToTitles": [
+        "Malibu Rising",
+        "Lake Success",
+        "The Shampoo Effect"
+      ],
+      "ratingsCount": 226000,
+      "tones": ["funny", "satirical", "character-driven"], "themeToneReviewed": true
+    },
+    {
+      "bookKey": "the-friend-zone|abby-jimenez",
+      "title": "The Friend Zone",
+      "author": "Abby Jimenez",
+      "bookId": "41945163",
+      "year": 2019,
+      "pages": 384,
+      "avgRating": 3.90,
+      "isbn13": "9781538715628",
+      "themes": [
+        "romance",
+        "contemporary",
+        "humor"
+      ],
+      "similarToAuthors": [
+        "Taylor Jenkins Reid",
+        "David Nicholls",
+        "Curtis Sittenfeld"
+      ],
+      "type": "fiction",
+      "publisher": "Grand Central Publishing",
+      "similarToTitles": [
+        "Say You'll Remember Me (Say You'll Remember Me, #1)",
+        "The Night We Met (Say You'll Remember Me, #2)",
+        "One Day"
+      ],
+      "ratingsCount": 460000,
+      "tones": ["funny", "heartwarming", "poignant"], "themeToneReviewed": true
     }
   ]
 }
