@@ -248,7 +248,7 @@ const missingForReview = stillMissingBooks.filter(b => !b.dnf && !dismissedKeys.
 
 // ─── Classify matched pairs into SAFE updates vs REVIEW flags ──────────
 
-const SAFE_SCALAR_FIELDS = ['shelf', 'myRating', 'dateRead', 'dateAdded', 'avgRating', 'top10', 'allTimeFave'];
+const SAFE_SCALAR_FIELDS = ['shelf', 'myRating', 'dateRead', 'dateAdded', 'avgRating', 'top10', 'allTimeFave', 'libraryUnavailable'];
 const BACKFILL_ONLY_FIELDS = ['bookId', 'pages', 'year', 'isbn', 'isbn13'];
 
 const safeChanges = []; // {bookKey, field, oldValue, newValue}
@@ -317,6 +317,16 @@ for (const { book, row } of pairs) {
   }
   if (isFave !== !!book.allTimeFave) {
     safeChanges.push({ bookKey: book.bookKey, field: 'allTimeFave', oldValue: !!book.allTimeFave, newValue: isFave });
+  }
+
+  // libraryUnavailable: Bill's own custom shelf marking "my library doesn't
+  // carry this" (Dec 2026 request) -- surfaced on recommendation cards as a
+  // filterable tag. Goodreads normalizes a custom shelf name to lowercase
+  // hyphenated form in the Bookshelves export column, same as top-10/
+  // all-time-faves above.
+  const isLibraryUnavailable = shelves.split(',').map(s => s.trim()).includes('library-unavailable');
+  if (isLibraryUnavailable !== !!book.libraryUnavailable) {
+    safeChanges.push({ bookKey: book.bookKey, field: 'libraryUnavailable', oldValue: !!book.libraryUnavailable, newValue: isLibraryUnavailable });
   }
 
   // bookId: backfill only; a populated mismatch is a review flag

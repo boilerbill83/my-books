@@ -41,6 +41,7 @@ const filterOnlineFinds        = document.getElementById('filterOnlineFinds');
 const filterFiction            = document.getElementById('filterFiction');
 const filterNonfiction         = document.getElementById('filterNonfiction');
 const filterTop10              = document.getElementById('filterTop10');
+const filterHideLibraryUnavailable = document.getElementById('filterHideLibraryUnavailable');
 const poolCountEl              = document.getElementById('poolCount');
 const themeFilterBar           = document.getElementById('themeFilterBar');
 const toneFilterBar            = document.getElementById('toneFilterBar');
@@ -728,6 +729,7 @@ function renderListView() {
     const coverUrl   = book.coverUrl || (isbn ? `https://covers.openlibrary.org/b/isbn/${isbn}-S.jpg` : null);
     const coverEl    = coverUrl ? `<img src="${esc(coverUrl)}" alt="" onerror="this.style.display='none'">` : '';
     const typeBadge  = (book.type && book.type !== 'unknown') ? `<span class="type-tag ${book.type}">${book.type}</span>` : '';
+    const libUnavailBadge = book.libraryUnavailable ? `<span class="library-unavailable-tag" title="On your Goodreads 'library unavailable' shelf">🚫</span>` : '';
     const fromBadge  = book.fromToRead ? `<span class="shelf-tag to-read">on list</span>` : '';
     const toneChips  = tones.map(t => `<span class="tone-chip">${esc(t)}</span>`).join('');
     const seriesStr  = series ? ` · <em>Bk&nbsp;${series.num}</em>` : '';
@@ -741,7 +743,7 @@ function renderListView() {
           <div class="list-sub">${esc(book.author)}${seriesStr}</div>
           ${toneChips ? `<div class="list-tones">${toneChips}</div>` : ''}
         </div>
-        <div class="list-badges">${typeBadge}${fromBadge}</div>
+        <div class="list-badges">${typeBadge}${fromBadge}${libUnavailBadge}</div>
         <span class="score-pill">BBRE&nbsp;${book.matchScore}</span>
         <a class="link-button primary list-gr-btn" href="${esc(grUrl)}" target="_blank" rel="noreferrer">GR</a>
         <button class="danger-button list-dismiss-btn" data-key="${esc(book.bookKey)}">✕</button>
@@ -795,6 +797,8 @@ function renderRecommendations() {
       : `<span class="shelf-tag">curated pick</span>`;
     const typeBadge = (book.type && book.type !== 'unknown')
       ? `<span class="type-tag ${book.type}">${book.type}</span>` : '';
+    const libraryUnavailableBadge = book.libraryUnavailable
+      ? `<span class="library-unavailable-tag" title="On your Goodreads 'library unavailable' shelf">🚫 Library unavailable</span>` : '';
     const seriesBadge = series
       ? `<span class="series-badge">Book&nbsp;${series.num} · ${esc(series.name)}</span>` : '';
     const goodreadsUrl = book.goodreadsUrl
@@ -841,6 +845,7 @@ function renderRecommendations() {
             <span class="rank-badge">#${book.rank}</span>
             ${shelfBadge}
             ${typeBadge}
+            ${libraryUnavailableBadge}
           </div>
           <div class="card-title">${esc(dispTitle)}</div>
           <div class="card-author">${esc(book.author)}</div>
@@ -913,10 +918,14 @@ function recompute() {
   const showFiction    = filterFiction?.checked !== false;
   const showNonfiction = filterNonfiction?.checked !== false;
   const showTop10Only  = filterTop10?.checked === true;
+  const hideLibraryUnavailable = filterHideLibraryUnavailable?.checked === true;
 
   let allCands = [...external, ...toReadCands];
   if (showTop10Only) {
     allCands = allCands.filter(b => b.top10);
+  }
+  if (hideLibraryUnavailable) {
+    allCands = allCands.filter(b => !b.libraryUnavailable);
   }
   if (!showFiction || !showNonfiction) {
     allCands = allCands.filter(b => {
@@ -1156,7 +1165,7 @@ function dismiss(reasonCode) {
 // ── Event wiring ───────────────────────────────────────────────────────────
 
 // Filter checkboxes reset page and theme selection, then recompute
-[filterToRead, filterOnlineFinds, filterFiction, filterNonfiction, filterTop10].forEach(el => {
+[filterToRead, filterOnlineFinds, filterFiction, filterNonfiction, filterTop10, filterHideLibraryUnavailable].forEach(el => {
   el?.addEventListener('change', () => { state.activeThemes.clear(); state.activeTones.clear(); state.page = 0; recompute(); });
 });
 

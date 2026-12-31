@@ -609,6 +609,11 @@ section { padding: 14px 0; }
 }
 .type-tag.fiction    { background: #d1fae5; color: #065f46; }
 .type-tag.nonfiction { background: #fef3c7; color: #92400e; }
+.library-unavailable-tag {
+  font-size: 0.62rem; font-weight: 500;
+  padding: 1px 6px; border-radius: 8px;
+  background: #fee2e2; color: #991b1b;
+}
 
 .card-title  {
   font-family: var(--font-serif);
