@@ -489,42 +489,57 @@ function renderMyNextRead() {
   }
   if (myNextReadSection) myNextReadSection.hidden = false;
 
-  const picks = scoreBooks(qualifying, state.goodreads, state.feedback, state.history)
-    .sort((a, b) => b.matchScore - a.matchScore)
-    .slice(0, 4);
+  // Ranked by the same full BBRE taste model (themes, similar-title
+  // citations, tone profile, series/recency/dismissal adjustments — the
+  // whole engine) that drives the Book Recommendations section below,
+  // scoped to just this qualifying list so "top 4" means the same thing
+  // it would there. Independent of that section's own filter checkboxes.
+  const result = rankBBRE(state.goodreads, state.feedback, qualifying, state.history, state.enrichedMeta);
+  const picks  = result.selected.slice(0, 4);
 
   myNextReadGrid.innerHTML = picks.map(book => {
-    const color    = hashColor(book.bookKey || book.title);
-    const coverSrc = book.coverUrl
-      || ((book.isbn13 || book.isbn) ? `https://covers.openlibrary.org/b/isbn/${book.isbn13 || book.isbn}-M.jpg` : '');
-    const coverEl  = coverSrc
-      ? `<img src="${esc(coverSrc)}" alt="${esc(book.title)} cover" class="cr-cover-img" loading="lazy"
-             onerror="this.style.display='none';this.parentElement.querySelector('.cr-cover-fallback').style.display=''" />`
-      : '';
-
-    const meta = [];
-    if (book.year)  meta.push(`📅 ${book.year}`);
-    if (book.pages) meta.push(`📄 ${book.pages} pp`);
-    if (Number(book.avgRating) > 0) meta.push(`⭐ ${Number(book.avgRating).toFixed(1)}`);
-
+    const dispTitle = cleanTitle(book.title);
     const goodreadsUrl = book.goodreadsUrl
       || `https://www.goodreads.com/search?q=${encodeURIComponent(book.title + ' ' + book.author)}`;
 
+    const meta = [];
+    if (book.year) meta.push(`<span class="meta-chip">📅 ${book.year}</span>`);
+    if (book.pages) meta.push(`<span class="meta-chip">📄 ${book.pages} pp</span>`);
+    if (Number(book.avgRating) > 0) {
+      const n     = Number(book.avgRating);
+      const full  = Math.round(n);
+      const stars = '★'.repeat(Math.min(full, 5)) + '☆'.repeat(Math.max(0, 5 - full));
+      const cnt   = Number(book.ratingsCount) || 0;
+      const cntStr = cnt >= 1_000_000 ? `${(cnt/1_000_000).toFixed(1)}M`
+                   : cnt >= 1_000     ? `${Math.round(cnt/1_000)}k`
+                   : cnt > 0          ? String(cnt) : '';
+      meta.push(`<span class="meta-chip" title="Goodreads community average: ${n.toFixed(2)}★ across ${cntStr || 'its'} ratings — not Bill's own rating"><span class="chip-stars">${stars}</span> ${n.toFixed(1)}${cntStr ? ` <span class="rating-count">(${cntStr})</span>` : ''}</span>`);
+    }
+    const metaRow = meta.length ? `<div class="meta-row">${meta.join('')}</div>` : '';
+
     return `
-      <div class="cr-card card">
-        <div class="cr-cover-wrap" style="background:${color}">${coverEl}<span class="cr-cover-fallback" style="font-size:1.8rem${coverEl ? ';display:none' : ''}">📖</span></div>
-        <div class="cr-info">
-          <div class="cr-eyebrow">⭐ Top-10 TBR</div>
-          <div class="cr-title">${esc(book.title)}</div>
-          <div class="cr-author">by ${esc(book.author)}</div>
-          ${meta.length ? `<div class="cr-meta">${meta.join(' &nbsp;·&nbsp; ')}</div>` : ''}
+      <article class="book-card">
+        ${coverHtml(book)}
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="shelf-tag to-read">⭐ Top-10 TBR</span>
+          </div>
+          <div class="card-title">${esc(dispTitle)}</div>
+          <div class="card-author">${esc(book.author)}</div>
+          ${metaRow}
+          <div class="score-row">
+            <span class="score-pill" title="BBRE score: Bayesian taste model + citation network + diversity re-ranking">BBRE ${book.matchScore}</span>
+          </div>
           <div class="card-actions">
             <a class="link-button primary" href="${esc(goodreadsUrl)}" target="_blank" rel="noreferrer">Goodreads</a>
             <a class="link-button" href="${esc(overdriveUrl(book.title))}" target="_blank" rel="noreferrer">OverDrive</a>
           </div>
         </div>
-      </div>`;
+      </article>`;
   }).join('');
+
+  attachCoverFallbacks();
+  enhanceCovers();
 }
 
 // ── Analytics tiles ────────────────────────────────────────────────────────
