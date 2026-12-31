@@ -185,6 +185,7 @@
     },
     {
       "bookKey": "the-housemaid-is-watching|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "199235727",
       "title": "The Housemaid is Watching (The Housemaid, #3)",
       "author": "Freida McFadden",
@@ -228,6 +229,7 @@
     },
     {
       "bookKey": "ward-d|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "123193218",
       "title": "Ward D",
       "author": "Freida McFadden",
@@ -314,6 +316,7 @@
     },
     {
       "bookKey": "confessions-of-a-street-addict|james-j-cramer",
+      "libraryUnavailable": true,
       "bookId": "25396",
       "title": "Confessions of a Street Addict",
       "author": "James J. Cramer",
@@ -480,6 +483,7 @@
     },
     {
       "bookKey": "exit-party|emily-st-john-mandel",
+      "libraryUnavailable": true,
       "bookId": "241683548",
       "title": "Exit Party",
       "author": "Emily St. John Mandel",
@@ -726,6 +730,7 @@
     },
     {
       "bookKey": "dirty-20|bill-schweigart",
+      "libraryUnavailable": true,
       "bookId": "240187265",
       "title": "Dirty 20",
       "author": "Bill Schweigart",
@@ -809,6 +814,7 @@
     },
     {
       "bookKey": "ai-valley-microsoft-google-and-the-trillion-dollar-race-to-cash-in-on-artificial-intelligence|gary-rivlin",
+      "libraryUnavailable": true,
       "bookId": "215217600",
       "title": "AI Valley: Microsoft, Google, and the Trillion-Dollar Race to Cash In on Artificial Intelligence",
       "author": "Gary Rivlin",
@@ -971,6 +977,7 @@
     },
     {
       "bookKey": "the-divorce|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "244403162",
       "title": "The Divorce",
       "author": "Freida McFadden",
@@ -1133,6 +1140,7 @@
     },
     {
       "bookKey": "everyone-who-is-gone-is-here-the-united-states-central-america-and-the-making-of-a-crisis|jonathan-blitzer",
+      "libraryUnavailable": true,
       "bookId": "145624514",
       "title": "Everyone Who Is Gone Is Here: The United States, Central America, and the Making of a Crisis",
       "author": "Jonathan Blitzer",
@@ -1174,6 +1182,7 @@
     },
     {
       "bookKey": "the-running-man|richard-bachman",
+      "libraryUnavailable": true,
       "bookId": "237828922",
       "title": "The Running Man",
       "author": "Richard Bachman",
@@ -1300,6 +1309,7 @@
     },
     {
       "bookKey": "the-midnight-lawyer|j-j-miller",
+      "libraryUnavailable": true,
       "bookId": "230424523",
       "title": "The Midnight Lawyer (Hank Luger Legal Thrillers, #1)",
       "author": "J.J. Miller",
@@ -1544,6 +1554,7 @@
     },
     {
       "bookKey": "the-midnight-train|matt-haig",
+      "libraryUnavailable": true,
       "bookId": "242380266",
       "title": "The Midnight Train (The Midnight World, #2)",
       "author": "Matt Haig",
@@ -1624,10 +1635,11 @@
       ],
       "themeToneReviewed": true,
       "coverUrl": "https://books.google.com/books/content?id=WPlrEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&source=gbs_api",
-      "top10": true
+      "top10": false
     },
     {
       "bookKey": "the-french-illusion|john-grisham",
+      "libraryUnavailable": true,
       "bookId": "248286863",
       "title": "The French Illusion",
       "author": "John Grisham",
@@ -2000,6 +2012,7 @@
     },
     {
       "bookKey": "you-with-the-sad-eyes|christina-applegate",
+      "libraryUnavailable": true,
       "bookId": "238286481",
       "title": "You With the Sad Eyes",
       "author": "Christina Applegate",
@@ -2041,6 +2054,7 @@
     },
     {
       "bookKey": "loose-balls-the-short-wild-life-of-the-american-basketball-association|terry-pluto",
+      "libraryUnavailable": true,
       "bookId": "227205",
       "title": "Loose Balls: The Short, Wild Life of the American Basketball Association",
       "author": "Terry Pluto",
@@ -2121,6 +2135,7 @@
     },
     {
       "bookKey": "you-can-t-lose-them-all-tales-of-a-degenerate-gambler-and-his-ridiculous-friends|sal-iacono",
+      "libraryUnavailable": true,
       "bookId": "53376389",
       "title": "You Can't Lose Them All: Tales of a Degenerate Gambler and His Ridiculous Friends",
       "author": "Sal Iacono",
@@ -2161,6 +2176,7 @@
     },
     {
       "bookKey": "american-sketches-great-leaders-creative-thinkers-and-heroes-of-a-hurricane|walter-isaacson",
+      "libraryUnavailable": true,
       "bookId": "7076139",
       "title": "American Sketches: Great Leaders, Creative Thinkers, and Heroes of a Hurricane",
       "author": "Walter Isaacson",
@@ -2455,6 +2471,7 @@
     },
     {
       "bookKey": "the-widow|john-grisham",
+      "libraryUnavailable": true,
       "bookId": "229005082",
       "title": "The Widow",
       "author": "John Grisham",
@@ -2621,6 +2638,7 @@
     },
     {
       "bookKey": "neptune-s-fortune-the-billion-dollar-shipwreck-and-the-ghosts-of-the-spanish-empire|julian-sancton",
+      "libraryUnavailable": true,
       "bookId": "232207670",
       "title": "Neptune's Fortune: The Billion-Dollar Shipwreck and the Ghosts of the Spanish Empire",
       "author": "Julian Sancton",
@@ -2660,6 +2678,7 @@
     },
     {
       "bookKey": "no-one-saw-a-thing|andrea-mara",
+      "libraryUnavailable": true,
       "bookId": "61432218",
       "title": "No One Saw a Thing",
       "author": "Andrea Mara",
@@ -2738,10 +2757,11 @@
         "funny"
       ],
       "themeToneReviewed": true,
-      "top10": true
+      "top10": false
     },
     {
       "bookKey": "a-violent-masterpiece|jordan-harper",
+      "libraryUnavailable": true,
       "bookId": "239680410",
       "title": "A Violent Masterpiece",
       "author": "Jordan Harper",
@@ -2824,6 +2844,7 @@
     },
     {
       "bookKey": "parks-and-rec-the-underdog-tv-show-that-lit-rally-inspired-a-vision-for-a-better-america|jennifer-keishin-armstrong",
+      "libraryUnavailable": true,
       "bookId": "238227105",
       "title": "Parks and Rec: The Underdog TV Show That Lit'rally Inspired a Vision for a Better America",
       "author": "Jennifer Keishin Armstrong",
@@ -2865,6 +2886,7 @@
     },
     {
       "bookKey": "the-amazing-adventures-of-kavalier-clay|michael-chabon",
+      "libraryUnavailable": true,
       "bookId": "90447",
       "title": "The Amazing Adventures of Kavalier & Clay",
       "author": "Michael Chabon",
@@ -2905,6 +2927,7 @@
     },
     {
       "bookKey": "den-of-thieves|james-b-stewart",
+      "libraryUnavailable": true,
       "bookId": "1972",
       "title": "Den of Thieves",
       "author": "James B. Stewart",
@@ -2944,6 +2967,7 @@
     },
     {
       "bookKey": "rich-blood|robert-bailey",
+      "libraryUnavailable": true,
       "bookId": "58920609",
       "title": "Rich Blood (Jason Rich, #1)",
       "author": "Robert Bailey",
@@ -2985,6 +3009,7 @@
     },
     {
       "bookKey": "we-are-legion|dennis-e-taylor",
+      "libraryUnavailable": true,
       "bookId": "32109569",
       "title": "We Are Legion (We Are Bob) (Bobiverse, #1)",
       "author": "Dennis E. Taylor",
@@ -3025,6 +3050,7 @@
     },
     {
       "bookKey": "dating-after-the-end-of-the-world|jeneva-rose",
+      "libraryUnavailable": true,
       "bookId": "226943312",
       "title": "Dating After the End of the World",
       "author": "Jeneva Rose",
@@ -3065,6 +3091,7 @@
     },
     {
       "bookKey": "the-age-of-ai-and-our-human-future|henry-kissinger",
+      "libraryUnavailable": true,
       "bookId": "56620811",
       "title": "The Age of AI and Our Human Future",
       "author": "Henry Kissinger",
@@ -3105,6 +3132,7 @@
     },
     {
       "bookKey": "the-intruder|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "231819058",
       "title": "The Intruder",
       "author": "Freida McFadden",
@@ -3350,6 +3378,7 @@
     },
     {
       "bookKey": "summer-frost|blake-crouch",
+      "libraryUnavailable": true,
       "bookId": "49676965",
       "title": "Summer Frost (Forward Collection, #2)",
       "author": "Blake Crouch",
@@ -3765,6 +3794,7 @@
     },
     {
       "bookKey": "power-play-tesla-elon-musk-and-the-bet-of-the-century|tim-higgins",
+      "libraryUnavailable": true,
       "bookId": "55872864",
       "title": "Power Play: Tesla, Elon Musk, and the Bet of the Century",
       "author": "Tim Higgins",
@@ -8834,6 +8864,7 @@
     },
     {
       "bookKey": "the-housemaid|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "60556912",
       "title": "The Housemaid (The Housemaid, #1)",
       "author": "Freida McFadden",
@@ -9334,6 +9365,7 @@
     },
     {
       "bookKey": "comedy-samurai-forty-years-of-blood-guts-and-laughter|larry-charles",
+      "libraryUnavailable": true,
       "bookId": "220175522",
       "title": "Comedy Samurai: Forty Years of Blood, Guts, and Laughter",
       "author": "Larry Charles",
@@ -9374,6 +9406,7 @@
     },
     {
       "bookKey": "paper-girl-a-memoir-of-home-and-family-in-a-fractured-america|beth-macy",
+      "libraryUnavailable": true,
       "bookId": "223362031",
       "title": "Paper Girl: A Memoir of Home and Family in a Fractured America",
       "author": "Beth Macy",
@@ -9414,6 +9447,7 @@
     },
     {
       "bookKey": "a-hollywood-ending-the-dreams-and-drama-of-the-lebron-lakers|yaron-weitzman",
+      "libraryUnavailable": true,
       "bookId": "223640992",
       "title": "A Hollywood Ending: The Dreams and Drama of the LeBron Lakers",
       "author": "Yaron Weitzman",
@@ -9622,6 +9656,7 @@
     },
     {
       "bookKey": "the-exchange|john-grisham",
+      "libraryUnavailable": true,
       "bookId": "124025550",
       "title": "The Exchange (The Firm, #2)",
       "author": "John Grisham",
@@ -9664,6 +9699,7 @@
     },
     {
       "bookKey": "english-creek|ivan-doig",
+      "libraryUnavailable": true,
       "bookId": "165422",
       "title": "English Creek (Montana Trilogy)",
       "author": "Ivan Doig",
@@ -9704,6 +9740,7 @@
     },
     {
       "bookKey": "the-life-of-chuck|stephen-king",
+      "libraryUnavailable": true,
       "bookId": "229251932",
       "title": "The Life of Chuck",
       "author": "Stephen King",
@@ -9744,6 +9781,7 @@
     },
     {
       "bookKey": "pearl-harbor-warning-and-decision|roberta-wohlstetter",
+      "libraryUnavailable": true,
       "bookId": "124818",
       "title": "Pearl Harbor: Warning and Decision",
       "author": "Roberta Wohlstetter",
@@ -9783,6 +9821,7 @@
     },
     {
       "bookKey": "shuttle-houston-my-life-in-the-center-seat-of-mission-control|paul-dye",
+      "libraryUnavailable": true,
       "bookId": "52189364",
       "title": "Shuttle, Houston: My Life in the Center Seat of Mission Control",
       "author": "Paul Dye",
@@ -9822,6 +9861,7 @@
     },
     {
       "bookKey": "baddest-man-the-making-of-mike-tyson|mark-kriegel",
+      "libraryUnavailable": true,
       "bookId": "218695859",
       "title": "Baddest Man: The Making of Mike Tyson",
       "author": "Mark Kriegel",
@@ -9862,6 +9902,7 @@
     },
     {
       "bookKey": "the-tenant|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "221733722",
       "title": "The Tenant",
       "author": "Freida McFadden",
@@ -9905,6 +9946,7 @@
     },
     {
       "bookKey": "accidentally-on-purpose|kristen-kish",
+      "libraryUnavailable": true,
       "bookId": "218075335",
       "title": "Accidentally on Purpose",
       "author": "Kristen Kish",
@@ -9945,6 +9987,7 @@
     },
     {
       "bookKey": "ask-for-andrea|noelle-w-ihli",
+      "libraryUnavailable": true,
       "bookId": "60168787",
       "title": "Ask for Andrea",
       "author": "Noelle W. Ihli",
@@ -10315,6 +10358,7 @@
     },
     {
       "bookKey": "atmosphere|taylor-jenkins-reid",
+      "libraryUnavailable": true,
       "bookId": "220818107",
       "title": "Atmosphere",
       "author": "Taylor Jenkins Reid",
@@ -10475,6 +10519,7 @@
     },
     {
       "bookKey": "the-teacher|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "195967140",
       "title": "The Teacher",
       "author": "Freida McFadden",
@@ -10923,6 +10968,7 @@
     },
     {
       "bookKey": "interference|brad-parks",
+      "libraryUnavailable": true,
       "bookId": "50245253",
       "title": "Interference",
       "author": "Brad Parks",
@@ -11172,6 +11218,7 @@
     },
     {
       "bookKey": "the-tycoons-how-andrew-carnegie-john-d-rockefeller-jay-gould-and-j-p-morgan-invented-the-american-supereconomy|charles-r-morris",
+      "libraryUnavailable": true,
       "bookId": "16127",
       "title": "The Tycoons: How Andrew Carnegie, John D. Rockefeller, Jay Gould and J.P. Morgan Invented the American Supereconomy",
       "author": "Charles R. Morris",
@@ -11212,6 +11259,7 @@
     },
     {
       "bookKey": "legends-and-soles-the-memoir-of-an-american-original|sonny-vaccaro-armen-keteyian",
+      "libraryUnavailable": true,
       "bookId": "222291600",
       "title": "Legends and Soles: The Memoir of an American Original",
       "author": "Sonny Vaccaro; Armen Keteyian",
@@ -11254,6 +11302,7 @@
     },
     {
       "bookKey": "henry-j-kaiser-builder-in-the-modern-american-west|mark-s-foster",
+      "libraryUnavailable": true,
       "bookId": "15857716",
       "title": "Henry J. Kaiser: Builder in the Modern American West (American Studies Series)",
       "author": "Mark S. Foster",
@@ -11544,6 +11593,7 @@
     },
     {
       "bookKey": "challenger-a-true-story-of-heroism-and-disaster-on-the-edge-of-space|adam-higginbotham",
+      "libraryUnavailable": true,
       "bookId": "199798785",
       "title": "Challenger: A True Story of Heroism and Disaster on the Edge of Space",
       "author": "Adam Higginbotham",
@@ -11624,6 +11674,7 @@
     },
     {
       "bookKey": "the-maid-s-secret|nita-prose",
+      "top10": true,
       "bookId": "216351856",
       "title": "The Maid's Secret (Molly the Maid, #3)",
       "author": "Nita Prose",
@@ -11665,6 +11716,7 @@
     },
     {
       "bookKey": "the-housemaid-s-secret|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "62848145",
       "title": "The Housemaid's Secret (The Housemaid, #2)",
       "author": "Freida McFadden",
@@ -11707,6 +11759,7 @@
     },
     {
       "bookKey": "the-boyfriend|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "208503280",
       "title": "The Boyfriend",
       "author": "Freida McFadden",
@@ -11749,6 +11802,7 @@
     },
     {
       "bookKey": "th1rt3en|steve-cavanagh",
+      "libraryUnavailable": true,
       "bookId": "36217425",
       "title": "Th1rt3en (Eddie Flynn, #4)",
       "author": "Steve Cavanagh",
@@ -11790,6 +11844,7 @@
     },
     {
       "bookKey": "the-inmate|freida-mcfadden",
+      "libraryUnavailable": true,
       "bookId": "61149872",
       "title": "The Inmate",
       "author": "Freida McFadden",
@@ -12283,6 +12338,7 @@
     },
     {
       "bookKey": "the-egg|andy-weir",
+      "libraryUnavailable": true,
       "bookId": "17563539",
       "title": "The Egg",
       "author": "Andy Weir",
@@ -12696,6 +12752,7 @@
     },
     {
       "bookKey": "the-second-smartest-dog-that-ever-lived|will-pass",
+      "libraryUnavailable": true,
       "bookId": "214172333",
       "title": "The Second-Smartest Dog That Ever Lived",
       "author": "Will Pass",
@@ -12736,6 +12793,7 @@
     },
     {
       "bookKey": "raised-by-a-serial-killer-discovering-the-truth-about-my-father|april-balascio",
+      "libraryUnavailable": true,
       "bookId": "207294155",
       "title": "Raised by a Serial Killer: Discovering the Truth About My Father",
       "author": "April Balascio",
@@ -12777,6 +12835,7 @@
     },
     {
       "bookKey": "the-small-and-the-mighty-twelve-unsung-americans-who-changed-the-course-of-history-from-the-founding-to-the-civil-rights-movement|sharon-mcmahon",
+      "libraryUnavailable": true,
       "bookId": "203956674",
       "title": "The Small and the Mighty: Twelve Unsung Americans Who Changed the Course of History, from the Founding to the Civil Rights Movement",
       "author": "Sharon McMahon",
@@ -12816,6 +12875,7 @@
     },
     {
       "bookKey": "why-i-cook|tom-colicchio",
+      "libraryUnavailable": true,
       "bookId": "207567776",
       "title": "Why I Cook",
       "author": "Tom Colicchio",
@@ -12856,6 +12916,7 @@
     },
     {
       "bookKey": "the-founders-the-story-of-paypal-and-the-entrepreneurs-who-shaped-silicon-valley|jimmy-soni",
+      "libraryUnavailable": true,
       "bookId": "54304287",
       "title": "The Founders: The Story of Paypal and the Entrepreneurs Who Shaped Silicon Valley",
       "author": "Jimmy Soni",
@@ -13556,6 +13617,7 @@
     },
     {
       "bookKey": "lifeform|jenny-slate",
+      "libraryUnavailable": true,
       "bookId": "208209822",
       "title": "Lifeform",
       "author": "Jenny Slate",
@@ -14097,6 +14159,7 @@
     },
     {
       "bookKey": "the-book-of-dog-a-satire|d-j-molles",
+      "libraryUnavailable": true,
       "bookId": "201251602",
       "title": "The Book of Dog: A Satire",
       "author": "D.J. Molles",
@@ -14302,6 +14365,7 @@
     },
     {
       "bookKey": "the-mistletoe-mystery|nita-prose",
+      "libraryUnavailable": true,
       "bookId": "210040063",
       "title": "The Mistletoe Mystery (Molly the Maid, #2.5)",
       "author": "Nita Prose",
@@ -14468,6 +14532,7 @@
     },
     {
       "bookKey": "frogcatchers|jeff-lemire",
+      "libraryUnavailable": true,
       "bookId": "40944448",
       "title": "Frogcatchers",
       "author": "Jeff Lemire",
@@ -14591,6 +14656,7 @@
     },
     {
       "bookKey": "reading-the-oed-one-man-one-year-21-730-pages|ammon-shea",
+      "libraryUnavailable": true,
       "bookId": "2300922",
       "title": "Reading the OED: One Man, One Year, 21,730 Pages",
       "author": "Ammon Shea",
@@ -14878,6 +14944,7 @@
     },
     {
       "bookKey": "tiger-chair|max-brooks",
+      "libraryUnavailable": true,
       "bookId": "209608728",
       "title": "Tiger Chair",
       "author": "Max Brooks",
@@ -14918,6 +14985,7 @@
     },
     {
       "bookKey": "cue-the-sun-the-invention-of-reality-tv|emily-nussbaum",
+      "libraryUnavailable": true,
       "bookId": "203020280",
       "title": "Cue the Sun! The Invention of Reality TV",
       "author": "Emily Nussbaum",
@@ -14958,6 +15026,7 @@
     },
     {
       "bookKey": "return-of-the-king-lebron-james-the-cleveland-cavaliers-and-the-greatest-comeback-in-nba-history|brian-windhorst",
+      "libraryUnavailable": true,
       "bookId": "31742948",
       "title": "Return of the King: LeBron James, The Cleveland Cavaliers and the Greatest Comeback in NBA History",
       "author": "Brian Windhorst",
@@ -15160,6 +15229,7 @@
     },
     {
       "bookKey": "fire-weather-a-true-story-from-a-hotter-world|john-vaillant",
+      "libraryUnavailable": true,
       "bookId": "61966364",
       "title": "Fire Weather: A True Story from a Hotter World",
       "author": "John Vaillant",
@@ -15199,6 +15269,7 @@
     },
     {
       "bookKey": "the-last-of-his-kind-clayton-kershaw-and-the-burden-of-greatness|andy-mccullough",
+      "libraryUnavailable": true,
       "bookId": "198493735",
       "title": "The Last of His Kind: Clayton Kershaw and the Burden of Greatness",
       "author": "Andy McCullough",
@@ -15238,6 +15309,7 @@
     },
     {
       "bookKey": "the-trolls-of-wall-street-how-the-outcasts-and-insurgents-are-hacking-the-markets|nathaniel-popper",
+      "libraryUnavailable": true,
       "bookId": "59629562",
       "title": "The Trolls of Wall Street: How the Outcasts and Insurgents Are Hacking the Markets",
       "author": "Nathaniel Popper",
@@ -15762,6 +15834,7 @@
     },
     {
       "bookKey": "if-you-can-t-take-the-heat|michael-ruhlman",
+      "libraryUnavailable": true,
       "bookId": "201106101",
       "title": "If You Can't Take the Heat",
       "author": "Michael Ruhlman",
@@ -15804,6 +15877,7 @@
     },
     {
       "bookKey": "influence-empire-the-story-of-tencent-and-china-s-tech-ambition|lulu-yilun-chen",
+      "libraryUnavailable": true,
       "bookId": "61467835",
       "title": "Influence Empire: The Story of Tencent and China's Tech Ambition",
       "author": "Lulu Yilun Chen",
@@ -15883,6 +15957,7 @@
     },
     {
       "bookKey": "the-mystery-guest|nita-prose",
+      "libraryUnavailable": true,
       "bookId": "157062582",
       "title": "The Mystery Guest (Molly the Maid, #2)",
       "author": "Nita Prose",
@@ -16172,6 +16247,7 @@
     },
     {
       "bookKey": "the-woman-in-me|britney-spears",
+      "libraryUnavailable": true,
       "bookId": "74894304",
       "title": "The Woman in Me",
       "author": "Britney Spears",
@@ -16382,6 +16458,7 @@
     },
     {
       "bookKey": "a-criminal-justice|william-l-myers-jr",
+      "libraryUnavailable": true,
       "bookId": "43427290",
       "title": "A Criminal Justice (Philadelphia Legal, #4)",
       "author": "William L. Myers Jr.",
@@ -16423,6 +16500,7 @@
     },
     {
       "bookKey": "a-killer-s-alibi|william-l-myers-jr",
+      "libraryUnavailable": true,
       "bookId": "37679020",
       "title": "A Killer's Alibi (Philadelphia Legal, #3)",
       "author": "William L. Myers Jr.",
@@ -16589,6 +16667,7 @@
     },
     {
       "bookKey": "the-wise-men-six-friends-and-the-world-they-made|walter-isaacson",
+      "libraryUnavailable": true,
       "bookId": "10885",
       "title": "The Wise Men: Six Friends and the World They Made",
       "author": "Walter Isaacson",
@@ -16629,6 +16708,7 @@
     },
     {
       "bookKey": "kissinger-a-biography|walter-isaacson",
+      "libraryUnavailable": true,
       "bookId": "10887",
       "title": "Kissinger: A Biography",
       "author": "Walter Isaacson",
@@ -16910,6 +16990,7 @@
     },
     {
       "bookKey": "entrances-and-exits|michael-richards",
+      "libraryUnavailable": true,
       "bookId": "201339849",
       "title": "Entrances and Exits",
       "author": "Michael Richards",
@@ -17318,6 +17399,7 @@
     },
     {
       "bookKey": "get-the-picture-a-mind-bending-journey-among-the-inspired-artists-and-obsessive-art-fiends-who-taught-me-how-to-see|bianca-bosker",
+      "libraryUnavailable": true,
       "bookId": "156741696",
       "title": "Get the Picture: A Mind-Bending Journey Among the Inspired Artists and Obsessive Art Fiends Who Taught Me How to See",
       "author": "Bianca Bosker",
@@ -17358,6 +17440,7 @@
     },
     {
       "bookKey": "so-fetch-the-making-of-mean-girls|jennifer-keishin-armstrong",
+      "libraryUnavailable": true,
       "bookId": "179311311",
       "title": "So Fetch: The Making of Mean Girls (and Why We Are Still So Obsessed with It)",
       "author": "Jennifer Keishin Armstrong",
@@ -17397,6 +17480,7 @@
     },
     {
       "bookKey": "come-and-get-it|kiley-reid",
+      "libraryUnavailable": true,
       "bookId": "127482608",
       "title": "Come and Get It",
       "author": "Kiley Reid",
@@ -17557,6 +17641,7 @@
     },
     {
       "bookKey": "the-rocket-that-fell-to-earth-roger-clemens-and-the-rage-for-baseball-immortality|jeff-pearlman",
+      "libraryUnavailable": true,
       "bookId": "6344781",
       "title": "The Rocket That Fell to Earth: Roger Clemens and the Rage for Baseball Immortality",
       "author": "Jeff Pearlman",
@@ -17597,6 +17682,7 @@
     },
     {
       "bookKey": "the-fury|alex-michaelides",
+      "libraryUnavailable": true,
       "bookId": "123206645",
       "title": "The Fury",
       "author": "Alex Michaelides",
@@ -17676,6 +17762,7 @@
     },
     {
       "bookKey": "cleo-mcdougal-regrets-nothing|allison-winn-scotch",
+      "libraryUnavailable": true,
       "bookId": "50532094",
       "title": "Cleo McDougal Regrets Nothing",
       "author": "Allison Winn Scotch",
@@ -18163,6 +18250,7 @@
     },
     {
       "bookKey": "none-of-this-rocks-a-memoir|joe-trohman",
+      "libraryUnavailable": true,
       "bookId": "60617125",
       "title": "None of This Rocks: A Memoir",
       "author": "Joe Trohman",
@@ -18367,6 +18455,7 @@
     },
     {
       "bookKey": "class-a-memoir-of-motherhood-hunger-and-higher-education|stephanie-land",
+      "libraryUnavailable": true,
       "bookId": "101160309",
       "title": "Class: A Memoir of Motherhood, Hunger, and Higher Education",
       "author": "Stephanie Land",
@@ -18450,6 +18539,7 @@
     },
     {
       "bookKey": "cassandra-in-reverse|holly-smale",
+      "libraryUnavailable": true,
       "bookId": "61987507",
       "title": "Cassandra in Reverse",
       "author": "Holly Smale",
@@ -18573,6 +18663,7 @@
     },
     {
       "bookKey": "mr-texas|lawrence-wright",
+      "libraryUnavailable": true,
       "bookId": "78086724",
       "title": "Mr. Texas",
       "author": "Lawrence Wright",
@@ -18614,6 +18705,7 @@
     },
     {
       "bookKey": "the-last-chance-lawyer|william-bernhardt",
+      "libraryUnavailable": true,
       "bookId": "44146329",
       "title": "The Last Chance Lawyer (Daniel Pike #1)",
       "author": "William Bernhardt",
@@ -18655,6 +18747,7 @@
     },
     {
       "bookKey": "bad-haircut-stories-from-the-seventies|tom-perrotta",
+      "libraryUnavailable": true,
       "bookId": "19406833",
       "title": "Bad Haircut: Stories from the Seventies",
       "author": "Tom Perrotta",
@@ -18694,6 +18787,7 @@
     },
     {
       "bookKey": "not-forever-but-for-now|chuck-palahniuk",
+      "libraryUnavailable": true,
       "bookId": "101145468",
       "title": "Not Forever, But For Now",
       "author": "Chuck Palahniuk",
@@ -19224,6 +19318,7 @@
     },
     {
       "bookKey": "the-coming-storm|michael-lewis",
+      "libraryUnavailable": true,
       "bookId": "41016100",
       "title": "The Coming Storm",
       "author": "Michael Lewis",
@@ -19265,6 +19360,7 @@
     },
     {
       "bookKey": "there-s-just-one-problem-true-tales-from-the-former-one-time-7th-most-powerful-person-in-wwe|brian-gewirtz",
+      "libraryUnavailable": true,
       "bookId": "59802017",
       "title": "There's Just One Problem...: True Tales from the Former, One-Time, 7th Most Powerful Person in WWE",
       "author": "Brian Gewirtz",
@@ -19765,6 +19861,7 @@
     },
     {
       "bookKey": "wilt-larger-than-life|robert-cherry",
+      "libraryUnavailable": true,
       "bookId": "1454721",
       "title": "Wilt: Larger Than Life",
       "author": "Robert Cherry",
@@ -19804,6 +19901,7 @@
     },
     {
       "bookKey": "ascension|nicholas-binge",
+      "libraryUnavailable": true,
       "bookId": "61813107",
       "title": "Ascension",
       "author": "Nicholas Binge",
@@ -20515,6 +20613,7 @@
     },
     {
       "bookKey": "you-must-remember-this|kat-rosenfield",
+      "libraryUnavailable": true,
       "bookId": "60833946",
       "title": "You Must Remember This",
       "author": "Kat Rosenfield",
@@ -21958,6 +22057,7 @@
     },
     {
       "bookKey": "the-fiddler-in-the-subway-the-story-of-the-world-class-violinist-who-played-for-handouts-and-other-virtuoso-performances-by-america-s-foremost-feature-writer|gene-weingarten",
+      "libraryUnavailable": true,
       "bookId": "8573189",
       "title": "The Fiddler in the Subway: The Story of the World-Class Violinist Who Played for Handouts. . . And Other Virtuoso Performances by America's Foremost Feature Writer",
       "author": "Gene Weingarten",
@@ -21998,6 +22098,7 @@
     },
     {
       "bookKey": "the-infiltrator-my-secret-life-inside-the-dirty-banks-behind-pablo-escobar-s-medell-n-cartel|robert-mazur",
+      "libraryUnavailable": true,
       "bookId": "6657841",
       "title": "The Infiltrator: My Secret Life Inside the Dirty Banks Behind Pablo Escobar's Medell\u00edn Cartel",
       "author": "Robert Mazur",
@@ -22037,6 +22138,7 @@
     },
     {
       "bookKey": "how-to-prevent-the-next-pandemic|bill-gates",
+      "libraryUnavailable": true,
       "bookId": "59900689",
       "title": "How to Prevent the Next Pandemic",
       "author": "Bill Gates",
@@ -22400,6 +22502,7 @@
     },
     {
       "bookKey": "ten-letters-the-american-people-in-the-obama-years|eli-saslow",
+      "libraryUnavailable": true,
       "bookId": "13330940",
       "title": "Ten Letters: The American People in the Obama Years",
       "author": "Eli Saslow",
@@ -22439,6 +22542,7 @@
     },
     {
       "bookKey": "built-to-fail-the-inside-story-of-blockbuster-s-inevitable-bust|alan-payne",
+      "libraryUnavailable": true,
       "bookId": "57118893",
       "title": "Built to Fail: The Inside Story of Blockbuster's Inevitable Bust",
       "author": "Alan Payne",
@@ -24175,6 +24279,7 @@
     },
     {
       "bookKey": "constance|matthew-fitzsimmons",
+      "libraryUnavailable": true,
       "bookId": "56326737",
       "title": "Constance (Constance, #1)",
       "author": "Matthew FitzSimmons",
@@ -24257,6 +24362,7 @@
     },
     {
       "bookKey": "if-you-tell-a-true-story-of-murder-family-secrets-and-the-unbreakable-bond-of-sisterhood|gregg-olsen",
+      "libraryUnavailable": true,
       "bookId": "45299992",
       "title": "If You Tell: A True Story of Murder, Family Secrets, and the Unbreakable Bond of Sisterhood",
       "author": "Gregg Olsen",
@@ -26012,6 +26118,7 @@
     },
     {
       "bookKey": "the-enigma-cube|douglas-e-richards",
+      "libraryUnavailable": true,
       "bookId": "50535129",
       "title": "The Enigma Cube (Alien Artifact, #1)",
       "author": "Douglas E. Richards",
@@ -26432,6 +26539,7 @@
     },
     {
       "bookKey": "chuck-klosterman-iv-a-decade-of-curious-people-and-dangerous-ideas|chuck-klosterman",
+      "libraryUnavailable": true,
       "bookId": "24475",
       "title": "Chuck Klosterman IV: A Decade of Curious People and Dangerous Ideas",
       "author": "Chuck Klosterman",
@@ -26471,6 +26579,7 @@
     },
     {
       "bookKey": "the-visible-man|chuck-klosterman",
+      "libraryUnavailable": true,
       "bookId": "10373933",
       "title": "The Visible Man",
       "author": "Chuck Klosterman",
@@ -39048,6 +39157,7 @@
       ],
       "dnf": false,
       "bookKey": "ding-dong-how-ring-went-from-shark-tank-reject-to-everyone-s-front-door|jamie-siminoff",
+      "libraryUnavailable": true,
       "dateAdded": "2026/06/13",
       "bookId": "243134278",
       "similarToTitles": [
@@ -39128,6 +39238,7 @@
       ],
       "dnf": false,
       "bookKey": "the-american-way-of-killing-the-invention-of-an-epidemic|malcolm-gladwell",
+      "libraryUnavailable": true,
       "dateAdded": "2026/06/22",
       "bookId": "247255488",
       "similarToTitles": [
@@ -39192,6 +39303,7 @@
     },
     {
       "bookKey": "up-on-cove-mountain-adventure-tragedy-and-a-quest-for-meaning-on-the-appalachian-trail|earl-swift",
+      "libraryUnavailable": true,
       "dateAdded": "2026/07/11",
       "bookId": "244122402",
       "title": "Up on Cove Mountain: Adventure, Tragedy, and a Quest for Meaning on the Appalachian Trail",
@@ -39269,6 +39381,7 @@
     },
     {
       "bookKey": "the-munich-affair|james-patterson",
+      "libraryUnavailable": true,
       "dateAdded": "2026/07/15",
       "bookId": "246137709",
       "title": "The Munich Affair",
@@ -39429,6 +39542,7 @@
     },
     {
       "bookKey": "rock-a-mainstream-alternative-history-of-alternative-mainstream-music|chuck-klosterman",
+      "libraryUnavailable": true,
       "dateAdded": "2026/07/28",
       "bookId": "249246420",
       "title": "Rock*: A Mainstream Alternative History of Alternative Mainstream Music",
@@ -39785,7 +39899,7 @@
       "dateAdded": "2026/08/21",
       "bookId": "243820124",
       "title": "You\u2019ll Love It Here",
-      "top10": true,
+      "top10": false,
       "publisher": "William Morrow",
       "author": "Natalie Sue",
       "isbn13": "9780063320437",
@@ -39821,6 +39935,7 @@
     },
     {
       "bookKey": "the-hard-thing-about-hard-things-building-a-business-when-there-are-no-easy-answers-straight-talk-on-the-challenges-of-entrepreneurship|ben-horowitz",
+      "libraryUnavailable": true,
       "dateAdded": "2026/08/22",
       "bookId": "18176747",
       "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers\u2015Straight Talk on the Challenges of Entrepreneurship",
@@ -39981,6 +40096,7 @@
     },
     {
       "bookKey": "sh-t-show|brian-o-sullivan",
+      "libraryUnavailable": true,
       "dateAdded": "2026/09/03",
       "bookId": "252172190",
       "title": "SH*T SHOW",
@@ -40107,7 +40223,7 @@
       "dateRead": "2026/11/02",
       "bookId": "248899390",
       "title": "Sometimes I Scare Myself: A Collection of Horror",
-      "top10": true,
+      "top10": false,
       "publisher": "Blackstone Publishing, Inc.",
       "author": "Jeneva Rose",
       "isbn13": "9798212182881",
@@ -40150,7 +40266,7 @@
       "dateRead": "2026/10/27",
       "bookId": "58482479",
       "title": "One of Us Is Dead",
-      "top10": true,
+      "top10": false,
       "publisher": "Blackstone Publishing",
       "author": "Jeneva Rose",
       "isbn13": "9798200706846",
@@ -40190,6 +40306,7 @@
     },
     {
       "bookKey": "blockers-rebels-in-the-deep-state|michael-lewis",
+      "libraryUnavailable": true,
       "dateAdded": "2026/09/10",
       "bookId": "250243861",
       "title": "Blockers: Rebels in the Deep State",
@@ -40231,6 +40348,7 @@
     },
     {
       "bookKey": "our-dumb-century-the-onion-presents-100-years-of-headlines-from-america-s-finest-news-source|scott-dikkers",
+      "libraryUnavailable": true,
       "dateAdded": "2026/09/16",
       "bookId": "579696",
       "title": "Our Dumb Century: The Onion Presents 100 Years of Headlines from America's Finest News Source",
