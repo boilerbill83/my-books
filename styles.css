@@ -147,7 +147,9 @@ section { padding: 14px 0; }
   justify-content: space-between;
   margin-bottom: 12px;
   gap: 12px;
+  flex-wrap: wrap;
 }
+.section-header > .card-heading { min-width: 0; }
 
 .card-heading {
   font-family: var(--font-serif);
@@ -812,7 +814,7 @@ section { padding: 14px 0; }
 }
 .list-row {
   display: grid;
-  grid-template-columns: 28px 36px 1fr auto auto auto auto;
+  grid-template-columns: 28px 36px 1fr auto auto auto auto auto;
   gap: 10px;
   align-items: center;
   padding: 7px 14px;

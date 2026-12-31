@@ -73,10 +73,16 @@
         <!-- On This Day (hidden until data is available) -->
         <section id="onThisDay" hidden></section>
 
-        <!-- What Should I Read Next -->
+        <!-- My Next Read: 4 books already marked to-read + top-10 that aren't library-unavailable -->
+        <section id="myNextReadSection">
+          <h3 class="card-heading">🎯 My Next Read</h3>
+          <div id="myNextReadGrid" class="cr-grid"></div>
+        </section>
+
+        <!-- Book Recommendations -->
         <section class="recommendations-section">
           <div class="section-header">
-            <h3 class="card-heading">📚 What Should I Read Next?</h3>
+            <h3 class="card-heading">📚 Book Recommendations</h3>
             <div style="display:flex;gap:8px;align-items:center">
               <div class="view-toggle" id="viewToggle">
                 <button class="view-toggle-btn active" data-view="cards">Cards</button>

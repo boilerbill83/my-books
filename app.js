@@ -36,6 +36,8 @@ const dismissedPanel           = document.getElementById('dismissedPanel');
 const dismissedCount           = document.getElementById('dismissedCount');
 const dismissedList            = document.getElementById('dismissedList');
 const currentlyReadingGrid     = document.getElementById('currentlyReadingGrid');
+const myNextReadSection        = document.getElementById('myNextReadSection');
+const myNextReadGrid           = document.getElementById('myNextReadGrid');
 const filterToRead             = document.getElementById('filterToRead');
 const filterOnlineFinds        = document.getElementById('filterOnlineFinds');
 const filterFiction            = document.getElementById('filterFiction');
@@ -472,6 +474,59 @@ function renderCurrentlyReading(books) {
   }).join('');
 }
 
+// "My Next Read" — 4 books Bill has already decided on (to-read + top10)
+// that his library can actually get him (not on the library-unavailable
+// shelf). Independent of the recommendation filter checkboxes above —
+// this is "what he already picked," not a fresh suggestion.
+function renderMyNextRead() {
+  if (!myNextReadGrid) return;
+  const qualifying = (state.goodreads.books || []).filter(b =>
+    b.shelf === 'to-read' && b.top10 === true && !b.libraryUnavailable
+  );
+  if (!qualifying.length) {
+    if (myNextReadSection) myNextReadSection.hidden = true;
+    return;
+  }
+  if (myNextReadSection) myNextReadSection.hidden = false;
+
+  const picks = scoreBooks(qualifying, state.goodreads, state.feedback, state.history)
+    .sort((a, b) => b.matchScore - a.matchScore)
+    .slice(0, 4);
+
+  myNextReadGrid.innerHTML = picks.map(book => {
+    const color    = hashColor(book.bookKey || book.title);
+    const coverSrc = book.coverUrl
+      || ((book.isbn13 || book.isbn) ? `https://covers.openlibrary.org/b/isbn/${book.isbn13 || book.isbn}-M.jpg` : '');
+    const coverEl  = coverSrc
+      ? `<img src="${esc(coverSrc)}" alt="${esc(book.title)} cover" class="cr-cover-img" loading="lazy"
+             onerror="this.style.display='none';this.parentElement.querySelector('.cr-cover-fallback').style.display=''" />`
+      : '';
+
+    const meta = [];
+    if (book.year)  meta.push(`📅 ${book.year}`);
+    if (book.pages) meta.push(`📄 ${book.pages} pp`);
+    if (Number(book.avgRating) > 0) meta.push(`⭐ ${Number(book.avgRating).toFixed(1)}`);
+
+    const goodreadsUrl = book.goodreadsUrl
+      || `https://www.goodreads.com/search?q=${encodeURIComponent(book.title + ' ' + book.author)}`;
+
+    return `
+      <div class="cr-card card">
+        <div class="cr-cover-wrap" style="background:${color}">${coverEl}<span class="cr-cover-fallback" style="font-size:1.8rem${coverEl ? ';display:none' : ''}">📖</span></div>
+        <div class="cr-info">
+          <div class="cr-eyebrow">⭐ Top-10 TBR</div>
+          <div class="cr-title">${esc(book.title)}</div>
+          <div class="cr-author">by ${esc(book.author)}</div>
+          ${meta.length ? `<div class="cr-meta">${meta.join(' &nbsp;·&nbsp; ')}</div>` : ''}
+          <div class="card-actions">
+            <a class="link-button primary" href="${esc(goodreadsUrl)}" target="_blank" rel="noreferrer">Goodreads</a>
+            <a class="link-button" href="${esc(overdriveUrl(book.title))}" target="_blank" rel="noreferrer">OverDrive</a>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
 // ── Analytics tiles ────────────────────────────────────────────────────────
 
 function tile(label, value) {
@@ -708,6 +763,12 @@ function cleanTitle(title) {
   return String(title || '').replace(/\s*\([^)]+#\d+[^)]*\)\s*$/, '').trim();
 }
 
+// Bill's library-borrowing site. Series notation stripped (cleanTitle) for
+// a cleaner search — "Th1rt3en (Eddie Flynn, #4)" searches as "Th1rt3en".
+function overdriveUrl(title) {
+  return `https://indypl.overdrive.com/search?${new URLSearchParams({ query: cleanTitle(title) })}`;
+}
+
 // ── List view ──────────────────────────────────────────────────────────────
 
 function renderListView() {
@@ -746,6 +807,7 @@ function renderListView() {
         <div class="list-badges">${typeBadge}${fromBadge}${libUnavailBadge}</div>
         <span class="score-pill">BBRE&nbsp;${book.matchScore}</span>
         <a class="link-button primary list-gr-btn" href="${esc(grUrl)}" target="_blank" rel="noreferrer">GR</a>
+        <a class="link-button list-gr-btn" href="${esc(overdriveUrl(book.title))}" target="_blank" rel="noreferrer">OD</a>
         <button class="danger-button list-dismiss-btn" data-key="${esc(book.bookKey)}">✕</button>
       </div>`;
   }).join('');
@@ -861,6 +923,7 @@ function renderRecommendations() {
           ${breakdownHtml(book.breakdown, book.matchScore)}
           <div class="card-actions">
             <a class="link-button primary" href="${esc(goodreadsUrl)}" target="_blank" rel="noreferrer">Goodreads</a>
+            <a class="link-button" href="${esc(overdriveUrl(book.title))}" target="_blank" rel="noreferrer">OverDrive</a>
             <button class="danger-button" data-key="${esc(book.bookKey)}">Dismiss</button>
           </div>
         </div>
@@ -1240,6 +1303,7 @@ async function initialize() {
     : (state.goodreads.books || []).filter(b => b.shelf === 'currently-reading');
   recompute();
   renderCurrentlyReading(crBooks);
+  renderMyNextRead();
   dismissedCount.textContent = (state.feedback?.interactions || []).filter(e => e.excludeFromRecommendations).length;
   const readCount = state.goodreads.meta?.readCount || 0;
   setStatus(
